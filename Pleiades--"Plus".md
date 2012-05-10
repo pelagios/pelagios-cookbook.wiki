@@ -62,11 +62,11 @@ The following steps were undertaken in order to produce Pleiades+:
 1. A new CSV file is generated containing i) the original Pleiades Toponym table expanded to include a centroid for each grid square as a proxy location; and ii) the additional toponyms derived from GeoNames.
 1. The final list of results contains the following fields:
 a. The Pleiades identifier (mandatory)
-b. The normalized toponym (mandatory)
-c. The unnormalized toponym, (mandatory)
-d. The source [Pleiades | GeoNames ] (mandatory)
-e. The GeoNames Id (mandatory if Geonames is the source)
-f. The Pleaides centroid x, y (where known)
+a. The normalized toponym (mandatory)
+a. The unnormalized toponym, (mandatory)
+a. The source [Pleiades | GeoNames ] (mandatory)
+a. The GeoNames Id (mandatory if Geonames is the source)
+a. The Pleaides centroid x, y (where known)
 
 
 
