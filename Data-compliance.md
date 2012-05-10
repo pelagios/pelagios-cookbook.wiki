@@ -98,7 +98,10 @@ __Mandatory Requirements:__
 * Pelagios follows the [Linked Data principles](http://www.w3.org/DesignIssues/LinkedData.html), that means that the core data
   model you must use to make your data Pelagios compliant is [RDF](http://www.w3.org/RDF/).
 
-* Since Pelagios considers Place References to 
+* Pelagios uses the concept of Annotations to model Place References. (This should underline to the fact that a reference must not
+  necessarily be understood as certain, but may be a subjective assertion; or maybe machine-generated and thus subject to error etc.)
+  Technically, we therefore express Place References using the [Open Annotation Collaboration](http://www.openannotation.org/spec/beta/)
+  RDF model.
 
 [...]
 
