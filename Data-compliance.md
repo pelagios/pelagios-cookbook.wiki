@@ -8,7 +8,7 @@ world can join the Pelagios data network. Some examples for this are:
 * Database records that describe objects that are located at - or which originate from - an ancient place (e.g. archaeological finds)
 * Any other piece of data that bears a relation to a particular ancient place
 
-## How Can I Join the Pelagios Network of Data
+## How Can I Join the Pelagios Network of Data?
 
 In order to connect your data to Pelagios, you need to expose the place references contained in your data in a common open data
 format. This may involve different stages of data preparation, depending on if your data is already available online, and whether
