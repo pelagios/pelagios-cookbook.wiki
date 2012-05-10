@@ -104,7 +104,7 @@ __Mandatory Requirements:__
   RDF model. Detailed documentation and Pelagios-specific examples for using OAC for Place References is [here](Expressing-Place-References-with-OAC).
 
 * In order to express Dataset metadata (including dataset partitions), Pelagios uses [VoID - the Vocabulary of Interlinked
-  Datasets](http://www.w3.org/TR/void/). Detailed documentation and Pelagios-specific examples for using VoID is [here](Using--VoID).
+  Datasets](http://www.w3.org/TR/void/). Detailed documentation and Pelagios-specific examples for using VoID is [here](Adding-Dataset-Metadata-with-VoID).
 
 __Optional Additions__
 
