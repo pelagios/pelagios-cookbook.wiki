@@ -51,10 +51,10 @@ data format. By publishing them online, you enable Pelagios to pick them up and 
 there are a small number of mandatory requirements you must follow, and several optional ones you may wish to consider in order
 to make your data more useful to users.
 
-#### Mandatory Requirements
+__Mandatory Requirements:__
 
-Pelagios follows the [Linked Data principles](http://www.w3.org/DesignIssues/LinkedData.html), that means that the core data
-model you must use to make your data Pelagios compliant is [RDF](http://www.w3.org/RDF/).
+* Pelagios follows the [Linked Data principles](http://www.w3.org/DesignIssues/LinkedData.html), that means that the core data
+  model you must use to make your data Pelagios compliant is [RDF](http://www.w3.org/RDF/).
 
 [...]
 
