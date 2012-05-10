@@ -42,7 +42,30 @@ In practice, however, the process will depend a lot on the type of data you are 
 unique case. Likely the best way to get started is therefore to learn from the examples of our existing partners, who have 
 already gone through the alignment process and documented their experiences on our project blog:
 
-[...links...]
+#### Arachne
+
+* Download via: http://arachne.uni-koeln.de/drupal/node/235#arachnePelagiosCooperation (sub "Pelagios Arachne cooperation Results")
+
+#### CLAROS
+
+* RDF (content negotion): http://data.clarosnet.org/graph/http://data.clarosnet.org/graph/pelagios
+
+#### Google Ancient Places
+
+* Download via: http://googleancientplaces.wordpress.com/project-data/
+
+#### Nomisma
+
+* RDF XML: http://nomisma.org/nomisma.org.pelagios.rdf
+
+#### Perseus
+
+* Download via: http://www.perseus.tufts.edu/hopper/opensource/download#annotations (sub "Pleiades Ancient Places geospacial datasets")
+
+#### SPQR
+
+* Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Aegyptens (HGV) - download TAR+gzip (XML RDF, one file per annotation): http://spqr.cerch.kcl.ac.uk/wp-uploads/2011/10/hgv.tar.gz
+* Inscriptions of Aphrodisias and Inscriptions of Roman Tripolitania - download tar+gzip (XML RDF, one file per annotation): http://spqr.cerch.kcl.ac.uk/wp-uploads/2011/10/iAphIRT_RDF.tar.gz
 
 ### 3. Publishing as RDF
 
