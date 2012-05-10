@@ -41,7 +41,7 @@ We are grateful to the folks at both Pleiades and GeoNames for making this work 
 
 ## What's the Relationship between Pleiades and Pleiades+
 
-Pleiades (http://pleiades.stoa.org/), a project that is digitizing the Barrington Atlas of the Greek and Roman World (R.J.A. Talbert, ed., Princeton, 2000), is in the process of putting on line the most extensive and accurate coverage of ancient locations published thus far. As such it will provide the basic gazetteer for GAP’s identification of ancient places in the Google Books corpus. Yet, in its present form there are two significant drawbacks to using Pleiades that GAP initially must overcome.
+Pleiades (http://pleiades.stoa.org/), a project that has digitized the _Barrington Atlas of the Greek and Roman World_ (R.J.A. Talbert, ed., Princeton, 2000), has put on line, and is now openly curating and expanding, the most extensive and accurate coverage of ancient locations yet published. As such it will provide the basic gazetteer for GAP’s identification of ancient places in the Google Books corpus. Yet, in its present form there are two significant drawbacks to using Pleiades that GAP initially must overcome.
 
 The first is that Pleiades does not currently provide specific coordinates but only the grid square of each location in the Barrington Atlas. This has implications for the plotting of locations and, consequently, the clustering mechanics upon which GAP’s place resolving algorithm is based. The good news is, however, that Pleiades is working in conjunction with the Digital Atlas of Roman and Medieval Civilization (DARMC) in order to provide these coordinates (see: http://pleiades.stoa.org/Members/sgillies/news-items/first-coordinates-from-darmc). For the time being, then, we will have to make do with a grid square centroid that broadly suffices for calculating the GAP algorithm – but we keep our fingers crossed that very soon we’ll be able to draw upon the specific coordinates used of each ancient location mapped in Pleiades.
 
@@ -67,6 +67,5 @@ a. The unnormalized toponym, (mandatory)
 a. The source [Pleiades | GeoNames ] (mandatory)
 a. The GeoNames Id (mandatory if Geonames is the source)
 a. The Pleaides centroid x, y (where known)
-
 
 
