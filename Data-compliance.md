@@ -78,7 +78,7 @@ as well as _technical_ aspects to consider in this regard:
 From a conceptual point of view, you need to familiarize yourself with the "mental model" behind the Pelagios network of data, which
 consists of _Places_, _Place References_ and _Datasets_:
 
-* __Places__: [...]
+* __Places__: As far as Pelagios is concerned, a Place is an entity represented in the Gazetteer, uniquely identified by a URI.
 
 * __Place References__: A place reference is simply a statement that expresses the fact that a particular piece of data (i.e. a segment of 
 text in your text collection, an image in your collection of digitzed photographs, a record in your archaeological object database,
