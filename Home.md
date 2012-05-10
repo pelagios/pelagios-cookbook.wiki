@@ -20,7 +20,13 @@ Pelagios Phase 1 develops a common way of referring to ancient places in online 
 - [Ure Museum](http://www.reading.ac.uk/Ure/index.php): the University of Reading's Museum of ancient Greek, Egyptian & a little Roman stuff
 
 ## [[How Can I Join?]]
+What it takes to publish data that conforms to Pelagios patterns, works with Pelagios tools, and connects your content with that of other Pelagios partners.
 
-## [[How to Embed Widgets]]
+## Using PELAGIOS
+
+### [[Application Programming Interfaces]]
+### [[Create Data|How-Can-I-Join?]]
+### [[Get Data|Aligning-Data-with-Pleiades:-Real-World-Examples]]
+### [[How to Embed Widgets]]
 
 ## [[Pleiades+|Pleiades--"Plus"]]
