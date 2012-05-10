@@ -45,6 +45,7 @@ already gone through the alignment process and documented their experiences on o
 #### Arachne
 
 * Download via: http://arachne.uni-koeln.de/drupal/node/235#arachnePelagiosCooperation (sub "Pelagios Arachne cooperation Results")
+* Process description: "[Creating the Pleiades to Arachne annotation](http://pelagios-project.blogspot.co.uk/2011/07/creating-pleiades-to-arachne-annotation.html)" and "[An Update for the Arachne-Pleiades annotations](http://pelagios-project.blogspot.co.uk/2011/08/update-for-arachne-pleiades-annotations.html)".
 
 #### CLAROS
 
