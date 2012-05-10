@@ -16,9 +16,9 @@ format. This may involve different stages of data preparation, depending on if -
 information about the places it relates to. At the end of this data preparation process, you need to have
 achieved the following three steps:
 
-1. Your data is __accessible over the Web__, with stable URLs.
-2. Place references in your data are __aligned with our central Gazetteer__. 
-3. Place references __are expressed in RDF__, according to the Pelagios recommendations__
+1. Your data is __accessible over the Web__, with stable URIs
+2. Place references in your data are __aligned with our central Gazetteer__
+3. Place references __are expressed in RDF__, according to the Pelagios recommendations
 
 ### 1. Making Data Accessible Over the Web
 
@@ -47,7 +47,24 @@ already gone through the alignment process and documented their experiences on o
 ### 3. Publishing as RDF
 
 Once you have a working process that matches your place references to Pleiades, you need to export them into a common open
-data format. By publishing them online, you enable Pelagios to pick them up and include them into the API. Regarding the format,
+data format. There are _conceptual_ as well as _technical_ aspects to consider in this regard:
+
+From a conceptual point of view, you need to familiarize yourself with the "mental model" behind the Pelagios network of data:
+
+* __Place references__: In Pelagios, a place reference is simply a statement that expresses the fact that a particular piece
+of data (i.e. a segment of text in your text collection, an image in your collection of digitzed photographs, a record in your
+archaeological object database, etc.) bears some kind of relation to a particular place. I.e. it is a nothing else than a link
+between a URI in Pleiades and the URI to your data. 
+
+Pelagios organizes place references into so-called _datasets_. references: statements that Datasets may also be structured into subsets, and carry additional metadata such as a title, a description, or license information. It is important to note that PELAGIOS datasets do not hold the data itself (or copies of it). They only consist of the place references plus (optionally) a minimum of metadata about the data related to the place.
+
+
+
+By publishing them online, you enable Pelagios to pick them up and include them into the API.
+
+
+
+ Regarding the format,
 there are a small number of mandatory requirements you must follow, and several optional ones you may wish to consider in order
 to make your data more useful to users.
 
@@ -56,7 +73,12 @@ __Mandatory Requirements:__
 * Pelagios follows the [Linked Data principles](http://www.w3.org/DesignIssues/LinkedData.html), that means that the core data
   model you must use to make your data Pelagios compliant is [RDF](http://www.w3.org/RDF/).
 
+* 
+
 [...]
+
+
+statements that express the fact that a particular piece of data (e.g. a record in an archaeological object database, a segment of text in an online book archive, an image in a collection of digitzed photographs, etc.) bears some kind of relation to a particular place. Datasets may also be structured into subsets, and carry additional metadata such as a title, a description, or license information. It is important to note that PELAGIOS datasets do not hold the data itself (or copies of it). They only consist of the place references plus (optionally) a minimum of metadata about the data related to the place.
 
 ## Data Examples
 
