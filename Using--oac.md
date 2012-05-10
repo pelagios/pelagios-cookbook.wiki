@@ -1,3 +1,3 @@
-# Expressing Place References Using OAC
+# Expressing Place References with OAC
 
 [...]
