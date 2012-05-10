@@ -105,6 +105,14 @@ __Mandatory Requirements:__
 
 * [...VoID...]
 
+__Optional Additions__
+
+* [...Labeling...]
+
+* [...Dataset subdivisions?...]
+
+* [...Typing (work in progress?)...]
+
 
 ## Data Examples
 
