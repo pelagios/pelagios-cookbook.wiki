@@ -46,8 +46,10 @@ already gone through the alignment process and documented their experiences on o
 
 ### 3. Publishing as RDF
 
-[...]
+Once you have a working process that matches your place references to Pleiades, you need to export them into a common open
+data format. By publishing them online, you enable Pelagios to pick them up and include them into the API. 
 
+[...]
 
 
 
