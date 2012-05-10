@@ -1,5 +1,6 @@
 # Data Compliance
 
+Pelagios is a Digital Classics network which aims to interconnect scholarly resources from the domain of Ancient World
 research through the places they refer to. In principle, any dataset that contains references to places in the ancient 
 world can join the Pelagios data network. Some examples for this are:
 
@@ -40,7 +41,37 @@ includes them), and maybe even manual inspection (if the size of your dataset do
 In practice, however, the process will depend a lot on the type of data you are dealing with, and may even be specific to your
 unique case. Likely the best way to get started is therefore to learn from the examples of our existing partners, who have 
 already gone through the alignment process and documented their experiences on our project blog. You can find a list of
-these blog posts (including brief descriptions of the characteristics of the respective datasets) [here](Aligning-Data-with-Pleiades:-Real-World-Examples).
+these blog posts (including brief descriptions of the characteristics of the respective datasets) [here](Aligning-Data-Examples).
+
+#### Arachne
+
+* Download via: http://arachne.uni-koeln.de/drupal/node/235#arachnePelagiosCooperation (sub "Pelagios Arachne cooperation Results")
+* Process description: "[Creating the Pleiades to Arachne annotation](http://pelagios-project.blogspot.co.uk/2011/07/creating-pleiades-to-arachne-annotation.html)" and "[An Update for the Arachne-Pleiades annotations](http://pelagios-project.blogspot.co.uk/2011/08/update-for-arachne-pleiades-annotations.html)".
+
+#### CLAROS
+
+* RDF (content negotion): http://data.clarosnet.org/graph/http://data.clarosnet.org/graph/pelagios
+
+#### Google Ancient Places
+
+* Download via: http://googleancientplaces.wordpress.com/project-data/
+* Process description: "[Pleiades+ : adapting the ancient world gazetteer for GAP](http://googleancientplaces.wordpress.com/2011/01/24/pleiades-adapting-the-ancient-world-gazetteer-for-gap-%E2%80%93-by-leif-isaksen/)", "[Some progress on geo-resolution](http://googleancientplaces.wordpress.com/2011/02/14/some-progress-on-geo-resolution/)", and "[Matching lexicons to gazetteers](http://googleancientplaces.wordpress.com/2011/04/18/matching-lexicons-to-gazetteers/)".
+
+#### Nomisma
+
+* RDF XML: http://nomisma.org/nomisma.org.pelagios.rdf
+* Process description: "[Nomisma.org Annotations](http://pelagios-project.blogspot.co.uk/2011/05/nomismaorg-annotations.html)" and "[Adding more Nomisma Annotations to Pelagios: Direct links to Hoards](http://pelagios-project.blogspot.co.uk/2011/10/adding-more-nomisma-annotations-to.html)"
+
+#### Perseus
+
+* Download via: http://www.perseus.tufts.edu/hopper/opensource/download#annotations (sub "Pleiades Ancient Places geospacial datasets")
+* Process description: "[Perseus and Pelagios](http://pelagios-project.blogspot.co.uk/2011/11/perseus-and-pelagios.html)".
+
+#### SPQR
+
+* Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Aegyptens (HGV) - download TAR+gzip (XML RDF, one file per annotation): http://spqr.cerch.kcl.ac.uk/wp-uploads/2011/10/hgv.tar.gz
+* Inscriptions of Aphrodisias and Inscriptions of Roman Tripolitania - download tar+gzip (XML RDF, one file per annotation): http://spqr.cerch.kcl.ac.uk/wp-uploads/2011/10/iAphIRT_RDF.tar.gz
+* Process description: "[SPQR triples - inscriptions and papyri](http://pelagios-project.blogspot.co.uk/2011/11/spqr-triples-inscriptions-and-papyri.html)".
 
 ### 3. Publishing as RDF
 
