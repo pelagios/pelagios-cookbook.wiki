@@ -12,8 +12,8 @@ world can join the Pelagios data network. Some examples for this are:
 ## How Can I Join the Pelagios Network of Data
 
 In order to connect your data to Pelagios, you need to expose the place references contained in your data in a common open data
-format. This may involve different stages of data preparation, depending on if - and how - your data already includes explict
-information about the places it relates to. At the end of this data preparation process, you need to have
+format. This may involve different stages of data preparation, depending on if your data is already available online, and whether
+it already includes explict information about the places it relates to. At the end of this data preparation process, you need to have
 achieved the following three steps:
 
 1. Your data is __accessible over the Web__, with stable URIs
@@ -79,13 +79,13 @@ as well as _technical_ aspects to consider in this regard:
 From a conceptual point of view, you need to familiarize yourself with the "mental model" behind the Pelagios network of data, which
 consists of _Places_, _Place References_ and _Datasets_:
 
-* __Places__: [...]
+* __Places__: As far as Pelagios is concerned, a Place is an entity represented in the Gazetteer, uniquely identified by a URI.
 
-* __Place references__: A place reference is a statement that expresses the fact that a particular piece of data (i.e. a segment of 
+* __Place References__: A place reference is simply a statement that expresses the fact that a particular piece of data (i.e. a segment of 
 text in your text collection, an image in your collection of digitzed photographs, a record in your archaeological object database,
-etc.) bears some kind of relation to a particular place. I.e. it is a nothing else than a link between a Place, and a URI to your data. 
+etc.) bears some kind of relation to a particular place. I.e. it is a nothing else than a link between a Place URI, and a URI to your data. 
 
-* __Datasets__: Pelagios organizes place references into so-called _Datasets_. Datasets are simply containers that organize Place References
+* __Datasets__: Pelagios organizes place references into so-called _Datasets_. Datasets are containers that organize Place References
 into logical groups, and which carry additional metadata such as a title, a description, or license information. In the most basic case,
 you may define a single dataset which holds all your Place References. However it may also make sense to structure your dataset into subsets,
 e.g. for different parts of your collection, or according to other logical criteria.
