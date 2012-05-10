@@ -19,7 +19,7 @@ Pelagios Phase 1 develops a common way of referring to ancient places in online 
 - [SPQR](http://spqr.cerch.kcl.ac.uk/): from Roman inscriptions to resource descriptions
 - [Ure Museum](http://www.reading.ac.uk/Ure/index.php): the University of Reading's Museum of ancient Greek, Egyptian & a little Roman stuff
 
-## [[Data Compliance]]
+## [[How Do I Join?|How-do-i-join]]
 
 ## [[How to Embed Widgets]]
 
