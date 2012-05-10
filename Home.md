@@ -6,4 +6,4 @@
 
 ## [[How to Embed Widgets]]
 
-## [[Pleiades+]]
+## [[Pleiades+|Pleiades--"Plus"]]
