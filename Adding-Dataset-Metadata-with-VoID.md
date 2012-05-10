@@ -1,4 +1,4 @@
-# Adding Structural Metadata using VoID
+# Adding Dataset Metadata with VoID
 
 Pelagios 2 will use the [VoID vocabulary](http://vocab.deri.ie/void) to add structural metadata to datasets.
 
