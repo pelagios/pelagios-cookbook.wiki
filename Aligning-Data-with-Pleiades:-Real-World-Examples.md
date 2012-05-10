@@ -34,6 +34,10 @@ The following PELAGIOS partners have released provisional RDF data that annotate
 * Inscriptions of Aphrodisias and Inscriptions of Roman Tripolitania - download tar+gzip (XML RDF, one file per annotation): http://spqr.cerch.kcl.ac.uk/wp-uploads/2011/10/iAphIRT_RDF.tar.gz
 * Process description: "[SPQR triples - inscriptions and papyri](http://pelagios-project.blogspot.co.uk/2011/11/spqr-triples-inscriptions-and-papyri.html)".
 
+## Pleiades data
+
+* Pleiades data is served to the web in HTML format via http://pleiades.stoa.org. It is also available for aggregate download in several formats (including CSV, KML, and RDF some sparser than others) via http://pleiades.stoa.org/downloads. Each Pleiades URI provides access not only to HTML versions of the corresponding information resource, but also serializations in Atom+GeoRSS, KML, JSON, and RDF (Turtle and XML). 
+
 ## Using the PELAGIOS data
 
 Tom Elliott wrote a series of blog posts during February 2012 chronicling his attempts to make use of PELAGIOS data from the partners above: http://horothesia.blogspot.com/search/label/pelagiosplay.
