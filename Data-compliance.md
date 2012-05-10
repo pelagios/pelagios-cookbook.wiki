@@ -70,26 +70,25 @@ already gone through the alignment process and documented their experiences on o
 ### 3. Publishing as RDF
 
 Once you have a working process that matches your place references to Pleiades, you need to export them into a common open
-data format. There are _conceptual_ as well as _technical_ aspects to consider in this regard:
+data format. By publishing them online, you enable Pelagios to pick them up and include them into the API. There are _conceptual_
+as well as _technical_ aspects to consider in this regard:
 
-From a conceptual point of view, you need to familiarize yourself with the "mental model" behind the Pelagios network of data:
+From a conceptual point of view, you need to familiarize yourself with the "mental model" behind the Pelagios network of data, which
+consists of _Places_, _Place References_ and _Datasets_:
 
-* __Place references__: In Pelagios, a place reference is simply a statement that expresses the fact that a particular piece
-of data (i.e. a segment of text in your text collection, an image in your collection of digitzed photographs, a record in your
-archaeological object database, etc.) bears some kind of relation to a particular place. I.e. it is a nothing else than a link
-between a URI in Pleiades and the URI to your data. 
+* __Places__: [...]
 
-Pelagios organizes place references into so-called _datasets_. references: statements that Datasets may also be structured into subsets, and carry additional metadata such as a title, a description, or license information. It is important to note that PELAGIOS datasets do not hold the data itself (or copies of it). They only consist of the place references plus (optionally) a minimum of metadata about the data related to the place.
+* __Place references__: A place reference is a statement that expresses the fact that a particular piece of data (i.e. a segment of 
+text in your text collection, an image in your collection of digitzed photographs, a record in your archaeological object database,
+etc.) bears some kind of relation to a particular place. I.e. it is a nothing else than a link between a Place, and a URI to your data. 
 
+* __Datasets__: Pelagios organizes place references into so-called _Datasets_. Datasets are simply containers that organize Place References
+into logical groups, and which carry additional metadata such as a title, a description, or license information. In the most basic case,
+you may define a single dataset which holds all your Place References. However it may also make sense to structure your dataset into subsets,
+e.g. for different parts of your collection, or according to other logical criteria.
 
-
-By publishing them online, you enable Pelagios to pick them up and include them into the API.
-
-
-
- Regarding the format,
-there are a small number of mandatory requirements you must follow, and several optional ones you may wish to consider in order
-to make your data more useful to users.
+From a technical point of view, there are a small number of mandatory requirements you must follow, and several optional ones you may
+wish to consider in order to make your data more useful to users.
 
 __Mandatory Requirements:__
 
@@ -101,8 +100,6 @@ __Mandatory Requirements:__
 [...]
 
 
-statements that express the fact that a particular piece of data (e.g. a record in an archaeological object database, a segment of text in an online book archive, an image in a collection of digitzed photographs, etc.) bears some kind of relation to a particular place. Datasets may also be structured into subsets, and carry additional metadata such as a title, a description, or license information. It is important to note that PELAGIOS datasets do not hold the data itself (or copies of it). They only consist of the place references plus (optionally) a minimum of metadata about the data related to the place.
-
 ## Data Examples
 
 [...]
@@ -110,7 +107,5 @@ statements that express the fact that a particular piece of data (e.g. a record 
 ## Tools (Work in Progress...)
 
 [...]
-
-
 
 
