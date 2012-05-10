@@ -27,7 +27,7 @@ We use this for geoparsing - identifying references to ancient places in texts. 
 
 No list of alternative toponyms is, or ever could be, complete. Names simply don't work that way. Pleiades+ is merely an attempt to add additional toponyms to Pleiades and makes no claims whatsoever about completeness. It provides about 50% more toponyms than the original Pleiades data, although the distribution tends to reflect many additional toponyms for relatively few sites, rather than many sites with one or two extra toponyms. Other things you should know are:
 
-* Currently it is only using data from a subset of GeoNames' country datasets (see list below). As a result, it is not (yet) even a full 'intersection' of Pleaides and GeoNames.
+* Currently it is only using data from a subset of GeoNames' country datasets (see list below).
 * Matching has been done automatically based on a) a toponymic match, and b) the point coordinates of GeoNames being within the grid_square of Pleiades/Barrington Atlas
 * The centroid coordinates, where present, relate to the Barrington Atlas grid square, not the place. We use these as a proxy for the location when geoparsing.
 
