@@ -1,6 +1,5 @@
 # Data Compliance
 
-Pelagios is a Digital Classics network which aims to interconnect scholarly resources from the domain of Ancient World 
 research through the places they refer to. In principle, any dataset that contains references to places in the ancient 
 world can join the Pelagios data network. Some examples for this are:
 
@@ -9,22 +8,22 @@ world can join the Pelagios data network. Some examples for this are:
 * Database records that describe objects that are located at - or which originate from - an ancient place (e.g. archaeological finds)
 * Any other piece of data that bears a relation to a particular ancient place
 
-## How Can I Join the Pelagios Network of Data
+## How Can I Join the Pelagios Network of Data?
 
 In order to connect your data to Pelagios, you need to expose the place references contained in your data in a common open data
 format. This may involve different stages of data preparation, depending on if your data is already available online, and whether
 it already includes explict information about the places it relates to. At the end of this data preparation process, you need to have
 achieved the following three steps:
 
-1. Your data is __accessible over the Web__, with stable URIs
-2. Place references in your data are __aligned with our central Gazetteer__
+1. Your data is __accessible over the Web__, with stable [URIs](http://de.wikipedia.org/wiki/Uniform_Resource_Identifier)
+2. Place references in your data are __aligned with the Pleiades Gazetteer of the Ancient World__
 3. Place references __are expressed in RDF__, according to the Pelagios recommendations
 
 ### 1. Making Data Accessible Over the Web
 
 It is important to note that Pelagios __will not hold any of your data__ (or copies of it). It only holds the place
 references (plus, optionally, a minimum of metadata about each piece of data referencing a place). In order to be of
-any use to Pelagios users, your data therefore needs to be accessible online, with stable URLs Pelagios can link to. 
+any use to Pelagios users, your data therefore needs to be accessible online, with stable URIs Pelagios can link to. 
 
 ### 2. Aligning Data With Pleiades 
 
@@ -100,9 +99,21 @@ __Mandatory Requirements:__
 * Pelagios follows the [Linked Data principles](http://www.w3.org/DesignIssues/LinkedData.html), that means that the core data
   model you must use to make your data Pelagios compliant is [RDF](http://www.w3.org/RDF/).
 
-* 
+* Pelagios uses the concept of __Annotations__ to model Place References. This should underline to the fact that a reference must not
+  necessarily be understood as certain, but may be a subjective assertion; or that it may be machine-generated and thus subject to error.
+  Technically, we express Place References with the [Open Annotation Collaboration](http://www.openannotation.org/spec/beta/)
+  RDF model. Detailed documentation and Pelagios-specific examples for using OAC for Place References is [here](Expressing-Place-References-with-OAC).
 
-[...]
+* In order to express Dataset metadata (including dataset partitions), Pelagios uses [VoID - the Vocabulary of Interlinked
+  Datasets](http://www.w3.org/TR/void/). Detailed documentation and Pelagios-specific examples for using VoID is [here](Adding-Dataset-Metadata-with-VoID).
+
+__Optional Additions__
+
+* [...Labeling...]
+
+* [...Dataset subdivisions?...]
+
+* [...Typing (work in progress?)...]
 
 
 ## Data Examples
