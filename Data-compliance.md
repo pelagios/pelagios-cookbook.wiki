@@ -70,7 +70,22 @@ already gone through the alignment process and documented their experiences on o
 ### 3. Publishing as RDF
 
 Once you have a working process that matches your place references to Pleiades, you need to export them into a common open
-data format. By publishing them online, you enable Pelagios to pick them up and include them into the API. 
+data format. By publishing them online, you enable Pelagios to pick them up and include them into the API. Regarding the format,
+there are a small number of mandatory requirements you must follow, and several optional ones you may wish to consider in order
+to make your data more useful to users.
+
+__Mandatory Requirements:__
+
+* Pelagios follows the [Linked Data principles](http://www.w3.org/DesignIssues/LinkedData.html), that means that the core data
+  model you must use to make your data Pelagios compliant is [RDF](http://www.w3.org/RDF/).
+
+[...]
+
+## Data Examples
+
+[...]
+
+## Tools (Work in Progress...)
 
 [...]
 
