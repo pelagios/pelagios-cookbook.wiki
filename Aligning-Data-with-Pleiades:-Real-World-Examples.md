@@ -1,5 +1,6 @@
 # Aligning Data with Pleiades: Examples and Case Studies
 
+The following PELAGIOS partners have released provisional RDF data that annotates their content with reference to Pleiades place resources. This page provides access to those datasets, as well as links to blog posts describing how the work was done and how some people have been trying to use it.
 
 #### Arachne
 
