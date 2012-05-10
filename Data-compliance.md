@@ -41,7 +41,8 @@ includes them), and maybe even manual inspection (if the size of your dataset do
 In practice, however, the process will depend a lot on the type of data you are dealing with, and may even be specific to your
 unique case. Likely the best way to get started is therefore to learn from the examples of our existing partners, who have 
 already gone through the alignment process and documented their experiences on our project blog. You can find a list of
-these blog posts (including brief descriptions of the characteristics of the respective datasets) [here](http://github.com/pelagios/pelagios-cookbook/wiki/Aligning-Data-with-Pleiades:-Real-World-Examples).
+these blog posts (including brief descriptions of the characteristics of the respective datasets) here:
+__[Aligning Data with Pleiades: Real World Examples](http://github.com/pelagios/pelagios-cookbook/wiki/Aligning-Data-with-Pleiades:-Real-World-Examples)__.
 
 ### 3. Publishing as RDF
 
@@ -74,10 +75,12 @@ __Mandatory Requirements:__
 * Pelagios uses the concept of __Annotations__ to model Place References. This should underline to the fact that a reference to the 
   place shouldn't be considered certain, but rather a statement is being made about some kind of relation between the data and the place.
   Technically, we express Place References with the [Open Annotation Collaboration](http://www.openannotation.org/spec/beta/)
-  RDF model. Detailed documentation and Pelagios-specific examples for using OAC for Place References is [here](Expressing-Place-References-with-OAC).
+  RDF model. Detailed documentation and Pelagios-specific examples for using OAC for Place References is here:
+  __[Expressing Place References with OAC](Expressing-Place-References-with-OAC)__.
 
 * In order to express Dataset metadata (including dataset partitions), Pelagios uses [VoID - the Vocabulary of Interlinked
-  Datasets](http://www.w3.org/TR/void/). Detailed documentation and Pelagios-specific examples for using VoID is [here](Adding-Dataset-Metadata-with-VoID).
+  Datasets](http://www.w3.org/TR/void/). Detailed documentation and Pelagios-specific examples for using VoID is here:
+  __[Adding Dataset Metadata with VoID](Adding-Dataset-Metadata-with-VoID)__.
 
 __Optional Additions__
 
