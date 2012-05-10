@@ -1,6 +1,5 @@
 # Data Compliance
 
-Pelagios is a Digital Classics network which aims to interconnect scholarly resources from the domain of Ancient World 
 research through the places they refer to. In principle, any dataset that contains references to places in the ancient 
 world can join the Pelagios data network. Some examples for this are:
 
@@ -16,8 +15,8 @@ format. This may involve different stages of data preparation, depending on if y
 it already includes explict information about the places it relates to. At the end of this data preparation process, you need to have
 achieved the following three steps:
 
-1. Your data is __accessible over the Web__, with stable URIs
-2. Place references in your data are __aligned with our central Gazetteer__
+1. Your data is __accessible over the Web__, with stable [URIs](http://de.wikipedia.org/wiki/Uniform_Resource_Identifier)
+2. Place references in your data are __aligned with the Pleiades Gazetteer__
 3. Place references __are expressed in RDF__, according to the Pelagios recommendations
 
 ### 1. Making Data Accessible Over the Web
@@ -97,7 +96,7 @@ __Mandatory Requirements:__
 * Pelagios follows the [Linked Data principles](http://www.w3.org/DesignIssues/LinkedData.html), that means that the core data
   model you must use to make your data Pelagios compliant is [RDF](http://www.w3.org/RDF/).
 
-* 
+* Since Pelagios considers Place References to 
 
 [...]
 
