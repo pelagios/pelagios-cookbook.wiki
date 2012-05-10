@@ -11,8 +11,8 @@ data network. Some examples for this are
 
 ## How Can I Join the Pelagios Network of Data
 
-In order to connect your data to Pelagios, you need to expose the place references contained in your data in a format that Pelagios
-can understand. This may involve different stages of data preparation, depending on if - and how - your data already includes explict
+In order to connect your data to Pelagios, you need to expose the place references contained in your data in a common open data
+format. This may involve different stages of data preparation, depending on if - and how - your data already includes explict
 information about the places it relates to. At the end of this data preparation process, you need to have
 achieved the following three steps:
 
