@@ -41,7 +41,7 @@ includes them), and maybe even manual inspection (if the size of your dataset do
 In practice, however, the process will depend a lot on the type of data you are dealing with, and may even be specific to your
 unique case. Likely the best way to get started is therefore to learn from the examples of our existing partners, who have 
 already gone through the alignment process and documented their experiences on our project blog. You can find a list of
-these blog posts (including brief descriptions of the characteristics of the respective datasets) [here](Aligning-Data-Examples).
+these blog posts (including brief descriptions of the characteristics of the respective datasets) [here](Aligning-Data-with-Pleiades:-Real-World-Examples).
 
 #### Arachne
 
@@ -101,8 +101,8 @@ __Mandatory Requirements:__
 * Pelagios follows the [Linked Data principles](http://www.w3.org/DesignIssues/LinkedData.html), that means that the core data
   model you must use to make your data Pelagios compliant is [RDF](http://www.w3.org/RDF/).
 
-* Pelagios uses the concept of __Annotations__ to model Place References. This should underline to the fact that a reference must not
-  necessarily be understood as certain, but may be a subjective assertion; or that it may be machine-generated and thus subject to error.
+* Pelagios uses the concept of __Annotations__ to model Place References. This should underline to the fact that a reference to the 
+  place shouldn't be considered certain, but rather a statement is being made about some kind of relation between the data and the place.
   Technically, we express Place References with the [Open Annotation Collaboration](http://www.openannotation.org/spec/beta/)
   RDF model. Detailed documentation and Pelagios-specific examples for using OAC for Place References is [here](Expressing-Place-References-with-OAC).
 
