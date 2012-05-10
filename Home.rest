@@ -1,12 +1,19 @@
-# Pelagios Cookbook Wiki
+======================
+Pelagios Cookbook Wiki
+======================
 
-## [[Introduction to Pelagios]]
+-------------------------------
+[[Introduction to Pelagios]]
+-------------------------------
 
+-------------------------------
+[[Data Compliance]]
+-------------------------------
 
-## [[Data Compliance]]
+-------------------------------
+[[How to Embed Widgets]]
+-------------------------------
 
-
-## [[How to Embed Widgets]]
-
-
-## [[Pleiades+]]
+-------------------------------
+[[Pleiades+]]
+-------------------------------
