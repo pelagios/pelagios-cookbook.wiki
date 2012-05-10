@@ -13,7 +13,14 @@ data network. Some examples for this are
 
 In order to connect your data to Pelagios, you need to expose the place references contained in your data in a format that Pelagios
 can understand. This may involve different stages of data preparation, depending on if - and how - your data already includes explict
-information about the places it relates to ("geographical metadata").
+information about the places it relates to. At the end of this data preparation process, you need to have
+achieved the following three steps:
+
+* __Place references in your data are explicit__. For example, if your data is a text collection in TEI format, marked up with 
+  &lt;placeName&gt; elements; or if it is database records which include geographical metadata (e.g. something similar to
+  a Dublin Core "spatial" or "coverage" field) this step is essentially done. 
+* __Place references in your data are aligned with our central Gazetteer__. [...]
+* __Place references are expressed in RDF__, according to the Pelagios recommendations. [...]
 
 ### Data Alignment: Pleiades
 
