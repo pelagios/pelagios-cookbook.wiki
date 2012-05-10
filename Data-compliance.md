@@ -80,7 +80,7 @@ consists of _Places_, _Place References_ and _Datasets_:
 
 * __Places__: [...]
 
-* __Place references__: A place reference is a statement that expresses the fact that a particular piece of data (i.e. a segment of 
+* __Place References__: A place reference is a statement that expresses the fact that a particular piece of data (i.e. a segment of 
 text in your text collection, an image in your collection of digitzed photographs, a record in your archaeological object database,
 etc.) bears some kind of relation to a particular place. I.e. it is a nothing else than a link between a Place, and a URI to your data. 
 
