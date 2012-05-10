@@ -16,9 +16,9 @@ format. This may involve different stages of data preparation, depending on if -
 information about the places it relates to. At the end of this data preparation process, you need to have
 achieved the following three steps:
 
-1. __Your data is accessible over the Web, with stable URLs.__
-2. __Place references in your data are aligned with our central Gazetteer.__ 
-3. __Place references are expressed in RDF, according to the Pelagios recommendations.__
+1. Your data is __accessible over the Web__, with stable URLs.
+2. Place references in your data are __aligned with our central Gazetteer__. 
+3. Place references __are expressed in RDF__, according to the Pelagios recommendations__
 
 ### 1. Making Data Accessible Over the Web
 
@@ -28,10 +28,16 @@ any use to Pelagios users, your data therefore needs to be accessible online, wi
 
 ### 2. Aligning Data With Pleiades 
 
-The key behind connectivity in PELAGIOS - and the reason why it is a network, not just a list of links - is the alignment
+The key behind connectivity in Pelagios - and the reason why it is a network, not just a list of links - is the alignment
 of the  place references to a common place directory: the [Pleiades Gazetteer](http://pleiades.stoa.org). By expressing
-each place reference in PELAGIOS in the form of a Pleiades link, the otherwise disjoint datasets are joined up to an 
+each place reference in Pelagios in the form of a Pleiades link, the otherwise disjoint datasets are joined up to an 
 interconnected graph, with Pleiades as the central backbone.
+
+Potentially, the alignment with Pleiades is the most complex step in the data preparation process. [...]
+
+### 3. Publishing as RDF
+
+[...]
 
 
 
