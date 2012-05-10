@@ -2,7 +2,7 @@
 
 Pelagios is a Digital Classics network which aims to interconnect scholarly resources from the domain of Ancient World 
 research through the places they refer to. In principle, any dataset that contains references to places in the ancient 
-world can join the Pelagios data network. Some examples for this are 
+world can join the Pelagios data network. Some examples for this are:
 
 * Text collections that include mentions of ancient places in text
 * Image collections that depict ancient places in photographs, drawings or maps
