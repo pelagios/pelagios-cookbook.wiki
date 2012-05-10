@@ -39,7 +39,8 @@ includes them), and maybe even manual inspection (if the size of your dataset do
 
 In practice, however, the process will depend a lot on the type of data you are dealing with, and may even be specific to your
 unique case. Likely the best way to get started is therefore to learn from the examples of our existing partners, who have 
-already gone through the alignment process and documented their experiences on our project blog:
+already gone through the alignment process and documented their experiences on our project blog. You can find a list of
+these blog posts (including brief descriptions of the characteristics of the respective datasets) [here](Aligning-Data-Examples).
 
 #### Arachne
 
