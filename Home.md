@@ -22,7 +22,7 @@ Pelagios Phase 1 develops a common way of referring to ancient places in online 
 ## [[How Can I Join?]]
 What it takes to publish data that conforms to Pelagios patterns, works with Pelagios tools, and connects your content with that of other Pelagios partners.
 
-## Using PELAGIOS
+## Using Pelagios
 
 - [[Linking Your Data to Pelagios|How-Can-I-Join?]]
 - [[Get Data|Aligning-Data-with-Pleiades:-Real-World-Examples]]

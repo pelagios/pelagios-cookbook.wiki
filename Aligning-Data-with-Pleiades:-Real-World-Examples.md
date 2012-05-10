@@ -1,8 +1,8 @@
 # Aligning Data with Pleiades: Examples and Case Studies
 
-The following PELAGIOS partners have released provisional RDF data that annotates their content with reference to Pleiades place resources. This page provides access to those datasets, as well as links to blog posts describing how the work was done and how some people have been trying to use it.
+The following Pelagios partners have released provisional RDF data that annotates their content with reference to Pleiades place resources. This page provides access to those datasets, as well as links to blog posts describing how the work was done and how some people have been trying to use it.
 
-## PELAGIOS datasets currently available 
+## Pelagios datasets currently available 
 
 ### Arachne
 
@@ -38,7 +38,7 @@ The following PELAGIOS partners have released provisional RDF data that annotate
 
 * Pleiades data is served to the web in HTML format via http://pleiades.stoa.org. It is also available for aggregate download in several formats (including CSV, KML, and RDF some sparser than others) via http://pleiades.stoa.org/downloads. Each Pleiades URI provides access not only to HTML versions of the corresponding information resource, but also serializations in Atom+GeoRSS, KML, JSON, and RDF (Turtle and XML). 
 
-## Using the PELAGIOS data
+## Using the Pelagios data
 
-Tom Elliott wrote a series of blog posts during February 2012 chronicling his attempts to make use of PELAGIOS data from the partners above: http://horothesia.blogspot.com/search/label/pelagiosplay.
+Tom Elliott wrote a series of blog posts during February 2012 chronicling his attempts to make use of Pelagios data from the partners above: http://horothesia.blogspot.com/search/label/pelagiosplay.
 
