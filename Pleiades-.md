@@ -1,1 +1,0 @@
-Pleiades+ is a toponym extension to Pleiades based on [GeoNames](http://www.geonames.org/) that is a spinoff output of Google Ancient Places.
