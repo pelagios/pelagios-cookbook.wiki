@@ -54,6 +54,7 @@ already gone through the alignment process and documented their experiences on o
 #### Google Ancient Places
 
 * Download via: http://googleancientplaces.wordpress.com/project-data/
+* Process description: "[Pleiades+ : adapting the ancient world gazetteer for GAP](http://googleancientplaces.wordpress.com/2011/01/24/pleiades-adapting-the-ancient-world-gazetteer-for-gap-%E2%80%93-by-leif-isaksen/)", "[Some progress on geo-resolution](http://googleancientplaces.wordpress.com/2011/02/14/some-progress-on-geo-resolution/)", and "[Matching lexicons to gazetteers](http://googleancientplaces.wordpress.com/2011/04/18/matching-lexicons-to-gazetteers/)".
 
 #### Nomisma
 
