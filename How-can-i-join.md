@@ -1,4 +1,4 @@
-# Data Compliance
+# How Can I Join?
 
 Pelagios is a Digital Classics network which aims to interconnect scholarly resources from the domain of Ancient World
 research through the places they refer to. In principle, any dataset that contains references to places in the ancient 
