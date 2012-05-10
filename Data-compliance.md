@@ -64,6 +64,7 @@ already gone through the alignment process and documented their experiences on o
 #### Perseus
 
 * Download via: http://www.perseus.tufts.edu/hopper/opensource/download#annotations (sub "Pleiades Ancient Places geospacial datasets")
+* Process description: "[Perseus and Pelagios](http://pelagios-project.blogspot.co.uk/2011/11/perseus-and-pelagios.html)".
 
 #### SPQR
 
