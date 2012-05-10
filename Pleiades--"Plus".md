@@ -7,6 +7,13 @@ Pleiades+ ("Pleiades Plus") is a toponym extension to [Pleiades](http://pleiades
 * An Excel file, posted on WordPress: http://googleancientplaces.files.wordpress.com/2011/05/pleiadesplus2.xlsx
 * Derivative of the above, a JSON file containing 1678 cross-references between Pleiades and Geonames: http://atlantides.org/trac/pleiades/wiki/IdentifierMapping
 
+## Availability (License)
+
+In the interests of openness and collaboration we are making Pleiades+ freely available under a CC-zero license. This essentially means that you can do whatever you like with it but please take into account the HEALTH WARNING and remember that it's always polite to give attribution, even when you don't have to. It's also good scholarly practice.
+
+> To the extent possible under law, Leif Isaksen has waived all copyright and related or neighboring rights to
+> Pleiades+. This work is published from: United Kingdom.
+
 ## What is it?
 
 Pleiades+ is a toponym extension to Pleiades based on GeoNames that is a spinoff output of GAP. Pleiades provides URIs for ancient places, but (as yet) has only limited alternative toponyms. GeoNames is a much larger gazetteer of (mainly contemporary) locations, some with historic equivalents, and a much richer array of alternative toponyms. Pleiades+ attempts to match Pleiades and GeoNames identifiers together based on both location and toponym. When such matches are found, the additional toponyms from GeoNames are associated with the Pleiades URI.
@@ -15,9 +22,6 @@ Pleiades+ is a toponym extension to Pleiades based on GeoNames that is a spinoff
 
 We use this for geoparsing - identifying references to ancient places in texts. This is a two step process in which we must first tag possible references based on a string match with any entry in gazetteer. Secondly, where the same name may refer to multiple places we need to identify which is the correct one. This is partly done by taking into account places nearby so in both cases the more tags we have, the better our results. Increasing the number of toponyms increases the tagging rate which is good news for us. We also hope it will be useful for other people using digital identifiers for places in the ancient world.
 
-## Availability
-
-In the interests of openness and collaboration we are making Pleiades+ freely available under a CC-zero license. This essentially means that you can do whatever you like with it but please take into account the HEALTH WARNING and remember that it's always polite to give attribution, even when you don't have to. It's also good scholarly practice.
 
 ## HEALTH WARNING
 
@@ -62,7 +66,6 @@ c. The unnormalized toponym, (mandatory)
 d. The source [Pleiades | GeoNames ] (mandatory)
 e. The GeoNames Id (mandatory if Geonames is the source)
 f. The Pleaides centroid x, y (where known)
-
 
 
 
