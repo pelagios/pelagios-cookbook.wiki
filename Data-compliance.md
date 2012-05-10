@@ -101,9 +101,10 @@ __Mandatory Requirements:__
 * Pelagios uses the concept of __Annotations__ to model Place References. This should underline to the fact that a reference must not
   necessarily be understood as certain, but may be a subjective assertion; or that it may be machine-generated and thus subject to error.
   Technically, we express Place References with the [Open Annotation Collaboration](http://www.openannotation.org/spec/beta/)
-  RDF model.
+  RDF model. Detailed documentation and Pelagios-specific examples for using OAC for Place References is [here](Using--OAC).
 
-* [...VoID...]
+* In order to express Dataset metadata (including dataset partitions), Pelagios uses [VoID - the Vocabulary of Interlinked
+  Datasets](http://www.w3.org/TR/void/). Detailed documentation and Pelagios-specific examples for using VoID is [here](Using--VoID).
 
 __Optional Additions__
 
