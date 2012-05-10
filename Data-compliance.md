@@ -33,7 +33,7 @@ of the  place references to a common place directory: the [Pleiades Gazetteer](h
 each place reference in Pelagios in the form of a Pleiades link, the otherwise disjoint datasets are joined up to an 
 interconnected graph, with Pleiades as the central backbone.
 
-Potentially, the alignment with Pleiades will be the most complex step in the data preparation process. A typical scenario 
+Potentially, the alignment with Pleiades will be the most complex step in your data preparation process. A typical scenario 
 involves the development of scripts that match place names occuring in your data to the names and synonyms recorded in 
 Pleiades and/or [Pleiades+](Pleiades--"Plus"), possibly followed by disambiguation based on coordinates (in case your data 
 includes them), and maybe even manual inspection (if the size of your dataset doesn't make this impractical or unfeasible).
