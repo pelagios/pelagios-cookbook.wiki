@@ -20,7 +20,13 @@ achieved the following three steps:
 * __Place references in your data are aligned with our central Gazetteer.__ 
 * __Place references are expressed in RDF, according to the Pelagios recommendations.__
 
-### Data Alignment: Pleiades
+### Making Data Accessible Over the Web
+
+It is important to note that Pelagios __will not hold any of your data__ (or copies of it). It only holds the place
+references (plus, optionally, a minimum of metadata about each piece of data referencing a place). In order to be of
+any use to Pelagios users, your data therefore needs to be accessible online, with stable URLs Pelagios can link to. 
+
+### Aligning Data With Pleiades 
 
 The key behind connectivity in PELAGIOS - and the reason why it is a network, not just a list of links - is the alignment
 of the  place references to a common place directory: the [Pleiades Gazetteer](http://pleiades.stoa.org). By expressing
