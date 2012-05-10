@@ -80,11 +80,11 @@ consists of _Places_, _Place References_ and _Datasets_:
 
 * __Places__: [...]
 
-* __Place References__: A place reference is a statement that expresses the fact that a particular piece of data (i.e. a segment of 
+* __Place References__: A place reference is simply a statement that expresses the fact that a particular piece of data (i.e. a segment of 
 text in your text collection, an image in your collection of digitzed photographs, a record in your archaeological object database,
 etc.) bears some kind of relation to a particular place. I.e. it is a nothing else than a link between a Place, and a URI to your data. 
 
-* __Datasets__: Pelagios organizes place references into so-called _Datasets_. Datasets are simply containers that organize Place References
+* __Datasets__: Pelagios organizes place references into so-called _Datasets_. Datasets are containers that organize Place References
 into logical groups, and which carry additional metadata such as a title, a description, or license information. In the most basic case,
 you may define a single dataset which holds all your Place References. However it may also make sense to structure your dataset into subsets,
 e.g. for different parts of your collection, or according to other logical criteria.
