@@ -33,12 +33,23 @@ of the  place references to a common place directory: the [Pleiades Gazetteer](h
 each place reference in Pelagios in the form of a Pleiades link, the otherwise disjoint datasets are joined up to an 
 interconnected graph, with Pleiades as the central backbone.
 
-Potentially, the alignment with Pleiades is the most complex step in the data preparation process. [...]
+Potentially, the alignment with Pleiades will be the most complex step in your data preparation process. A typical scenario 
+involves the development of scripts that match place names occuring in your data to the names and synonyms recorded in 
+Pleiades and/or [Pleiades+](Pleiades--"Plus"), possibly followed by disambiguation based on coordinates (in case your data 
+includes them), and maybe even manual inspection (if the size of your dataset doesn't make this impractical or unfeasible).
+
+In practice, however, the process will depend a lot on the type of data you are dealing with, and may even be specific to your
+unique case. Likely the best way to get started is therefore to learn from the examples of our existing partners, who have 
+already gone through the alignment process and documented their experiences on our project blog:
+
+[...links...]
 
 ### 3. Publishing as RDF
 
-[...]
+Once you have a working process that matches your place references to Pleiades, you need to export them into a common open
+data format. By publishing them online, you enable Pelagios to pick them up and include them into the API. 
 
+[...]
 
 
 
