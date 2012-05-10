@@ -87,11 +87,6 @@ __Optional Additions__
 
 * [...Typing (work in progress?)...]
 
-
-## Data Examples
-
-[...]
-
 ## Tools (Work in Progress...)
 
 [...]
