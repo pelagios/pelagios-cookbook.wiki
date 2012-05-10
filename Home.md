@@ -24,9 +24,8 @@ What it takes to publish data that conforms to Pelagios patterns, works with Pel
 
 ## Using PELAGIOS
 
-### [[Application Programming Interfaces]]
-### [[Create Data|How-Can-I-Join?]]
-### [[Get Data|Aligning-Data-with-Pleiades:-Real-World-Examples]]
-### [[How to Embed Widgets]]
+- [[Linking Your Data to Pelagios|How-Can-I-Join?]]
+- [[Get Data|Aligning-Data-with-Pleiades:-Real-World-Examples]]
+- [[Get Tools for Using Pelagios Data]]
 
 ## [[Pleiades+|Pleiades--"Plus"]]
