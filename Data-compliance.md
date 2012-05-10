@@ -16,11 +16,9 @@ format. This may involve different stages of data preparation, depending on if -
 information about the places it relates to. At the end of this data preparation process, you need to have
 achieved the following three steps:
 
-* __Place references in your data are explicit__. For example, if your data is a text collection in TEI format, marked up with 
-  &lt;placeName&gt; elements; or if it is database records which include geographical metadata (e.g. something similar to
-  a Dublin Core "spatial" or "coverage" field) this step is essentially done. 
-* __Place references in your data are aligned with our central Gazetteer__. [...]
-* __Place references are expressed in RDF__, according to the Pelagios recommendations. [...]
+* __Your data is accessible over the Web, with stable URLs.__
+* __Place references in your data are aligned with our central Gazetteer.__ 
+* __Place references are expressed in RDF, according to the Pelagios recommendations.__
 
 ### Data Alignment: Pleiades
 
