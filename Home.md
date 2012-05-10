@@ -12,7 +12,7 @@ Pelagios are:
 - [Fasti Online](http://www.fastionline.org/): Archaeological excavations undertaken across the Classical World since the year 2000, including sites from 12+ countries and 14 languages
 - [GAP](http://googleancientplaces.wordpress.com/about/): a Geographic Annotation Platform for reading texts spatially
 - [Nomisma](http://nomisma.org/): representing ancient coins online
-- [http://nomisma.org/](http://opencontext.org/): Web-based archaeological data publishing
+- [Open Context](http://opencontext.org/): Web-based archaeological data publishing
 - [Perseus](http://www.perseus.tufts.edu/hopper/): an evolving, open source digital library for the study of the humanities
 - [Pleiades](http://pleiades.stoa.org/): a community-built gazetteer and graph of ancient places
 - [Regnum Francorum Online](http://www.francia.ahlfeldt.se/index.php): Interactive Maps and Sources of Late Antique and Early Medieval Europe
