@@ -1,8 +1,8 @@
 # Pelagios Cookbook Wiki
 
-## [[Introduction to Pelagios]]
+## Introduction to Pelagios
 
-### Pelagios: the information superhighway for the ancient world
+__Pelagios: the information superhighway for the ancient world__
 
 On-line resources that reference places are multiplying rapidly, bringing huge potential for the researcher provided that they can be found; but users currently have no way of easily navigating between them or comparing their contents. Pelagios is a growing international cooperative of online ancient world projects that addresses discovery and reuse with the aim of enabling digital humanists to make their data more discoverable and empowering real-world users (scholars, students, the general public) to find out about places and visualize the information in meaningful ways. The Pelagios family purposefully includes partners maintaining a wide range of different document types including texts, maps and databases in building towards a Geospatial Semantic Web for the Humanities.
 
