@@ -24,7 +24,7 @@ Pleiades+ attempts to match Pleiades and GeoNames identifiers together based on 
 
 ## Why is this useful?
 
-When another project attempts to align its existing geographic information with Pleiades ([[why?|Data-compliance]]), some matches may fail because the two projects are not using the same toponyms. By using Pleiades+ for the initial alignment process, projects may find a significant improvement in their results by using Pleiades+, particularly if their dataset relies heavily on modern toponymy. 
+When another project attempts to align its existing geographic information with Pleiades ([[why?|How-can-i-join]]), some matches may fail because the two projects are not using the same toponyms. By using Pleiades+ for the initial alignment process, projects may find a significant improvement in their results by using Pleiades+, particularly if their dataset relies heavily on modern toponymy. 
 
 For example, Google Ancient Places uses Pleiades+ for geoparsing - identifying references to ancient places in texts. This is a two step process in which they first tag possible references based on a string match with any entry in gazetteer. Secondly, where the same name may refer to multiple places they seek  to identify which is the correct one. This is partly done by taking into account places nearby so in both cases the more tags they have, the better their results. Increasing the number of toponyms increases the tagging rate.
 
