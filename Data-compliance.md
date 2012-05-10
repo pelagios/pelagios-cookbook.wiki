@@ -70,6 +70,7 @@ these blog posts (including brief descriptions of the characteristics of the res
 
 * Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Aegyptens (HGV) - download TAR+gzip (XML RDF, one file per annotation): http://spqr.cerch.kcl.ac.uk/wp-uploads/2011/10/hgv.tar.gz
 * Inscriptions of Aphrodisias and Inscriptions of Roman Tripolitania - download tar+gzip (XML RDF, one file per annotation): http://spqr.cerch.kcl.ac.uk/wp-uploads/2011/10/iAphIRT_RDF.tar.gz
+* Process description: "[SPQR triples - inscriptions and papyri](http://pelagios-project.blogspot.co.uk/2011/11/spqr-triples-inscriptions-and-papyri.html)".
 
 ### 3. Publishing as RDF
 
