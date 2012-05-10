@@ -9,4 +9,20 @@ data network. Some examples for this are
 * Database records that describe objects that are located at - or which originate from - a place (e.g. archaeological finds)
 * Any other piece of data that bears a relation to a particular place
 
+## How Can I Join the Pelagios Network of Data
+
+In order to connect your data to Pelagios, you need to expose the place references contained in your data in a format that Pelagios
+can understand. This may involve different stages of data preparation, depending on if - and how - your data already includes explict
+information about the places it relates to ("geographical metadata").
+
+### Data Alignment: Pleiades
+
+The key behind connectivity in PELAGIOS - and the reason why it is a network, not just a list of links - is the alignment
+of the  place references to a common place directory: the [Pleiades Gazetteer](http://pleiades.stoa.org). By expressing
+each place reference in PELAGIOS in the form of a Pleiades link, the otherwise disjoint datasets are joined up to an 
+interconnected graph, with Pleiades as the central backbone.
+
+
+
+
 
