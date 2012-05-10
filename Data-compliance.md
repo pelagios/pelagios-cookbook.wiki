@@ -23,7 +23,7 @@ achieved the following three steps:
 
 It is important to note that Pelagios __will not hold any of your data__ (or copies of it). It only holds the place
 references (plus, optionally, a minimum of metadata about each piece of data referencing a place). In order to be of
-any use to Pelagios users, your data therefore needs to be accessible online, with stable URLs Pelagios can link to. 
+any use to Pelagios users, your data therefore needs to be accessible online, with stable URIs Pelagios can link to. 
 
 ### 2. Aligning Data With Pleiades 
 
