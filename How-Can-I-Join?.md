@@ -13,7 +13,12 @@ world can join the Pelagios data network. Some examples for this are:
 
 In order to connect your data to Pelagios, you need to expose the place references contained in your data in a common open data
 format. This may involve different stages of data preparation, depending on whether your data is already available online, or whether
-it already includes explict information about the places it relates to. At the end of this data preparation process, you need to have
+it already includes explict information about the places it relates to.
+
+__TODO:__ We need to clarify that this is achieved with adding "standoff markup", and not by modifying your
+current data representation! (Comment by Sebastian Rahtz)
+
+ At the end of this data preparation process, you need to have
 achieved the following three steps:
 
 1. Your data is __accessible over the Web__, with stable [URIs](http://de.wikipedia.org/wiki/Uniform_Resource_Identifier)
