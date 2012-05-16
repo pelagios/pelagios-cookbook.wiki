@@ -7,6 +7,10 @@ Pleiades+ ("Pleiades Plus") is a toponym extension to [Pleiades](http://pleiades
 * An Excel file, posted on WordPress: http://googleancientplaces.files.wordpress.com/2011/05/pleiadesplus2.xlsx
 * Derivative of the above, a JSON file containing 1678 cross-references between Pleiades and Geonames: http://atlantides.org/trac/pleiades/wiki/IdentifierMapping (by [Sean Gillies](https://github.com/sgillies))
 
+## Build It Yourself
+
+* Leif is elaborating [a script that can be used to generate Pleiades+](https://github.com/leifuss/pleiades-plus).
+
 ## Availability (License)
 
 In the interests of openness and collaboration Leif has made Pleiades+ freely available under a CC-zero license. This essentially means that you can do whatever you like with it but please take into account the HEALTH WARNING and remember that it's always polite to give attribution, even when you don't have to. It's also good scholarly practice.
@@ -67,5 +71,4 @@ a. The unnormalized toponym, (mandatory)
 a. The source [Pleiades | GeoNames ] (mandatory)
 a. The GeoNames Id (mandatory if Geonames is the source)
 a. The Pleaides centroid x, y (where known)
-
 
