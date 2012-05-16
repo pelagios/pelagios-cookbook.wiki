@@ -45,6 +45,8 @@ As time permits we will extend this page with a fuller set of instructions on ho
 
 List of GeoNames countries and regions used (largely mediterranean, littoral): (AL) Albania, (BA) Bosnia, (CY) Cyprus, (DZ) Algeria, (EG) Egypt, (ES) Spain, (FR) France, (GR) Greece, (HR) Croatia, (IL) Israel, (IT) Italy,  (LB) Lebanon, (LY) Libya, (MA) Morocco, (MT) Malta, (PT) Portugal, (TN) Tunisia, (TR) Turkey
 
+A tip from [Kate Byrne](http://homepages.inf.ed.ac.uk/kbyrne3/) (sometimes referred to as "Pleiades++"): in processing, results can sometimes be improved when Pleiades+ fails to match GeoNames by looking at the "synonym ring" of alternative names in GeoNames and trying all of those against Pleiades+. 
+
 ## Acknowledgements
 
 We are grateful to the folks at both Pleiades and GeoNames for making this work possible
@@ -71,4 +73,3 @@ a. The unnormalized toponym, (mandatory)
 a. The source [Pleiades | GeoNames ] (mandatory)
 a. The GeoNames Id (mandatory if Geonames is the source)
 a. The Pleaides centroid x, y (where known)
-
