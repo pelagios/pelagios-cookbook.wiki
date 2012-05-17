@@ -37,11 +37,11 @@ For example, Google Ancient Places uses Pleiades+ for geoparsing - identifying r
 
 No list of alternative toponyms is, or ever could be, complete. Names simply don't work that way. Pleiades+ is merely an attempt to add additional toponyms to Pleiades and makes no claims whatsoever about completeness. It provides about 50% more toponyms than the original Pleiades data, although the distribution tends to reflect many additional toponyms for relatively few sites, rather than many sites with one or two extra toponyms. Other things you should know are:
 
-* Currently it is only using data from a subset of GeoNames' country datasets (see list below). [FIXME]
+* Currently it is only using data from a subset of GeoNames' country datasets (see list below).
 * Matching has been done automatically based on a) a toponymic match, and b) the point coordinates of GeoNames being within the grid square of Pleiades/Barrington Atlas so false pasitives may exist.
-* The centroid coordinates, where present, relate to the Barrington Atlas grid square, not the place. We use these as a proxy for the location when geoparsing. [FIXME]
+* The centroid coordinates, where present, relate to the Barrington Atlas grid square, not the place. We use these as a proxy for the location when geoparsing.
 
-As time permits we will extend this page with a fuller set of instructions on how to regenerate Pleiades+ should you wish to. In the meantime we provide those from the original blog poost. Feel free to contact us for suggestions and code if necessary. [ NEED CONTACT]
+As time permits we will extend this page with a fuller set of instructions on how to regenerate Pleiades+ should you wish to. In the meantime we provide those from the original blog poost. Feel free to contact [Leif Isaksen](mailto:leifuss@googlemail.com) for suggestions and code if necessary.
 
 List of GeoNames countries and regions used (largely mediterranean, littoral): (AL) Albania, (BA) Bosnia, (CY) Cyprus, (DZ) Algeria, (EG) Egypt, (ES) Spain, (FR) France, (GR) Greece, (HR) Croatia, (IL) Israel, (IT) Italy,  (LB) Lebanon, (LY) Libya, (MA) Morocco, (MT) Malta, (PT) Portugal, (TN) Tunisia, (TR) Turkey
 
