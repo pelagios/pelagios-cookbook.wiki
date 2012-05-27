@@ -2,7 +2,7 @@
 
 The PELAGIOS API is an HTTP API which enables you to search and browse the PELAGIOS network of place references. It features a basic HTML interface, and provides API responses in JSON(P) or RDF (XML and Turtle). All outside-facing operations are read-only, so HTTP GET requests are the only ones which have any effect. The API supports [Content negotiation](http://en.wikipedia.org/wiki/Content_negotiation). [CORS](http://en.wikipedia.org/wiki/Cross-origin_resource_sharing) support is experimental. You can force responses in JSON, RDF/XML and Turtle formats by appending .json, .rdf or .ttl, respectively. A test instance of the PELAGIOS API is hosted at [http://pelagios.dme.ait.ac.at/api](http://pelagios.dme.ait.ac.at/api).
 
-From a conceptual point of view, the key entites you are dealing with in the API are _Datasets_ and _Places_. In general, the API exposes those under the http://{base-url}/datasets/{id} and http://{base-url}/places/{id} URL paths. You can explore further by following the entities connected to them.
+From a conceptual point of view, the key entites you are dealing with in the API are __Datasets__ and __Places__. In general, the API exposes those under the http://{base-url}/datasets/{id} and http://{base-url}/places/{id} URL paths. You can explore further by following the entities connected to them.
 
 ## Datasets
 
