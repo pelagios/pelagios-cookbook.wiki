@@ -21,7 +21,7 @@ Returns the place references (annotations) in the specified dataset. Since datas
 paginated results, you can control the offset and length of the result list with an `offset` and a `limit` query parameter. You can also filter the response
 to only contain references to a particular place using the `forPlace` query parameter.
 
-* [Detail Documentation](wiki/Details:-Show-Dataset)
+* [[Detail Documentation|Details:-Show-Dataset]]
 
 
 * `http://{base-url}/datasets/{id}/places` Returns the unique places referenced in the specified dataset, sorted by the
