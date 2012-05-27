@@ -17,9 +17,12 @@ Returns the dataset with the specified ID.
 * Examples: [JSON](http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2.json), [RDF/XML](http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2.rdf), [RDF/Turtle](http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2.ttl)
 
 ### `http://{base-url}/datasets/{id}/annotations` 
-Returns the place references (annotations) in the specified dataset. 
-Since datasets typically contain many references, the response is paginated [tbd...] You can also filter the response
-to only contain references to a particular place using the `forPlace=` query parameter [tbd...]
+Returns the place references (annotations) in the specified dataset. Since datasets typically contain many references, the response is paginated. For all
+paginated results, you can control the offset and length of the result list with an `offset` and a `limit` query parameter. You can also filter the response
+to only contain references to a particular place using the `forPlace` query parameter.
+
+* [Detail Documentation](/Details:-Show-Dataset)
+
 
 * `http://{base-url}/datasets/{id}/places` Returns the unique places referenced in the specified dataset, sorted by the
 number of annotations referencing the place [tbd...]
