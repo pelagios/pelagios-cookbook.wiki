@@ -6,10 +6,12 @@ From a conceptual point of view, the key entites you are dealing with in the API
 
 ## Datasets
 
-* `http://{base-url}/datasets` Returns a list of all datasets in the PELAGIOS network. [Documentation](Documentation:-List-Datasets). Examples: [JSON]
-(http://pelagios.dme.ait.ac.at/api/datasets.json), [RDF/XML](http://pelagios.dme.ait.ac.at/api/datasets.rdf), [RDF/Turtle](http://pelagios.dme.ait.ac.at/api/datasets.ttl)
+### `http://{base-url}/datasets`
+Returns a list of all datasets in the PELAGIOS network. 
+* [Documentation](Documentation:-List-Datasets)
+* Examples: [JSON](http://pelagios.dme.ait.ac.at/api/datasets.json), [RDF/XML](http://pelagios.dme.ait.ac.at/api/datasets.rdf), [RDF/Turtle](http://pelagios.dme.ait.ac.at/api/datasets.ttl)
 
-* `http://{base-url}/datasets/{id}` Returns the dataset with the specified ID [(JSON Example)]
+### `http://{base-url}/datasets/{id}` Returns the dataset with the specified ID [(JSON Example)]
 (http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2.json) [(RDF/XML Example)]
 (http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2.rdf) [(RDF/Turtle Example)]
 (http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2.ttl)
