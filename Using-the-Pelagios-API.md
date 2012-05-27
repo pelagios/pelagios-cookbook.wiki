@@ -4,15 +4,15 @@ The PELAGIOS API is an HTTP API which enables you to search and browse the PELAG
 
 From a conceptual point of view, the key entites you are dealing with in the API are _Datasets_ and _Places_. In general, the API exposes those under the http://{base-url}/datasets/{id} and http://{base-url}/places/{id} URL paths. You can explore further by following the entities connected to them.
 
-TODO document JSON response syntax
-
 ## Datasets
 
-* `http://{base-url}/datasets` Returns a list of all datasets in the PELAGIOS network [(Example)]
-(http://pelagios.dme.ait.ac.at/api/datasets)
+* `http://{base-url}/datasets` Returns a list of all datasets in the PELAGIOS network [(JSON Example)]
+(http://pelagios.dme.ait.ac.at/api/datasets.json) [(RDF/XML Example)](http://pelagios.dme.ait.ac.at/api/datasets.rdf) [(RDF/Turtle Example)](http://pelagios.dme.ait.ac.at/api/datasets.ttl)
 
-* `http://{base-url}/datasets/{id}` Returns the dataset with the specified ID [(Example)]
-(http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2)
+* `http://{base-url}/datasets/{id}` Returns the dataset with the specified ID [(JSON Example)]
+(http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2.json) [(RDF/XML Example)]
+(http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2.rdf) [(RDF/Turtle Example)]
+(http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2.ttl)
 
 * `http://{base-url}/datasets/{id}/annotations` Returns the place references (annotations) in the specified dataset. 
 Since datasets typically contain many references, the response is paginated [tbd...] You can also filter the response
