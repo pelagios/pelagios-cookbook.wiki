@@ -13,7 +13,7 @@ Returns a list of all top-level datasets in the PELAGIOS network. _Note: RDF out
 
 ### `http://{base-url}/datasets/{id}`
 Returns the dataset with the specified ID.
-* [Detail Documentation|Details:-Show-Dataset]]
+* [[Detail Documentation|Details:-Show-Dataset]]
 * Examples: [JSON](http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2.json), [RDF/XML](http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2.rdf), [RDF/Turtle](http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2.ttl)
 
 ### `http://{base-url}/datasets/{id}/annotations` 
