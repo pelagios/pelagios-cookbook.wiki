@@ -22,8 +22,7 @@ paginated results, you can control the offset and length of the result list with
 to only contain references to a particular place using the `forPlace` query parameter.  _Note: RDF output not yet supported for this API method._
 
 * [[Detail Documentation|Details:-Show-Annotations-for-Dataset]]
-* Examples: [JSON](http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2/annotations.json)
-* Examples using offset & limit: [JSON](http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2/annotations.json?offset=200&limit=3)
+* Examples: [JSON](http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2/annotations.json?offset=2&limit=4&forPlace=http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F432739)
 
 ### `http://{base-url}/datasets/{id}/places`
 Returns the unique places referenced in the specified dataset, sorted by the
