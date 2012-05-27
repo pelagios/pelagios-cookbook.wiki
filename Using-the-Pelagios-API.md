@@ -23,8 +23,10 @@ to only contain references to a particular place using the `forPlace` query para
 
 * [[Detail Documentation|Details:-Show-Annotations-for-Dataset]]
 * Examples: [JSON](http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2/annotations.json)
+* Examples using offset & limit: [JSON](http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2/annotations.json?offset=200&limit=3)
 
-* `http://{base-url}/datasets/{id}/places` Returns the unique places referenced in the specified dataset, sorted by the
+### `http://{base-url}/datasets/{id}/places`
+Returns the unique places referenced in the specified dataset, sorted by the
 number of annotations referencing the place [tbd...]
 
 ## Places 
