@@ -22,7 +22,7 @@ paginated results, you can control the offset and length of the result list with
 to only contain references to a particular place using the `forPlace` query parameter.
 
 * [[Detail Documentation|Details:-Show-Annotations-for-Dataset]]
-* Examples: [JSON](http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2.json), [RDF/XML](http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2.rdf), [RDF/Turtle](http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2.ttl)
+* Examples: [JSON](http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2/annotations.json), [RDF/XML](http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2/annotations.rdf), [RDF/Turtle](http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2/annotations.ttl)
 
 * `http://{base-url}/datasets/{id}/places` Returns the unique places referenced in the specified dataset, sorted by the
 number of annotations referencing the place [tbd...]
