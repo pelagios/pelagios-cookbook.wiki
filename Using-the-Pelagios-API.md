@@ -48,16 +48,19 @@ _Note: RDF output not yet supported for this API method._
 * [[Detail Documentation|Details:-List-Places]]
 * Examples: [JSON](http://pelagios.dme.ait.ac.at/api/places.json?offset=10000&limit=10)
 
-### `http://{base-url}/places/{id}`
+### `/places/{id}`
 Returns the place with the specified ID.
 
 * [[Detail Documentation|Details:-Show-Place]]
 * Examples: [JSON](http://pelagios.dme.ait.ac.at/api/places/http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F433032.json), [RDF/XML](http://pelagios.dme.ait.ac.at/api/places/http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F433032.rdf), [RDF/Turtle](http://pelagios.dme.ait.ac.at/api/places/http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F433032.ttl)
 
-### `http://{base-url}/places/{id}/datasets`
-Returns a list of the datasets referencing the place, along with the 
-number of references to the place in each dataset [(Example)]
-(http://pelagios.dme.ait.ac.at/api/places/p433032/datasets.json)
+### `/places/{id}/datasets`
+Returns the list of datasets containing references to the specified place, sorted by the number of references.
+
+_Note: RDF output not yet supported for this API method._
+
+* [[Detail Documentation|Details:-Show-Places-for-Dataset]]
+* Examples: [JSON](http://pelagios.dme.ait.ac.at/api/places/http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F433032/datasets.json)
 
 ## Search
 
