@@ -1,6 +1,6 @@
 h1. API Details: List Datasets
 
-<code>/datasets</code>
+h3. <code>/datasets</code>
 
 Returns a list of all top-level datasets in the PELAGIOS network. _Note: RDF output not yet supported for this API method._
 
