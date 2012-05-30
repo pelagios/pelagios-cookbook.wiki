@@ -8,13 +8,18 @@ h2. JSON
 
 h3. Response fields
 
-|uri|the URI of the place in Pelagios|MANDATORY|
-|source|the source URI in the original Gazetteer (Pleiades)|MANDATORY|
-|label|a human-readable label  for the place|OPTIONAL|
-|altLabels|a comma-separated list of alternative place names|OPTIONAL|
-|comment|a comment or free-text description about the place|OPTIONAL|
-|coverage|a modern-day place, region or area name which is covered by/covers the place|OPTIONAL|
-|geometry|the geometry of the place, in GeoJSON format|OPTIONAL|
+|uri|the dereferencable URI of the dataset in Pelagios|MANDATORY|
+|source|the (usually dereferencable) source URI of the dataset|MANDATORY|
+|root_dataset|the root dataset (top-most dataset in the hierarchy) of this dataset, with URI and title (not specified if this dataset is itself a root dataset)|OPTIONAL|
+|title|the dataset title|OPTIONAL|
+|description|a free-text description|OPTIONAL|
+|license|the dataset license|OPTIONAL|
+|homepage|a Web page with information about the dataset|OPTIONAL|
+|annotations_total_in_set|the number of place references (annotations) contained in this dataset (and all subsets)|MANDATORY|
+|convex_hull|the convex hull of all the places referenced in this dataset (and all subsets), in GeoJSON format|OPTIONAL|
+|annotations_referencing_place|the number of annotations that reference the specified place in the dataset (and its subsets)|MANDATORY|
+|in_numberof_subsets|the number of subsets that contain the references|MANDATORY|
+|annotations_list_url|the URL from which the annotations can be retrieved|MANDATORY|
 
 h3. Example Response
 
