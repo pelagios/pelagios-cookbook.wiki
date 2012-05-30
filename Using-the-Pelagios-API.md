@@ -16,13 +16,12 @@ _Note: RDF output not yet supported for this API method._
 
 ### `/datasets/{id}`
 Returns the dataset with the specified ID.
+
 * [[Detail Documentation|Details:-Show-Dataset]]
 * Examples: [JSON](http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2.json), [RDF/XML](http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2.rdf), [RDF/Turtle](http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2.ttl)
 
 ### `/datasets/{id}/annotations` 
-Returns the place references (annotations) in the specified dataset. Since datasets typically contain many references, this response is paginated. For all paginated results, you can control the offset and length of the result list with the `offset` and `limit` query parameter. (Note that if you omit these parameters, offset will be set to 0, and limit to 20 by default.)
-
-You can also filter the response to only contain references to a particular place using the `forPlace` query parameter.
+Returns the place references (annotations) in the specified dataset. Since datasets typically contain many references, this response is __paginated__. For all paginated results, you can control the offset and length of the result list with the `offset` and `limit` query parameter. (Note that if you omit these parameters, offset will be set to 0, and limit to 20 by default.) You can also filter the response to only contain references to a particular place using the `forPlace` query parameter.
 
 _Note: RDF output not yet supported for this API method._
 
@@ -30,8 +29,9 @@ _Note: RDF output not yet supported for this API method._
 * Examples: [JSON](http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2/annotations.json?offset=2&limit=2&forPlace=http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F432739)
 
 ### `/datasets/{id}/places`
-Returns the unique places referenced in the specified dataset, sorted by the
-number of annotations referencing the place. This response is paginated. You can control offset and length of the result list with the `offset` and `limit` query parameter. (Note that if you omit these parameters, offset will be set to 0, and limit to 20 by default.)
+Returns the unique places referenced in the specified dataset, sorted by the number of annotations referencing the place. This response is paginated. You can control offset and length of the result list with the `offset` and `limit` query parameter. (Note that if you omit these parameters, offset will be set to 0, and limit to 20 by default.)
+
+_Note: RDF output not yet supported for this API method._
 
 * [[Detail Documentation|Details:-Show-Places-for-Dataset]]
 * Examples: [JSON](http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2/places.json?limit=25)
@@ -40,7 +40,7 @@ number of annotations referencing the place. This response is paginated. You can
 
 ### `/places`
 
-Returns a list of all places in the PELAGIOS network. this response is paginated. For all paginated results, you can control the offset and length of the result list with the `offset` and `limit` query parameter. (Note that if you omit these parameters, offset will be set to 0, and limit to 20 by default.)
+Returns a list of all places in the PELAGIOS network. this response is __paginated__. You can control the offset and length of the result list with the `offset` and `limit` query parameter. (Note that if you omit these parameters, offset will be set to 0, and limit to 20 by default.)
 
 _Note: RDF output not yet supported for this API method._
 
