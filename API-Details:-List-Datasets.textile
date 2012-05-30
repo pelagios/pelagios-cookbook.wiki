@@ -35,10 +35,10 @@ The JSON response has the following fields:
                                   [28.338851,43.434433],[27.3666665,42.4451255],[14.998115,37.285478],
                                   [-5.921704,34.263614] ] ]
                  },
-  "subset": { "uri":"http://www.fastionline.org/data/downloads/fasti_pelagios/fasti_set_00001",
-              "title":"Archaeological Excavation Sites" },
-  "subset": { "uri":"http://www.fastionline.org/data/downloads/fasti_pelagios/fasti_set_00002",
-              "title":"Bibliographic References to Archaeological Excavations"}
+  "subsets": [ { "uri":"http://pelagios.dme.ait.ac.at/api/datasets/d82c94d12a161016e89ded714e65f24f",
+                 "title":"Archaeological Excavation Sites" },
+               { "uri":"http://pelagios.dme.ait.ac.at/api/datasets/fa2fd7b336e772b6bae95491360f9408",
+                 "title":"Bibliographic References to Archaeological Excavations"} ]
 }]
 </code>
 </pre>
