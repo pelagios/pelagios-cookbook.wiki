@@ -39,7 +39,6 @@ _Note: RDF output not yet supported for this API method._
 ## Places 
 
 ### `/places`
-
 Returns a list of all places in the PELAGIOS network. The response is __paginated__. You can control the offset and length of the result list with the `offset` and `limit` query parameter. (Note that if you omit these parameters, offset will be set to 0, and limit to 20 by default.)
 
 _Note: we have not performance-optimized this method. The response may take a while. Please use with caution!_
@@ -50,8 +49,10 @@ _Note: RDF output not yet supported for this API method._
 * Examples: [JSON](http://pelagios.dme.ait.ac.at/api/places.json?offset=10000&limit=10)
 
 ### `http://{base-url}/places/{id}`
-Returns the place with the specified ID [(Example)]
-(http://pelagios.dme.ait.ac.at/api/places/p433032)
+Returns the place with the specified ID.
+
+* [[Detail Documentation|Details:-Show-Place]]
+* Examples: [JSON](http://pelagios.dme.ait.ac.at/api/places/http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F433032.json), [RDF/XML](http://pelagios.dme.ait.ac.at/api/places/http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F433032.rdf), [RDF/Turtle](http://pelagios.dme.ait.ac.at/api/places/http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F433032.ttl)
 
 ### `http://{base-url}/places/{id}/datasets`
 Returns a list of the datasets referencing the place, along with the 
