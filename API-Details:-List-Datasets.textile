@@ -20,6 +20,7 @@ The JSON response has the following fields:
 |subsets|the list of subsets contained in this dataset, with URI and title for each one|OPTIONAL|
 
 <code>
+<pre>
 [{
   "uri":"http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2",
   "source":"http://www.fastionline.org/data/downloads/fasti_pelagios/fasti",
@@ -29,7 +30,7 @@ The JSON response has the following fields:
   "homepage":"http://www.fastionline.org/",
   "annotations_total_in_set":822,
   "convex_hull": { "type":"Polygon",
-                   "coordinates": &#91;  &#91;  &#91;  -5.921704,34.263614],[-6.11037,35.198727],[7.0,46.0],==
+                   "coordinates": &#91;&#91;&#91;&amp;-5.921704,34.263614],[-6.11037,35.198727],[7.0,46.0],==
                                   [23.126673,47.230278],[29.0,46.0],[29.0,45.0],[28.58275,43.817152],
                                   [28.338851,43.434433],[27.3666665,42.4451255],[14.998115,37.285478],
                                   [-5.921704,34.263614]]]
@@ -39,5 +40,6 @@ The JSON response has the following fields:
   "subset": { "uri":"http://www.fastionline.org/data/downloads/fasti_pelagios/fasti_set_00002",
               "title":"Bibliographic References to Archaeological Excavations"}
 }]
+</pre>
 </code>
 
