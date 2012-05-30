@@ -1,1 +1,33 @@
 h1. API Details: Show Place
+
+h3. <code>/places/{id}</code>
+
+Returns the place with the specified ID.
+
+h2. JSON
+
+h3. Response fields
+
+|uri|the URI of the place in Pelagios|MANDATORY|
+|source|the source URI in the original Gazetteer (Pleiades)|MANDATORY|
+|label|a human-readable label  for the place|OPTIONAL|
+|altLabels|a comma-separated list of alternative place names|OPTIONAL|
+|comment|a comment or free-text description about the place|OPTIONAL|
+|coverage|a modern-day place, region or area name which is covered by/covers the place|OPTIONAL|
+|geometry|the geometry of the place, in GeoJSON format|OPTIONAL|
+
+h3. Example Response
+
+<pre>
+<code>
+{
+  "uri":"http://pelagios.dme.ait.ac.at/api/places/http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F433032",
+  "source":"http://pleiades.stoa.org/places/433032",
+  "label":"Pompeii",
+  "altLabels":"Pompeii",
+  "comment":"An ancient place, cited: BAtlas 44 F4 Pompeii",
+  "coverage":"Pompei Scavi",
+  "geometry": { "type":"Point","coordinates":[14.485429,40.74941] }
+}
+</code>
+</pre>
