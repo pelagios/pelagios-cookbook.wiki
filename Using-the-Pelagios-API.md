@@ -64,8 +64,9 @@ _Note: RDF output not yet supported for this API method._
 
 ## Search
 
-TBD
+### `/search`
 
-## Network Queries
+The keyword search endpoint. Use the `query` URL parameter to provide your search query.
 
-TBD
+* [[Detail Documentation|Details:-Search]]
+* Examples: [JSON](http://pelagios.dme.ait.ac.at/api/search.json?query=pompeii)
