@@ -10,6 +10,7 @@ The JSON response has the following fields:
 
 |uri|the dereferencable URI of the dataset in Pelagios|MANDATORY|
 |source|the (usually dereferencable) source URI of the dataset|MANDATORY|
+|root_dataset|the root dataset (top-most dataset in the hierarchy) of this dataset, with URI and title (not specified if this dataset is itself a root dataset)|MANDATORY|
 |title|the dataset title|MANDATORY|
 |description|a free-text description|OPTIONAL|
 |license|the dataset license|OPTIONAL|
