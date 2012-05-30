@@ -21,6 +21,7 @@ The JSON response has the following fields:
 
 <pre>
 <code>
+==
 [{
   "uri":"http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2",
   "source":"http://www.fastionline.org/data/downloads/fasti_pelagios/fasti",
@@ -40,5 +41,6 @@ The JSON response has the following fields:
   "subset": { "uri":"http://www.fastionline.org/data/downloads/fasti_pelagios/fasti_set_00002",
               "title":"Bibliographic References to Archaeological Excavations"}
 }]
+==
 </code>
 </pre>
