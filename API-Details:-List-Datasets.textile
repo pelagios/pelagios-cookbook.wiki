@@ -4,9 +4,9 @@ h3. <code>/datasets</code>
 
 Returns a list of all top-level datasets in the PELAGIOS network. _Note: RDF output not yet supported for this API method._
 
-h2. JSON Response Format
+h2. JSON
 
-The JSON response has the following fields:
+h3. Response fields
 
 |uri|the dereferencable URI of the dataset in Pelagios|MANDATORY|
 |source|the (usually dereferencable) source URI of the dataset|MANDATORY|
@@ -18,6 +18,8 @@ The JSON response has the following fields:
 |annotations_total_in_set|the number of place references (annotations) contained in this dataset (and all subsets)|MANDATORY|
 |convex_hull|the convex hull of all the places referenced in this dataset (and all subsets), in GeoJSON format|MANDATORY|
 |subsets|the list of subsets contained in this dataset, with URI and title for each one|OPTIONAL|
+
+h3. Example Response
 
 <pre>
 <code>
