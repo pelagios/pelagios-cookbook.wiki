@@ -1,3 +1,5 @@
 h1. API Details: List Datasets
 
-fdasdfasdf
+h2. <code>/datasets</code>
+
+Returns a list of all top-level datasets in the PELAGIOS network. _Note: RDF output not yet supported for this API method._ ([[Detail Documentation|Details:-List-Datasets]]), (Examples: "JSON":http://pelagios.dme.ait.ac.at/api/datasets.json)
