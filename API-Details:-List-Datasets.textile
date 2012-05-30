@@ -5,3 +5,21 @@ h3. <code>/datasets</code>
 Returns a list of all top-level datasets in the PELAGIOS network. _Note: RDF output not yet supported for this API method._
 
 h2. JSON Response Format
+
+The JSON response has the following fields:
+
+|uri|The dereferencable URI of the dataset in Pelagios|MANDATORY|
+|source|The (usually dereferencable) source URI of the dataset|MANDATORY|
+|title|The dataset title|MANDATORY|
+
+* *name*: the name of the dataset
+* *rootDataset*: the name of the root dataset, i.e. the highest-level parent dataset in the graph. If the dataset is a top-level dataset, the "name" and "rootDataset" fields will have the same value.
+* *subsets*: the number of direct subsets of this dataset
+* *geoAnnotations*: the number of geoAnnotations contained in this datasets, including all its subsets
+* *places*: the number of unique places referenced in this dataset, including all its subsets
+
+
+
+
+
+{"uri":"http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2","source":"http://www.fastionline.org/data/downloads/fasti_pelagios/fasti","title":"Fasti Online","description":"A database of archaeological excavations undertaken across the Classical World since the year 2000.","license":"http://creativecommons.org/publicdomain/zero/1.0/","homepage":"http://www.fastionline.org/","annotations_total_in_set":822,"convex_hull":{"type":"Polygon","coordinates":[[[-5.921704,34.263614],[-6.11037,35.198727],[7.0,46.0],[23.126673,47.230278],[29.0,46.0],[29.0,45.0],[28.58275,43.817152],[28.338851,43.434433],[27.3666665,42.4451255],[14.998115,37.285478],[-5.921704,34.263614]]]},"subset":{"uri":"http://www.fastionline.org/data/downloads/fasti_pelagios/fasti_set_00001","title":"Archaeological Excavation Sites"},"subset":{"uri":"http://www.fastionline.org/data/downloads/fasti_pelagios/fasti_set_00002","title":"Bibliographic References to Archaeological Excavations"}},{"uri":"http://pelagios.dme.ait.ac.at/api/datasets/a306666ae581e8d611d56a1dfdaea256","source":"http://uredb.reading.ac.uk/ure/ure","title":"Ure Museum","description":"The Ure Museum of Greek Archaeology is an integral part of the Classics Department, in the School of Humanities, at the University of Reading. School pupils, university students, scholars, and the general community engage with ancient Greek and Egyptian civilisations through their study of its collection of pots and other artefacts documenting myth, life, and much else about ancient world.","license":"http://creativecommons.org/licenses/by/3.0/","homepage":"http://uredb.reading.ac.uk/ure/","annotations_total_in_set":2344,"convex_hull":{"type":"Polygon","coordinates":[[[32.785213,24.998326],[5.0,30.0],[-10.0,40.0],[-10.0,45.0],[5.0,55.0],[10.0,55.0],[47.820635,30.503217],[32.785213,24.998326]]]}}
