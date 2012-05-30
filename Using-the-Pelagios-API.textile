@@ -34,7 +34,7 @@ Returns the place with the specified ID. ([[Detail Documentation|API-Details:-Sh
 
 h3. <code>/places/{id}/datasets</code>
 
-Returns the list of datasets containing references to the specified place, sorted by the number of references. _Note: RDF output not yet supported for this API method._ ([[Detail Documentation|API-Details:-Show-Datasets-for-Places]]), (Examples: "JSON":http://pelagios.dme.ait.ac.at/api/places/http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F433032/datasets.json)
+Returns the list of datasets containing references to the specified place, sorted by the number of references. _Note: RDF output not yet supported for this API method._ ([[Detail Documentation|API-Details:-Show-Datasets-for-Place]]), (Examples: "JSON":http://pelagios.dme.ait.ac.at/api/places/http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F433032/datasets.json)
 
 h2. Search
 
