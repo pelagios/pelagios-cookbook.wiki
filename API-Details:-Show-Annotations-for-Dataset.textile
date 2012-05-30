@@ -1,1 +1,44 @@
 h1. API Details: Show Annotations for Dataset
+
+h3. <code>/datasets/{id}/annotations</code>
+
+Returns the place references (annotations) in the specified dataset. Since datasets may contain many references, this response is *paginated*. For all paginated results, you can control the offset and length of the result list with the <code>offset</code> and <code>limit</code> query parameter. (Note that if you omit these parameters, offset will be set to 0, and limit to 20 by default.) You can also filter the response to only contain references to a particular place using the <code>forPlace</code> query parameter.
+
+h2. JSON
+
+h3. Response fields
+
+|uri|the dereferencable URI of the dataset in Pelagios|MANDATORY|
+|source|the (usually dereferencable) source URI of the dataset|MANDATORY|
+|root_dataset|the root dataset (top-most dataset in the hierarchy) of this dataset, with URI and title (not specified if this dataset is itself a root dataset)|MANDATORY|
+|title|the dataset title|MANDATORY|
+|description|a free-text description|OPTIONAL|
+|license|the dataset license|OPTIONAL|
+|homepage|a Web page with information about the dataset|OPTIONAL|
+|annotations_total_in_set|the number of place references (annotations) contained in this dataset (and all subsets)|MANDATORY|
+|convex_hull|the convex hull of all the places referenced in this dataset (and all subsets), in GeoJSON format|MANDATORY|
+|subsets|the list of subsets contained in this dataset, with URI and title for each one|OPTIONAL|
+
+h3. Example Response
+
+<pre>
+<code>
+{
+  "dataset":"http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2",
+  "place":"http://pleiades.stoa.org/places/432739","total_count":6,
+  "display_offset":2,
+  "display_limit":2,
+  "annotations":[{
+                   "uri":"http://www.fastionline.org#set2/annotation214",
+                   "title":"De Caro 2001",
+                   "hasBody":"http://pleiades.stoa.org/places/432739",
+                   "hasTarget":"http://www.fastionline.org/micro_view.php?item_key=bib_cd&bib_cd=AIAC_1840"
+                 },{
+                   "uri":"http://www.fastionline.org#set2/annotation121",
+                   "title":"Zevi 2004",
+                   "hasBody":"http://pleiades.stoa.org/places/432739",
+                   "hasTarget":"http://www.fastionline.org/micro_view.php?item_key=bib_cd&bib_cd=AIAC_1820"
+                 }]
+}
+</code>
+</pre>
