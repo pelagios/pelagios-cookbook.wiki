@@ -8,7 +8,7 @@ h2. JSON
 
 h3. Response fields
 
-The API will currently return lists of Places only. Refer to the [[documentation of the|API-Details:-Show-Place]] *[[/places/{id}|API-Details:-Show-Place]]* [[method|API-Details:-Show-Place]] for details. 
+The API will currently return lists of Places only. Refer to the *[[documentation of the /places/{id} method|API-Details:-Show-Place]]* for details. 
 
 h3. Example Response
 
