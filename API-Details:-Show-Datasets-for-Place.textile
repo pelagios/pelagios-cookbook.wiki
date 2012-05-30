@@ -1,1 +1,25 @@
 h1. API Details: Show Datasets for Place
+
+h3. <code>/places/{id}/datasets</code>
+
+Returns the list of datasets containing references to the specified place, sorted by the number of references. _Note: RDF output not yet supported for this API method._ 
+
+h2. JSON
+
+h3. Response fields
+
+|uri|the URI of the place in Pelagios|MANDATORY|
+|source|the source URI in the original Gazetteer (Pleiades)|MANDATORY|
+|label|a human-readable label  for the place|OPTIONAL|
+|altLabels|a comma-separated list of alternative place names|OPTIONAL|
+|comment|a comment or free-text description about the place|OPTIONAL|
+|coverage|a modern-day place, region or area name which is covered by/covers the place|OPTIONAL|
+|geometry|the geometry of the place, in GeoJSON format|OPTIONAL|
+
+h3. Example Response
+
+<pre>
+<code>
+[{"uri":"http://pelagios.dme.ait.ac.at/api/datasets/50f955907f8eb1443de3dac8a28150fb","source":"http://arachne.uni-koeln.de/Arachne2Pleiades/1336568823","root_dataset":{"uri":"http://pelagios.dme.ait.ac.at/api/datasets/b47df24737cd647789c7d61ede9fed09","title":"Arachne"},"title":"Links between Arachne Objects and Pleiades Places","description":"Links between Arachne and Peliades Places extracted in context of the Pleagios Project. These Links are Extracted by the by the Arachne2Pleiades_Places mapping plus the Arachne internal Links between Objects and Places .","license":"http://creativecommons.org/publicdomain/zero/1.0/","annotations_total_in_set":123968,"convex_hull":{"type":"Polygon","coordinates":[[[32.902518,24.045521],[25.0,25.0],[-10.0,35.0],[-10.0,40.0],[-5.0,55.0],[-3.224348,55.065002],[10.179996,55.459989],[11.419377,55.480869],[12.220067,55.374375],[45.0,40.0],[52.356944,36.466943],[53.396022,35.572351],[54.35877,31.892187],[51.658333,29.618332],[32.902518,24.045521]]]},"annotations_referencing_place":3,"in_numberof_subsets":0,"annotations_list_url":"http://pelagios.dme.ait.ac.at/api/datasets/50f955907f8eb1443de3dac8a28150fb/annotations.json?forPlace=http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F599807"},{"uri":"http://pelagios.dme.ait.ac.at/api/datasets/d741603633eaa943b1a74cb67fd9267b","source":"http://nomisma.org/nomisma.org.pelagios.rdf#mint","root_dataset":{"uri":"http://pelagios.dme.ait.ac.at/api/datasets/2db51c1dd976f01bf993a02f959e18f8","title":"Pelagios Annotations from Nomisma.org"},"title":"Links between Nomisma.org mints and Pleiades places.","annotations_total_in_set":1179,"convex_hull":{"type":"Polygon","coordinates":[[[48.274487,29.433698],[31.255061,29.849491],[-6.832732,34.015037],[-7.649884,37.125796],[-7.865225,38.015604],[-7.909615,38.570846],[-0.354941,51.746303],[0.901298,51.889852],[6.9599065,50.940662],[31.901597,46.691895],[37.0,45.5],[66.9006005,36.7615135],[72.815207,33.745685],[52.915364,29.94045],[48.274487,29.433698]]]},"annotations_referencing_place":1,"in_numberof_subsets":0,"annotations_list_url":"http://pelagios.dme.ait.ac.at/api/datasets/d741603633eaa943b1a74cb67fd9267b/annotations.json?forPlace=http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F599807"}]
+</code>
+</pre>
