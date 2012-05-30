@@ -33,12 +33,8 @@ h3. <code>/places/{id}</code>
 Returns the place with the specified ID. ([[Detail Documentation|Details:-Show-Place]]), (Examples: "JSON":http://pelagios.dme.ait.ac.at/api/places/http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F433032.json, "RDF/XML":http://pelagios.dme.ait.ac.at/api/places/http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F433032.rdf, "RDF/Turtle":http://pelagios.dme.ait.ac.at/api/places/http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F433032.ttl)
 
 h3. <code>/places/{id}/datasets</code>
-Returns the list of datasets containing references to the specified place, sorted by the number of references.
 
-_Note: RDF output not yet supported for this API method._
-
-* [[Detail Documentation|Details:-Show-Places-for-Dataset]]
-* Examples: [JSON](http://pelagios.dme.ait.ac.at/api/places/http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F433032/datasets.json)
+Returns the list of datasets containing references to the specified place, sorted by the number of references. _Note: RDF output not yet supported for this API method._ ([[Detail Documentation|Details:-Show-Places-for-Dataset]]), (Examples: "JSON":http://pelagios.dme.ait.ac.at/api/places/http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F433032/datasets.json)
 
 h2. Search
 
