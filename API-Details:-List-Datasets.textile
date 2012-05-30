@@ -19,7 +19,6 @@ The JSON response has the following fields:
 |convex_hull|the convex hull of all the places referenced in this dataset (and all subsets), in GeoJSON format|MANDATORY|
 |subsets|the list of subsets contained in this dataset, with URI and title for each one|OPTIONAL|
 
-<pre>
 <code>
 [{
   "uri":"http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2",
@@ -40,6 +39,5 @@ The JSON response has the following fields:
   "subset": { "uri":"http://www.fastionline.org/data/downloads/fasti_pelagios/fasti_set_00002",
               "title":"Bibliographic References to Archaeological Excavations"}
 }]
-
 </code>
-</pre>
+
