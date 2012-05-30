@@ -25,7 +25,8 @@ h3. Example Response
 
 <pre>
 <code>
-{ "uri":"http://localhost:9000/api/datasets/d82c94d12a161016e89ded714e65f24f",
+{ 
+  "uri":"http://localhost:9000/api/datasets/d82c94d12a161016e89ded714e65f24f",
   "source":"http://www.fastionline.org/data/downloads/fasti_pelagios/fasti_set_00001",
   "root_dataset": { "uri":"http://localhost:9000/api/datasets/467b9097b55b6e0831fe6760df93e7f2",
                     "title":"Fasti Online"},
