@@ -1,6 +1,4 @@
-h1. API Details: Show Datasets
-
-h1. API Details: List Datasets
+h1. API Details: Show Dataset
 
 h3. <code>/datasets/{id}</code>
 
