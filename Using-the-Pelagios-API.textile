@@ -8,14 +8,11 @@ h2. Datasets
 
 h3. <code>/datasets</code>
 
-Returns a list of all top-level datasets in the PELAGIOS network. _Note: RDF output not yet supported for this API method._ [[Detail Documentation|Details:-List-Datasets]]. Examples: "JSON":http://pelagios.dme.ait.ac.at/api/datasets.json
+Returns a list of all top-level datasets in the PELAGIOS network. _Note: RDF output not yet supported for this API method._ ([[Detail Documentation|Details:-List-Datasets]]), (Examples: "JSON":http://pelagios.dme.ait.ac.at/api/datasets.json)
 
 h3. <code>/datasets/{id}</code>
 
-Returns the dataset with the specified ID.
-
-* [[Detail Documentation|Details:-Show-Dataset]]
-* Examples: "JSON":http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2.json, "RDF/XML":http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2.rdf, "RDF/Turtle":http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2.ttl
+Returns the dataset with the specified ID. ([[Detail Documentation|Details:-Show-Dataset]]), (Examples: "JSON":http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2.json, "RDF/XML":http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2.rdf, "RDF/Turtle":http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2.ttl)
 
 h3. <code>/datasets/{id}/annotations</code>
 
