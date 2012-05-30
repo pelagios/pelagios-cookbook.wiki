@@ -7,7 +7,10 @@ From a conceptual point of view, the key entites you are dealing with in the API
 ## Datasets
 
 ### `/datasets`
-Returns a list of all top-level datasets in the PELAGIOS network. _Note: RDF output not yet supported for this API method._
+Returns a list of all top-level datasets in the PELAGIOS network.
+
+_Note: RDF output not yet supported for this API method._
+
 * [[Detail Documentation|Details:-List-Datasets]]
 * Examples: [JSON](http://pelagios.dme.ait.ac.at/api/datasets.json)
 
@@ -19,7 +22,9 @@ Returns the dataset with the specified ID.
 ### `/datasets/{id}/annotations` 
 Returns the place references (annotations) in the specified dataset. Since datasets typically contain many references, this response is paginated. For all paginated results, you can control the offset and length of the result list with the `offset` and `limit` query parameter. (Note that if you omit these parameters, offset will be set to 0, and limit to 20 by default.)
 
-You can also filter the response to only contain references to a particular place using the `forPlace` query parameter.  _Note: RDF output not yet supported for this API method._
+You can also filter the response to only contain references to a particular place using the `forPlace` query parameter.
+
+_Note: RDF output not yet supported for this API method._
 
 * [[Detail Documentation|Details:-Show-Annotations-for-Dataset]]
 * Examples: [JSON](http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2/annotations.json?offset=2&limit=2&forPlace=http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F432739)
@@ -33,10 +38,21 @@ number of annotations referencing the place. This response is paginated. You can
 
 ## Places 
 
-* `http://{base-url}/places/{id}` Returns the place with the specified ID [(Example)]
+### `/places`
+
+Returns a list of all places in the PELAGIOS network. this response is paginated. For all paginated results, you can control the offset and length of the result list with the `offset` and `limit` query parameter. (Note that if you omit these parameters, offset will be set to 0, and limit to 20 by default.)
+
+_Note: RDF output not yet supported for this API method._
+
+* [[Detail Documentation|Details:-List-Places]]
+* Examples: [JSON](http://pelagios.dme.ait.ac.at/api/places.json?offset=10000&limit=10)
+
+### `http://{base-url}/places/{id}`
+Returns the place with the specified ID [(Example)]
 (http://pelagios.dme.ait.ac.at/api/places/p433032)
 
-* `http://{base-url}/places/{id}/datasets` Returns a list of the datasets referencing the place, along with the 
+### `http://{base-url}/places/{id}/datasets`
+Returns a list of the datasets referencing the place, along with the 
 number of references to the place in each dataset [(Example)]
 (http://pelagios.dme.ait.ac.at/api/places/p433032/datasets.json)
 
