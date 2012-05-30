@@ -8,16 +8,11 @@ h2. JSON
 
 h3. Response fields
 
-|uri|the dereferencable URI of the dataset in Pelagios|MANDATORY|
-|source|the (usually dereferencable) source URI of the dataset|MANDATORY|
-|root_dataset|the root dataset (top-most dataset in the hierarchy) of this dataset, with URI and title (not specified if this dataset is itself a root dataset)|MANDATORY|
-|title|the dataset title|MANDATORY|
-|description|a free-text description|OPTIONAL|
-|license|the dataset license|OPTIONAL|
-|homepage|a Web page with information about the dataset|OPTIONAL|
-|annotations_total_in_set|the number of place references (annotations) contained in this dataset (and all subsets)|MANDATORY|
-|convex_hull|the convex hull of all the places referenced in this dataset (and all subsets), in GeoJSON format|MANDATORY|
-|subsets|the list of subsets contained in this dataset, with URI and title for each one|OPTIONAL|
+|dataset|the dereferencable URI of this dataset in Pelagios|MANDATORY|
+|place|the place by which the response was filtered using the <code>forPlace</code> parameter|OPTIONAL|
+|display_offset|the display offset of the paginated result|MANDATORY|
+|display_limit|the display limit (i.e. number of annotations in the list) of the paginated result|MANDATORY|
+|annotations|the list of annotations, each specified by _uri_, _title_ (OPTIONAL), _hasBody_ and _hasTarget_|MANDATORY|
 
 h3. Example Response
 
