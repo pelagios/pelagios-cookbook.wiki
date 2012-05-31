@@ -44,6 +44,13 @@ h3. Example Response
 
 h2. RDF
 
+The response is an RDF document containing triples describing the dataset. (The subject of the triples is always the dataset.)
+
+h3. RDF Properties
+
+|"rdf:type":http://www.w3.org/TR/rdf-schema/#ch_type|the type of the subject, always a "void:Dataset":http://vocab.deri.ie/void#Dataset|MANDATORY|
+|"dcterms:source":http://dublincore.org/documents/dcmi-terms/#terms-source|the source URI of the dataset|MANDATORY|
+
 h3. Example Response
 
 <pre>
