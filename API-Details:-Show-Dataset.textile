@@ -50,6 +50,13 @@ h3. RDF Properties
 
 |"rdf:type":http://www.w3.org/TR/rdf-schema/#ch_type|the type of the subject, always a "void:Dataset":http://vocab.deri.ie/void#Dataset|MANDATORY|
 |"dcterms:source":http://dublincore.org/documents/dcmi-terms/#terms-source|the source URI of the dataset|MANDATORY|
+|"dcterms:title":http://dublincore.org/documents/dcmi-terms/#terms-title|the dataset title|MANDATORY|
+|"dcterms:description":http://dublincore.org/documents/dcmi-terms/#terms-description|a textual description|OPTIONAL|
+|"dcterms:license":http://dublincore.org/documents/dcmi-terms/#terms-license|the license for the place references contained in this dataset|OPTIONAL|
+|"foaf:homepage":http://xmlns.com/foaf/spec/#term_homepage|a Web page with information about the dataset|OPTIONAL|
+|"void:dataDump":http://vocab.deri.ie/void#dataDump|the RDF data dump of the dataset|OPTIONAL|
+|"void:subset:"http://vocab.deri.ie/void#subset|a subset to this dataset|OPTIONAL|
+
 
 h3. Example Response
 
