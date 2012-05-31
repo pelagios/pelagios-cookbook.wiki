@@ -60,5 +60,6 @@ h3. Example Response
 	foaf:homepage <http://www.fastionline.org/> ;
 	void:dataDump <http://www.fastionline.org/data/downloads/fasti_pelagios.n3> ;
 	void:subset <http://pelagios.dme.ait.ac.at/api/datasets/d82c94d12a161016e89ded714e65f24f> , <http://pelagios.dme.ait.ac.at/api/datasets/fa2fd7b336e772b6bae95491360f9408> .
+
 </pre>
 </code>
