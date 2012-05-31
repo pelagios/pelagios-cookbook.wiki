@@ -44,4 +44,21 @@ h3. Example Response
 
 h2. RDF
 
-todo
+h3. Example Response
+
+<code>
+<pre>
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+
+<http://pelagios.dme.ait.ac.at/api/datasets/467b9097b55b6e0831fe6760df93e7f2> a void:Dataset ;
+	dcterms:source <http://www.fastionline.org/data/downloads/fasti_pelagios/fasti> ;
+	dcterms:title "Fasti Online" ;
+	dcterms:description "A database of archaeological excavations undertaken across the Classical World since the year 2000." ;
+	dcterms:license <http://creativecommons.org/publicdomain/zero/1.0/> ;
+	foaf:homepage <http://www.fastionline.org/> ;
+	void:dataDump <http://www.fastionline.org/data/downloads/fasti_pelagios.n3> ;
+	void:subset <http://pelagios.dme.ait.ac.at/api/datasets/d82c94d12a161016e89ded714e65f24f> , <http://pelagios.dme.ait.ac.at/api/datasets/fa2fd7b336e772b6bae95491360f9408> .
+</pre>
+</code>
