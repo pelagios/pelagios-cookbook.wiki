@@ -46,8 +46,8 @@ h2. RDF
 
 h3. Example Response
 
-<code>
 <pre>
+<code>
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix void: <http://rdfs.org/ns/void#> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
@@ -61,5 +61,5 @@ h3. Example Response
 	void:dataDump <http://www.fastionline.org/data/downloads/fasti_pelagios.n3> ;
 	void:subset <http://pelagios.dme.ait.ac.at/api/datasets/d82c94d12a161016e89ded714e65f24f> , <http://pelagios.dme.ait.ac.at/api/datasets/fa2fd7b336e772b6bae95491360f9408> .
 
-</pre>
 </code>
+</pre>
