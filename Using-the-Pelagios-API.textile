@@ -42,8 +42,8 @@ h3. <code>/search</code>
 
 The keyword search endpoint. Use the `query` URL parameter to provide your search query. ([[Detail Documentation|API-Details:-Search]]), (Examples: "JSON":http://pelagios.dme.ait.ac.at/api/search.json?query=pompeii)
 
-TODO: geo-search (bbox parameter)
+*TODO: geo-search (bbox parameter)*
 
 h2. Network Queries
 
-TODO
+*TODO*
