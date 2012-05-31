@@ -55,7 +55,7 @@ h3. RDF Properties
 |"dcterms:license":http://dublincore.org/documents/dcmi-terms/#terms-license|the license for the place references contained in this dataset|OPTIONAL|
 |"foaf:homepage":http://xmlns.com/foaf/spec/#term_homepage|a Web page with information about the dataset|OPTIONAL|
 |"void:dataDump":http://vocab.deri.ie/void#dataDump|the RDF data dump of the dataset|OPTIONAL|
-|"void:subset:"http://vocab.deri.ie/void#subset|a subset to this dataset|OPTIONAL|
+|"void:subset":http://vocab.deri.ie/void#subset|a subset to this dataset|OPTIONAL|
 
 
 h3. Example Response
