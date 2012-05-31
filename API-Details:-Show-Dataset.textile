@@ -58,7 +58,7 @@ h3. RDF Properties
 |"void:subset":http://vocab.deri.ie/void#subset|a subset to this dataset|OPTIONAL|
 
 
-h3. Example Response
+h3. Example Response (Turtle)
 
 <pre>
 <code>
