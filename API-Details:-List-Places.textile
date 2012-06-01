@@ -2,7 +2,16 @@ h1. API Details: List Places
 
 h3. <code>/places</code>
 
-Returns a list of all places in the PELAGIOS network. The response is *paginated*. You can control the offset and length of the result list with the <code>offset</code> and <code>limit</code> query parameter. (Note that if you omit these parameters, offset will be set to 0, and limit to 20 by default.) *We have not performance-optimized this method. The response may take a while. Please use with caution!* _Note: RDF output not yet supported for this API method._
+Returns a list of all places in the PELAGIOS network. The response is *paginated*. You can control the offset and length of the result list with the <code>offset</code> and <code>limit</code> query parameter. (Note that if you omit these parameters, offset will be set to 0, and limit to 20 by default.) _Note: RDF output not yet supported for this API method._ 
+
+h3. Geo-Search
+
+You can also restrict the response to a *geographical bounding box* using the <code>bbox</code> query parameter. <code>bbox</code> must provide a comma-delimited list of 4 values defining the bottom-left and the top-right corner of the bounding box, i.e.:
+
+<code>minimum_longitude, minimum latitude, maximumlongitude, maximum_latitude</code>
+
+Example: "http://pelagios.dme.ait.ac.at/api/places.json?bbox=16.2,48.2,16.5,48.3":http://pelagios.dme.ait.ac.at/api/places.json?bbox=16.2,48.2,16.5,48.3
+
 
 h2. JSON
 
