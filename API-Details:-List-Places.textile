@@ -6,7 +6,7 @@ Returns a list of all places in the PELAGIOS network. The response is *paginated
 
 h3. Geo-Search
 
-You can also restrict the response to a *geographical bounding box* using the <code>bbox</code> query parameter. <code>bbox</code> must provide a comma-delimited list of 4 values defining the bottom-left and the top-right corner of the bounding box, i.e.:
+You can restrict the response to a *geographical bounding box* using the <code>bbox</code> query parameter. <code>bbox</code> must provide a comma-delimited list of 4 values defining the bottom-left and the top-right corner of the bounding box, i.e.:
 
 <code>minimum_longitude, minimum_latitude, maximum_longitude, maximum_latitude</code>
 
