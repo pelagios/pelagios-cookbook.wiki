@@ -21,7 +21,7 @@ current data representation! (Comment by Sebastian Rahtz)
  At the end of this data preparation process, you need to have
 achieved the following three steps:
 
-1. Your data is __accessible over the Web__, with stable [URIs](http://de.wikipedia.org/wiki/Uniform_Resource_Identifier)
+1. Your data is __accessible over the Web__, with stable [URIs](http://en.wikipedia.org/wiki/Uniform_Resource_Identifier)
 2. Place references in your data are __aligned with the Pleiades Gazetteer of the Ancient World__
 3. Place references __are expressed in RDF__, according to the Pelagios recommendations
 
