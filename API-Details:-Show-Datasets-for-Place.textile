@@ -2,8 +2,7 @@ h1. API Details: Show Datasets for Place
 
 h3. <code>/places/{id}/datasets</code>
 
-Returns the list of datasets containing references to the specified place, sorted by the number of references. Per default, the response will return the
-*top-level* datasets in the hierarchy which hold references to the place. For each dataset, the response will also list the *subsets* across which the 
+Returns the list of datasets containing references to the specified place, sorted by the number of references. Per default, the response will return the *top-level* datasets in the hierarchy which hold references to the place. For each dataset, the response will also list the *subsets* across which the 
 references are distributed.
 
 Example: "http://pelagios.dme.ait.ac.at/api/places/http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F579885/datasets.json":http://pelagios.dme.ait.ac.at/api/places/http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F570531/datasets.json
