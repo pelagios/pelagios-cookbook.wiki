@@ -6,7 +6,7 @@ Returns the list of datasets containing references to the specified place, sorte
 
 Example: "http://pelagios.dme.ait.ac.at/api/places/http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F579885/datasets.json":http://pelagios.dme.ait.ac.at/api/places/http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F570531/datasets.json
 
-It is possible to "drill down" further into the subset hierarchy: set the <code>forDataset</code> query parameter to the ID of the dataset you want to explore further. The response will return then information about the references in this particular dataset, including information on across which
+It is possible to "drill down" further into the subset hierarchy: set the <code>forDataset</code> query parameter to the ID of the dataset you want to explore further. The response will then return information about the references in this particular dataset, including information on across which
 subsets the references are distributed.
 
 Example: "http://pelagios.dme.ait.ac.at/api/places/http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F579885/datasets.json?forDataset=145a66b6557db9b1b997e4547f6d1f85":http://pelagios.dme.ait.ac.at/api/places/http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F579885/datasets.json?forDataset=145a66b6557db9b1b997e4547f6d1f85
