@@ -40,7 +40,7 @@ h2. Place References
 
 h3. <code>/annotations</code>
 
-Access to the actual place references ("annotations") is still work in progress. There will be various ways through which individual place references can be dereferenced in the future. At the moment, place references can be retrieved by the URI of the original source data which contains the reference using the `withTarget` URL parameter. ([[Detail Documentation|API-Details:-Annotations]]), (Examples: "JSON":http://pelagios.dme.ait.ac.at/api/annotations.json?withTarget=http://data.perseus.org/citations/urn:cts:greekLang:tlg0016.tlg001.perseus-eng1:7.142) 
+Access to individual place references' metadata ("annotations") is still work in progress. There will be various ways through which individual place reference metadata can be filtered and dereferenced in the future. At the moment, it can be retrieved by the URI of the original source data which contains the reference using the `withTarget` URL parameter. ([[Detail Documentation|API-Details:-Annotations]]), (Examples: "JSON":http://pelagios.dme.ait.ac.at/api/annotations.json?withTarget=http://data.perseus.org/citations/urn:cts:greekLang:tlg0016.tlg001.perseus-eng1:7.142) 
 
 h2. Search
 
