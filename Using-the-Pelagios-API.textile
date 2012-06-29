@@ -36,6 +36,12 @@ h3. <code>/places/{id}/datasets</code>
 
 Returns the list of datasets containing references to the specified place, sorted by the number of references. _Note: RDF output not yet supported for this API method._ ([[Detail Documentation|API-Details:-Show-Datasets-for-Place]]), (Examples: "JSON":http://pelagios.dme.ait.ac.at/api/places/http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F433032/datasets.json)
 
+h2. Place References
+
+h3. <code>/annotations</code>
+
+Access to the actual place references ("annotations") is still work in progress. There will be various ways through which individual place references can be dereferenced in the future. At the moment, place references can be retrieved by the URI of the original source data which contains the reference using the `withTarget` URL parameter. ([[Detail Documentation|API-Details:-Annotations]]), (Examples: "JSON":http://pelagios.dme.ait.ac.at/api/annotations.json?withTarget=http://data.perseus.org/citations/urn:cts:greekLang:tlg0016.tlg001.perseus-eng1:7.142) 
+
 h2. Search
 
 h3. <code>/search</code>
