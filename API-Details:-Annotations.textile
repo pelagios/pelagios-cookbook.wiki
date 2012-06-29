@@ -10,6 +10,13 @@ h2. JSON
 
 h3. Response Fields
 
+|uri|the URI of the annotation in the source namespace|MANDATORY|
+|title|a human-readable title for the annotation|OPTIONAL|
+|hasBody|the "annotation body", which is always the URI of the referenced place (in the form of a Pleiades URI)|MANDATORY|
+|hasTarget|the "annotation target", which is always the URI of the data that contains the place reference|MANDATORY|
+|target_title|a human-readable title for the annotation target (the data containing the place reference|OPTIONAL|
+|in_dataset|information about the dataset containing the place reference|MANDATORY|
+
 h3. Example Response
 
 <pre>
