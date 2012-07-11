@@ -45,3 +45,7 @@ h3. Example Response
 </code>
 </pre>
 
+h2. RDF
+
+The response is an RDF document containing triples describing the datasets. The response format is identical to that of the <code>[[/datasets/{id}|API-Details:-Show-Dataset]]</code> method (which only lists a single dataset, however).
+
