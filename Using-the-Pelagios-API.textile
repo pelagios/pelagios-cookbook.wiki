@@ -50,4 +50,12 @@ The keyword search endpoint. Use the <code>query</code> URL parameter to provide
 
 h2. Network Queries
 
+h3. <code>/network/paths</code>
+
+Returns a list of the shortest paths between two places in the Pelagios network. Start and end places need to be specified with the <code>from</code> and <code>to</code> URL parameter. (Values must be URL-escaped Pleiades URIs.)
+
+*TODO:* Example + detail doc  
+
+h3. <code>/network/neighbourhood</code>
+
 *TODO*
