@@ -13,6 +13,7 @@ Pelagios Phase 1 develops a common way of referring to ancient places in online 
 - [[Using the Pelagios API]]
 - [[Tools for Using Pelagios Data]]
 - [[Pleiades+|Pleiades--"Plus"]]
+- [Pelagios Blog](http://pelagios-project.blogspot.co.uk/)
 
 ## Current Pelagios partners include:
 - [Arachne](http://arachne.uni-koeln.de/drupal/): a web research tool of the German Archaeological Institute for searching mass archaeological records
