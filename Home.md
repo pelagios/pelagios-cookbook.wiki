@@ -14,7 +14,7 @@ Pelagios Phase 1 develops a common way of referring to ancient places in online 
 - [[Tools for Using Pelagios Data]]
 - [[Pleiades+|Pleiades--"Plus"]]
 
-## Currently Pelagios partners include:
+## Current Pelagios partners include:
 - [Arachne](http://arachne.uni-koeln.de/drupal/): a web research tool of the German Archaeological Institute for searching mass archaeological records
 - [CLAROS](http://explore.clarosnet.org/XDB/ASP/clarosHome/): aggregated search of art and archaeology data from the classical world and the far east across four millennia
 - [Fasti Online](http://www.fastionline.org/): Archaeological excavations undertaken across the Classical World since the year 2000, including sites from 12+ countries and 14 languages
