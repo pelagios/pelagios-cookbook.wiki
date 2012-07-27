@@ -10,8 +10,8 @@ Pelagios Phase 1 develops a common way of referring to ancient places in online 
 
 - [[Linking Your Data to Pelagios|How-Can-I-Join?]]
 - [Get Data](http://pelagios.dme.ait.ac.at/api/datasets)
-- [[Tools for Using Pelagios Data]]
 - [[Using the Pelagios API]]
+- [[Tools for Using Pelagios Data]]
 - [[Pleiades+|Pleiades--"Plus"]]
 
 ## Currently Pelagios partners include:
