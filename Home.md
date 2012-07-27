@@ -10,7 +10,7 @@ Pelagios Phase 1 develops a common way of referring to ancient places in online 
 
 - [[Linking Your Data to Pelagios|How-Can-I-Join?]]
 - [[Get Data|Aligning-Data-with-Pleiades:-Real-World-Examples]]
-- [[Get Tools for Using Pelagios Data]]
+- [[Tools for Using Pelagios Data]]
 - [[Using the Pelagios API]]
 - [[Pleiades+|Pleiades--"Plus"]]
 
