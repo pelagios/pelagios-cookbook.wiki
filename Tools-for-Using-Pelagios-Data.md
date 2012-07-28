@@ -9,7 +9,7 @@ A simple example of a partner's use of the Pelagios API can be found on the Open
 A more complex example has been trialled by Nick Rabinowitz and Sebastian Heath, who have developed a JavaScript library for Ancient World Linked Data that adds functionality and visual elements based on links to stable URIs. This "awld.js" sits in the browser, and allows users to bring up pop-up dialog boxes for Pelagios references simply by passing one's browser over the place mentioned. For more information, see: http://isawnyu.github.com/awld-js/
 
 
-### Pelagios Widgets
+## Pelagios Widgets
 
 The Pelagios widgets, developed by the Institute of Educational Technology at the Open University, are small applications that you can put on your website to allow users of your site to see data from Pelagios partners. There are two widgets, one to display information about places you mention on your site, the other allows people to search for information related to places.
 
