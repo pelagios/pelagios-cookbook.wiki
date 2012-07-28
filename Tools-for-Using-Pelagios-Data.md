@@ -11,7 +11,7 @@ A more complex example has been trialled by Nick Rabinowitz and Sebastian Heath,
 
 ## Pelagios Widgets
 
-The Pelagios widgets, developed by the Institute of Educational Technology at the Open University, are small applications that you can put on your website to allow users of your site to see data from Pelagios partners. There are two widgets, one to display information about places you mention on your site, the other allows people to search for information related to places.
+The Pelagios widgets, developed by the Institute of Educational Technology at the Open University, are small applications that you can put on your website to allow users of your site to see data from Pelagios partners. There are two types of widgets, one to display information about places you mention on your site, the other to allow people to search for information related to places.
 
 1. The Pelagios place widget. This is an icon with the Pelagios logo that you can host on your website. When you add it, you specify a particular place in the Pleiades gazetteer and the widget will then provide information about that place.
 
