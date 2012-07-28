@@ -6,6 +6,7 @@ On-line resources that reference places are multiplying rapidly, bringing enormo
 
 Pelagios Phase 1 develops a common way of referring to ancient places in online material by establishing a lightweight framework of principles, based on the concept of place (a [Pleiades](http://pleiades.stoa.org/) URI) and a standard ontology ([Open Annotation Collaboration](http://www.openannotation.org/)). The results can be aggregated in the Pelagios Graph Explorer, which supports a number of common types of query (“which places are referenced in these datasets?”, “what is the geographical footprint of these datasets?”, “which datasets reference a particular place”) that help users find out about either the places or the documents that refer to them. Phase 2 distils the principles into a “digital cookbook”, which can be used by anyone producing material about the ancient world so that their data will be more discoverable and usable—in short, you won’t need to be a Pelagios partner to be able to join-in in making your data discoverable and usable. It is also developing web widgets that can be embedded in partner websites, which can allow users to link to all different kinds of data related to a particular ancient place or document.
 
+
 ## Using Pelagios
 - [[Linking Your Data to Pelagios|How-Can-I-Join?]]
 - [Get Data](http://pelagios.dme.ait.ac.at/api/datasets)
@@ -13,6 +14,7 @@ Pelagios Phase 1 develops a common way of referring to ancient places in online 
 - [[Tools for Using Pelagios Data]]
 - [[Pleiades+|Pleiades--"Plus"]]
 - [Pelagios Blog](http://pelagios-project.blogspot.co.uk/)
+
 
 ## Current Pelagios partners include:
 - [Arachne](http://arachne.uni-koeln.de/drupal/): a web research tool of the German Archaeological Institute for searching mass archaeological records
@@ -27,9 +29,11 @@ Pelagios Phase 1 develops a common way of referring to ancient places in online 
 - [SPQR](http://spqr.cerch.kcl.ac.uk/): from Roman inscriptions to resource descriptions
 - [Ure Museum](http://www.reading.ac.uk/Ure/index.php): the University of Reading's Museum of ancient Greek, Egyptian & a little Roman stuff
 
+
 ## Contact
 Pelagios are: Elton Barker (The Open University), Leif Isaksen (The University of Southampton), Rainer Simon (The Austrian Institute of Technology). For more information you can:
 - View our blog: http://pelagios-project.blogspot.co.uk/
 - Follow us on twitter: @Pelagiosproject
 - Send us an email: e.t.e.barker@open.ac.uk
+
 Pelagios has been funded by JISC (the Joint Information Systems Committee) as part of the Geospatial and Community Outreach programme (15/10) and the Resource and Discovery programme (13/11)
