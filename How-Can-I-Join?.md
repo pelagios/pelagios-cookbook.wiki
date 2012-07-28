@@ -7,7 +7,7 @@ world can join the Pelagios data network. Some examples for this are:
 * Text collections that include mentions of ancient places
 * Image collections that depict ancient places in photographs, drawings or maps
 * Database records that describe objects that are located at - or which originate from - an ancient place (e.g. archaeological finds)
-* Any other piece of data that bears a relation to a particular ancient place
+* Any other data that bears a relation to a particular ancient place
 
 ## How Can I Join the Pelagios Network of Data?
 
