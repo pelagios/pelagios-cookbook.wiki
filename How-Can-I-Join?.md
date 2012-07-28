@@ -35,7 +35,7 @@ any use to Pelagios users, your data therefore needs to be accessible online, wi
 
 The key behind connectivity in Pelagios - and the reason why it is a network, not just a list of links - is the alignment
 of the  place references to a common place directory: the [Pleiades Gazetteer](http://pleiades.stoa.org). By expressing
-each place reference in Pelagios in the form of a Pleiades link, the otherwise disjoint datasets are joined up to an 
+each place reference in Pelagios in the form of a Pleiades link, the otherwise disjointed datasets are joined up via an 
 interconnected graph, with Pleiades as the central backbone.
 
 Potentially, the alignment with Pleiades will be the most complex step in your data preparation process. A typical scenario 
