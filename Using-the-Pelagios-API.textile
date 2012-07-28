@@ -8,7 +8,7 @@ h2. Datasets
 
 h3. <code>/datasets</code>
 
-Returns a list of all top-level datasets in the PELAGIOS network. ([[Detail Documentation|API-Details:-List-Datasets]]), (Examples: "JSON":http://pelagios.dme.ait.ac.at/api/datasets.json, "RDF/XML":http://pelagios.dme.ait.ac.at/api/datasets.rdf, "RDF/Turtle":http://pelagios.dme.ait.ac.at/api/datasets.ttl)
+Returns a list of all top-level datasets in the Pelagios network. ([[Detail Documentation|API-Details:-List-Datasets]]), (Examples: "JSON":http://pelagios.dme.ait.ac.at/api/datasets.json, "RDF/XML":http://pelagios.dme.ait.ac.at/api/datasets.rdf, "RDF/Turtle":http://pelagios.dme.ait.ac.at/api/datasets.ttl)
 
 h3. <code>/datasets/{id}</code>
 
@@ -26,7 +26,7 @@ h2. Places
 
 h3. <code>/places</code>
 
-Returns a list of all places in the PELAGIOS network. The response is *paginated*. You can control the offset and length of the result list with the <code>offset</code> and <code>limit</code> query parameter. (Note that if you omit these parameters, offset will be set to 0, and limit to 20 by default.) You can also restrict the response to a *geographical bounding box* using the <code>bbox</code> query parameter. _Note: RDF output not yet supported for this API method._ ([[Detail Documentation|API-Details:-List-Places]]), (Examples: "JSON":http://pelagios.dme.ait.ac.at/api/places.json?bbox=16.2,48.2,16.5,48.3)
+Returns a list of all places in the Pelagios network. The response is *paginated*. You can control the offset and length of the result list with the <code>offset</code> and <code>limit</code> query parameter. (Note that if you omit these parameters, offset will be set to 0, and limit to 20 by default.) You can also restrict the response to a *geographical bounding box* using the <code>bbox</code> query parameter. _Note: RDF output not yet supported for this API method._ ([[Detail Documentation|API-Details:-List-Places]]), (Examples: "JSON":http://pelagios.dme.ait.ac.at/api/places.json?bbox=16.2,48.2,16.5,48.3)
 
 h3. <code>/places/{id}</code>
 
