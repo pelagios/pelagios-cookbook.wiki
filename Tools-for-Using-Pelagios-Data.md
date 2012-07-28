@@ -1,4 +1,21 @@
-## Pelagios Widgets
+# About
+
+On the basis of the Pelagios API, partners have been able to develop the means of allowing their users to see data from the Pelagios partners. As part of WP3, we have also been experimenting with widgets that can be hosted by partners for the same purpose.
+
+## Partners' tools
+
+A simple example of a partner's use of the Pelagios API can be found on the Open Context website. Open Context is a free, open access resource for the electronic publication of primary field research from archaeology and related disciplines. Result pages for artefacts from a particular place show small sidebar boxes with references and links to other datasets related to the same place (drawn from the Pelagios API).
+
+A more complex example has been trialled by Nick Rabinowitz and Sebastian Heath, who have developed a JavaScript library for Ancient World Linked Data that adds functionality and visual elements based on links to stable URIs. This "awld.js" sits in the browser, and allows users to bring up pop-up dialog boxes for Pelagios references simply by passing one's browser over the place mentioned. For more information, see: http://isawnyu.github.com/awld-js/
+
+
+### Pelagios Widgets
+
+The Pelagios widgets, developed by the Institute of Educational Technology at the Open University, are small applications that you can put on your website to allow users of your site to see data from Pelagios partners. There are two widgets, one to display information about places you mention on your site, the other allows people to search for information related to places.
+
+1. The Pelagios place widget. This is an icon with the Pelagios logo that you can host on your website. When you add it, you specify a particular place in the Pleiades gazetteer and the widget will then provide information about that place.
+
+2. The Pelagios search widget. This consists of a search box. If you search for a place, then it will show you all the matches for that place as a list and on a map. You can then click on each one to obtain data from Pelagios partners about each place.
 
 Information about the widgets including demos and instructions for embedding is here: http://pelagios.github.com/pelagios-widgets/
 
