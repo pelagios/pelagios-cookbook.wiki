@@ -1,6 +1,7 @@
 # Pelagios Cookbook Wiki
 
 ## About Pelagios
+### The Information Superhighway for the Ancient World
 
 On-line resources that reference places are multiplying rapidly, bringing enormous potential to the researcher; but users currently have no easy way of finding them, navigating between them or comparing their contents. Pelagios, a growing international cooperative of online ancient world projects, addresses the issue of discovery and reuse with the aim of enabling digital humanists to make their data more discoverable and empowering real-world users (scholars, students, the general public) to find out about places and visualize the information in meaningful ways. The Pelagios family purposefully includes partners maintaining a wide range of different document types including texts, maps and databases in building towards a Geospatial Semantic Web for the Humanities.
 
@@ -31,8 +32,8 @@ Pelagios Phase 1 develops a common way of referring to ancient places in online 
 
 
 ## Contact
-Pelagios are: Elton Barker (The Open University), Leif Isaksen (The University of Southampton), Rainer Simon (The Austrian Institute of Technology). For more information you can:
-- View our blog: http://pelagios-project.blogspot.co.uk/
+Pelagios are: Elton Barker (The Open University), Leif Isaksen (The University of Southampton), Rainer Simon (The Austrian Institute of Technology). For more information, please:
+- Go to our blog: http://pelagios-project.blogspot.co.uk/
 - Follow us on twitter: @Pelagiosproject
 - Send us an email: e.t.e.barker@open.ac.uk
 
