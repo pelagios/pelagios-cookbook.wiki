@@ -6,10 +6,10 @@ Technically, we express Place References with the [Open Annotation Collaboration
 
 An example (in RDF/XML notation) is shown below:
 
-   &lt;oac:Annotation rdf:about="http://data.perseus.org/annotations/occur/places:pleiades/urn:cts:greekLang:tlg0003.tlg001.perseus-eng3#1"&gt;
-     &lt;oac:hasBody rdf:resource="http://pleiades.stoa.org/places/599905#this"/&gt;
-     &lt;oac:hasTarget rdf:resource="http://data.perseus.org/citations/urn:cts:greekLang:tlg0003.tlg001.perseus-eng3:1.115"/&gt;
-     &lt;dcterms:title xml:lang="en"&gt;Thucydides, The Peloponnesian War 1.115&lt;/dcterms:title&gt;
-     &lt;dcterms:creator&gt;Perseus Digital Library&lt;/dcterms:creator&gt;
-     &lt;dcterms:created&gt;2012-07-20&lt;/dcterms:created&gt;
-   &lt;/oac:Annotation&gt;
+     &lt;oac:Annotation rdf:about="http://data.perseus.org/annotations/occur/places:pleiades/urn:cts:greekLang:tlg0003.tlg001.perseus-eng3#1"&gt;
+       &lt;oac:hasBody rdf:resource="http://pleiades.stoa.org/places/599905#this"/&gt;
+       &lt;oac:hasTarget rdf:resource="http://data.perseus.org/citations/urn:cts:greekLang:tlg0003.tlg001.perseus-eng3:1.115"/&gt;
+       &lt;dcterms:title xml:lang="en"&gt;Thucydides, The Peloponnesian War 1.115&lt;/dcterms:title&gt;
+       &lt;dcterms:creator&gt;Perseus Digital Library&lt;/dcterms:creator&gt;
+       &lt;dcterms:created&gt;2012-07-20&lt;/dcterms:created&gt;
+     &lt;/oac:Annotation&gt;
