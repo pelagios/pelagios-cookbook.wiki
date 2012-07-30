@@ -85,15 +85,4 @@ __Mandatory Requirements:__
   Datasets](http://www.w3.org/TR/void/). Detailed documentation and Pelagios-specific examples for using VoID is here:
   __[Adding Dataset Metadata with VoID](Adding-Dataset-Metadata-with-VoID)__.
 
-__Optional Additions__
-
-* [...Labeling...]
-
-* [...Dataset subdivisions?...]
-
-* [...Typing (work in progress?)...]
-
-## Tools (Work in Progress...)
-
-[...]
 
