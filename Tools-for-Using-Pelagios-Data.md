@@ -4,7 +4,7 @@ On the basis of the Pelagios API, partners have been able to develop the means o
 
 ## Partners' tools
 
-A simple example of a partner's use of the Pelagios API can be found on the Open Context website. Open Context is a free, open access resource for the electronic publication of primary field research from archaeology and related disciplines. Result pages for artefacts from a particular place show small sidebar boxes with references and links to other datasets related to the same place (drawn from the Pelagios API).
+A simple example of a partner's use of the Pelagios API can be found on the [Open Context](http://opencontext.org/sets/?rel%5B%5D=http%3A%2F%2Fgawd.atlantides.org%2Fterms%2Forigin%3A%3Ahttp%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F658381) website. Open Context is a free, open access resource for the electronic publication of primary field research from archaeology and related disciplines. Result pages for artefacts from a particular place show small sidebar boxes with references and links to other datasets related to the same place (drawn from the Pelagios API).
 
 A more complex example has been trialled by Nick Rabinowitz and Sebastian Heath, who have developed a JavaScript library for Ancient World Linked Data that adds functionality and visual elements based on links to stable URIs. This "awld.js" sits in the browser, and allows users to bring up pop-up dialog boxes for Pelagios references simply by passing one's browser over the place mentioned. For more information, see: http://isawnyu.github.com/awld-js/
 
