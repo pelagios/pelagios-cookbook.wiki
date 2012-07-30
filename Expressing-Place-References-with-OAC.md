@@ -4,7 +4,7 @@ Pelagios uses the concept of _Annotations_ to model Place References. This shoul
 
 Technically, we express place references with the [Open Annotation Collaboration (OAC)](http://www.openannotation.org/spec/beta/) RDF model. OAC provides a lightweight framework for associating one piece of information (the _annotation body_) with another piece of information (the _annotation target_). In OAC terms, the _body_ is somehow "about" the target (i.e. represents a comment, a tag, etc.) In Pelagios, we use this generic mechanism to "tag" arbitrary online content with Pleiades URIs: the content is the _annotation target_, the Pleiades URI the _annotation body_.
 
-An example (in RDF/XML notation), associating [a paragraph of text from Thucydides, The Peloponnesian War in the Perseus Digital Library](http://data.perseus.org/citations/urn:cts:greekLang:tlg0003.tlg001.perseus-eng3:1.17)(= annotation target) with the place [Sicilia](http://pleiades.stoa.org/places/981549)(= annotation body), is shown below:
+An example (in RDF/Turtle notation), associating [a paragraph of text from Thucydides, The Peloponnesian War in the Perseus Digital Library](http://data.perseus.org/citations/urn:cts:greekLang:tlg0003.tlg001.perseus-eng3:1.17)(= annotation target) with the place [Sicilia](http://pleiades.stoa.org/places/981549)(= annotation body), is shown below:
 
      @prefix dcterms: <http://purl.org/dc/terms/>.
      @prefix oac: <http://www.openannotation.org/ns/>.
