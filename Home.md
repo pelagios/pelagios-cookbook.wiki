@@ -32,7 +32,7 @@ Pelagios Phase 1 develops a common way of referring to ancient places in online 
 
 
 ## Contact
-Pelagios are: Elton Barker (The Open University), Leif Isaksen (The University of Southampton), Rainer Simon (The Austrian Institute of Technology). For more information, please:
+Pelagios is co-ordinated by: Elton Barker (The Open University), Leif Isaksen (The University of Southampton), Rainer Simon (The Austrian Institute of Technology). For more information, please:
 - Go to our blog: http://pelagios-project.blogspot.co.uk/
 - Follow us on twitter: @Pelagiosproject
 - Send us an email: e.t.e.barker@open.ac.uk
