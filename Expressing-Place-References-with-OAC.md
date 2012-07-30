@@ -11,9 +11,9 @@ An example (in RDF/XML notation) is shown below:
 
      <http://data.perseus.org/annotations/occur/places:pleiades/urn:cts:greekLang:tlg0003.tlg001.perseus-eng3#1> a oac:Annotation
         dcterms:created "2012-07-20";
-	dcterms:creator "Perseus Digital Library";
-	dcterms:title "Thucydides, The Peloponnesian War 1.115"@en;
-	oac:hasBody <http://pleiades.stoa.org/places/599905#this>;
-	oac:hasTarget <http://data.perseus.org/citations/urn:cts:greekLang:tlg0003.tlg001.perseus-eng3:1.115>;
+        dcterms:creator "Perseus Digital Library";
+        dcterms:title "Thucydides, The Peloponnesian War 1.115"@en;
+        oac:hasBody <http://pleiades.stoa.org/places/599905#this>;
+        oac:hasTarget <http://data.perseus.org/citations/urn:cts:greekLang:tlg0003.tlg001.perseus-eng3:1.115>;
         .
 	
