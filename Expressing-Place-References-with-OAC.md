@@ -17,3 +17,6 @@ An example (in RDF/XML notation) is shown below:
         oac:hasTarget <http://data.perseus.org/citations/urn:cts:greekLang:tlg0003.tlg001.perseus-eng3:1.115>;
         .
 	
+As shown in the example above, it is possible (and advisable!) to add additional properties to the annotation, such as a human-readable title and a creation timestamp, using the [dcterms](http://dublincore.org/documents/dcmi-terms/) vocabulary.
+
+For additional reference material, feel free to browse the data dump files from [our current partners](http://pelagios.dme.ait.ac.at/api/datasets). In particular, we recommend taking a look at the dumpf files from [nomisma.org](http://nomisma.org/nomisma.org.pelagios.rdf), the [Ure Museum](http://uredb.reading.ac.uk/ure/ure.n3) and [Google Ancient Places](http://gap.alexandriaarchive.org/bookdata/GAPtriples.n3) as instructive examples to get started preparing your own data!
