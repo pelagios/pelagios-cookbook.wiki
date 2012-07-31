@@ -23,4 +23,13 @@ The widget source code and issue tracker is here: https://github.com/pelagios/pe
 
 ## Pelagios Graph Explorer
 
+The [Pelagios Graph Explorer](http://pelagios.dme.ait.ac.at/graph-explorer) is a research prototype developed by the Austrian Institute of Technology, as part of Pelagios Phase I. The Graph Explorer allows users to explore the Pelagios network of place references using visual metaphors. Simple specific queries the Graph Explorer can answer are, for instance:
+
+* Which datasets reference a particular place? (E.g. [Athens](http://pelagios.dme.ait.ac.at/graph-explorer/#pleiadesID=579885) or [Britannia](http://pelagios.dme.ait.ac.at/graph-explorer/#pleiadesID=981513))
+* Which places are referenced in a particular dataset?
+* What is the geographical footprint of a particular dataset?
+
+Results are presented in combinations of map- and graph-based views. The key goal of the Graph Explorer, however, is not only to provide answers to questions that relate to single specific places or datasets. Instead, the Graph Explorer aims at, first, providing users with a sense of the overall "connectivity" within the Pelagios network of data and places and, then, enabling them to drill down into specific details. The user interface separates this into two different modes of exploration: one mode is dedicated to exploring connections between
+places, as established through data. The other mode is dedicated to the "inverse" task of exploring connections between data, as established through places. 
+
 ## Pelagios Heatmap
