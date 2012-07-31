@@ -32,6 +32,6 @@ The [Pelagios Graph Explorer](http://pelagios.dme.ait.ac.at/graph-explorer) is a
 Results are presented in combinations of map- and graph-based views. The key goal of the Graph Explorer, however, is not only to provide answers to questions that relate to single specific places or datasets. Instead, the Graph Explorer aims at, first, providing users with a sense of the overall "connectivity" within the Pelagios network of data and places and, then, enabling them to drill down into specific details. The user interface separates this into two different modes of exploration: one mode is dedicated to exploring connections between
 _places, as established through data_. The other mode is dedicated to the "inverse" task of exploring connections between _data, as established through places_. (Screencasts demonstrating the use of the two exploration modes [are available here](http://pelagios-project.blogspot.co.at/2011/08/pelagios-graph-explorer-first-look.html).)
 
-![Pelagios 1 Datamodel (Graph Explorer)](images/datamodel-through-places.jpg)
+![Pelagios 1 Datamodel (Graph Explorer)](images/data-through-places.jpg)
 
 ## Pelagios Heatmap
