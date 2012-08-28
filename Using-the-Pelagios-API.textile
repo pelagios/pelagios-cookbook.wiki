@@ -3,6 +3,7 @@ h1. The Pelagios API
 The Pelagios HTTP API enables you to search and browse the Pelagios network of place references. It features a basic HTML interface, and provides API responses in JSON/JSONP or RDF (XML and Turtle). All outside-facing operations are read-only, so HTTP GET requests are the only ones which have any effect. The API supports "Content negotiation":http://en.wikipedia.org/wiki/Content_negotiation. "CORS":http://en.wikipedia.org/wiki/Cross-origin_resource_sharing support is experimental. You can force responses in JSON, RDF/XML and Turtle formats by appending .json, .rdf or .ttl, respectively.
 
 A test instance of the Pelagios API is hosted at "http://pelagios.dme.ait.ac.at/api":http://pelagios.dme.ait.ac.at/api.
+
 h2. Places 
 
 h3. <code>/places</code>
