@@ -33,3 +33,9 @@ Results are presented in combinations of map- and graph-based views. The key goa
 _places, as established through data_. The other mode is dedicated to the "inverse" task of exploring connections between _data, as established through places_. (Screencasts demonstrating the use of the two exploration modes [are available here](http://pelagios-project.blogspot.co.at/2011/08/pelagios-graph-explorer-first-look.html).)
 
 ## Pelagios Heatmap
+
+The [Pelagios Heatmap](http://pelagios.ecs.soton.ac.uk/historic/) is a visualisation interface that exploits the wealth of archeological data, APIs, and tools implemented by the Pelagios team for contextualising the annotation to the original historical places. The interface has been developed by the [ECS department](http://www.ecs.soton.ac.uk/) of the University of Southampton.
+
+![Britannia province](http://3.bp.blogspot.com/-oPRrmmV-fLA/T_G3mAIoU8I/AAAAAAAAAzE/djr0bQM4TH0/s1600/pelagios1.tiff)
+
+The interface allows users to click on any of the roman provinces to trigger the visualisation of the annotations maintained by Pelagios consortium by means of a heatmap that shows the historical places with highest frequency of artefacts annotated. Once a province is selected the user can search for particular historical places and explore the annotations following the links to the consortium local data sets.
