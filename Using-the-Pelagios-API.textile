@@ -4,8 +4,7 @@ The Pelagios HTTP API enables you to search and browse the Pelagios network of p
 
 A test instance of the Pelagios API is hosted at "http://pelagios.dme.ait.ac.at/api":http://pelagios.dme.ait.ac.at/api.
 
-The software behind the Pelagios API is open source, and available at
-"http://github.com/pelagios/pelagios-api-v2":http://github.com/pelagios/pelagios-api-v2.
+The software behind the Pelagios API is open source, and available at "http://github.com/pelagios/pelagios-api-v2":http://github.com/pelagios/pelagios-api-v2.
 
 h2. Places 
 
