@@ -1,0 +1,52 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:void="http://rdfs.org/ns/void#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/">
+	<void:Dataset rdf:about="http://gap.alexandriaarchive.org/bookdata/GAPtriplesgap">
+		<dcterms:title>Google Ancient Places</dcterms:title>
+		<dcterms:description>Classical texts from the Google Books collection</dcterms:description>
+		<dcterms:license rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
+		<void:dataDump rdf:resource="http://gap.alexandriaarchive.org/bookdata/GAPtriples.n3" />
+		<void:feature rdf:resource="http://www.w3.org/ns/formats/N3" />
+		<foaf:homepage rdf:resource="http://googleancientplaces.wordpress.com/" />
+		<dcterms:subject rdf:resource="http://dbpedia.org/resource/Location" />
+		<dcterms:subject rdf:resource="http://dbpedia.org/resource/Annotation" />
+		<void:subset>
+			<void:Dataset rdf:about="http://gap.alexandriaarchive.org/bookdata/GAPtriplesgap_book_00001">
+				<dcterms:title>Dictionary of Greek and Roman Geography: Labadius-Zymethus. 1857.</dcterms:title>
+				<dcterms:description>Google eBook</dcterms:description>
+				<foaf:homepage rdf:resource="http://www.google.at/books?id=-C0BAAAAQAAJ" />
+				<dcterms:subject rdf:resource="http://dbpedia.org/resource/Location" />
+				<void:subset>
+					<void:Dataset>
+						<dcterms:title>Dictionary of Greek and Roman Geograph, Page 237</dcterms:title>
+						<void:uriSpace>http://gap.alexandriaarchive.org/bookdata/GAPtriples.n3#book/1/page237</void:uriSpace>
+					</void:Dataset>
+				</void:subset>
+				<void:subset>
+					<void:Dataset>
+						<dcterms:title>Dictionary of Greek and Roman Geograph, Page 512</dcterms:title>
+						<void:uriSpace>http://gap.alexandriaarchive.org/bookdata/GAPtriples.n3#book/1/page512</void:uriSpace>
+					</void:Dataset>
+				</void:subset>
+			</void:Dataset>
+		</void:subset>
+		<void:subset>
+			<void:Dataset rdf:about="http://gap.alexandriaarchive.org/bookdata/GAPtriplesgap_book_00002">
+				<dcterms:title>The Works of Cornelius Tacitus: The History: Cornelius Tacitus. 1805.</dcterms:title>
+				<dcterms:description>Google eBook</dcterms:description>
+				<foaf:homepage rdf:resource="http://www.google.at/books?id=2X5KAAAAYAAJ" />
+				<void:subset>
+					<void:Dataset>
+						<dcterms:title>Tacitus, The History, Page 10</dcterms:title>
+						<void:uriSpace>http://gap.alexandriaarchive.org/bookdata/GAPtriples.n3#book/2/page10</void:uriSpace>
+					</void:Dataset>
+				</void:subset>
+				<void:subset>
+					<void:Dataset>
+						<dcterms:title>Tacitus, The History, Page 824</dcterms:title>
+						<void:uriSpace>http://gap.alexandriaarchive.org/bookdata/GAPtriples.n3#book/2/page824</void:uriSpace>
+					</void:Dataset>
+				</void:subset>
+			</void:Dataset>
+		</void:subset>
+	</void:Dataset>
+</rdf:RDF>

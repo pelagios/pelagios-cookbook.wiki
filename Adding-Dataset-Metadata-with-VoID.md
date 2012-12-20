@@ -106,7 +106,7 @@ After this, we can use prefix matching to express an annotation's affiliation to
        ];
        .
 
-For reference, there is also a (machine-converted) [XML](files/gap-sample.xml) and [N-Triples](files/gap-sample.nt) version of this sample.
+For reference, there is also a (machine-converted) [XML](files/gap-sample.rdf) and [N-Triples](files/gap-sample.nt) version of this sample.
 
 ## More Examples
 

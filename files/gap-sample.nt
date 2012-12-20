@@ -1,0 +1,36 @@
+<http://gap.alexandriaarchive.org/bookdata/GAPtriplesgap> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://rdfs.org/ns/void#Dataset>.
+<http://gap.alexandriaarchive.org/bookdata/GAPtriplesgap> <http://purl.org/dc/terms/title> "Google Ancient Places".
+<http://gap.alexandriaarchive.org/bookdata/GAPtriplesgap> <http://purl.org/dc/terms/description> "Classical texts from the Google Books collection".
+<http://gap.alexandriaarchive.org/bookdata/GAPtriplesgap> <http://purl.org/dc/terms/license> <http://creativecommons.org/publicdomain/zero/1.0/>.
+<http://gap.alexandriaarchive.org/bookdata/GAPtriplesgap> <http://rdfs.org/ns/void#dataDump> <http://gap.alexandriaarchive.org/bookdata/GAPtriples.n3>.
+<http://gap.alexandriaarchive.org/bookdata/GAPtriplesgap> <http://rdfs.org/ns/void#feature> <http://www.w3.org/ns/formats/N3>.
+<http://gap.alexandriaarchive.org/bookdata/GAPtriplesgap> <http://xmlns.com/foaf/0.1/homepage> <http://googleancientplaces.wordpress.com/>.
+<http://gap.alexandriaarchive.org/bookdata/GAPtriplesgap> <http://purl.org/dc/terms/subject> <http://dbpedia.org/resource/Location>.
+<http://gap.alexandriaarchive.org/bookdata/GAPtriplesgap> <http://purl.org/dc/terms/subject> <http://dbpedia.org/resource/Annotation>.
+<http://gap.alexandriaarchive.org/bookdata/GAPtriplesgap> <http://rdfs.org/ns/void#subset> <http://gap.alexandriaarchive.org/bookdata/GAPtriplesgap_book_00001>.
+<http://gap.alexandriaarchive.org/bookdata/GAPtriplesgap> <http://rdfs.org/ns/void#subset> <http://gap.alexandriaarchive.org/bookdata/GAPtriplesgap_book_00002>.
+<http://gap.alexandriaarchive.org/bookdata/GAPtriplesgap_book_00001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://rdfs.org/ns/void#Dataset>.
+<http://gap.alexandriaarchive.org/bookdata/GAPtriplesgap_book_00001> <http://purl.org/dc/terms/title> "Dictionary of Greek and Roman Geography: Labadius-Zymethus. 1857.".
+<http://gap.alexandriaarchive.org/bookdata/GAPtriplesgap_book_00001> <http://purl.org/dc/terms/description> "Google eBook".
+<http://gap.alexandriaarchive.org/bookdata/GAPtriplesgap_book_00001> <http://xmlns.com/foaf/0.1/homepage> <http://www.google.at/books?id=-C0BAAAAQAAJ>.
+<http://gap.alexandriaarchive.org/bookdata/GAPtriplesgap_book_00001> <http://purl.org/dc/terms/subject> <http://dbpedia.org/resource/Location>.
+_:bnode1023048512 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://rdfs.org/ns/void#Dataset>.
+_:bnode1023048512 <http://purl.org/dc/terms/title> "Dictionary of Greek and Roman Geograph, Page 237".
+_:bnode1023048512 <http://rdfs.org/ns/void#uriSpace> "http://gap.alexandriaarchive.org/bookdata/GAPtriples.n3#book/1/page237".
+<http://gap.alexandriaarchive.org/bookdata/GAPtriplesgap_book_00001> <http://rdfs.org/ns/void#subset> _:bnode1023048512.
+_:bnode504328448 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://rdfs.org/ns/void#Dataset>.
+_:bnode504328448 <http://purl.org/dc/terms/title> "Dictionary of Greek and Roman Geograph, Page 512".
+_:bnode504328448 <http://rdfs.org/ns/void#uriSpace> "http://gap.alexandriaarchive.org/bookdata/GAPtriples.n3#book/1/page512".
+<http://gap.alexandriaarchive.org/bookdata/GAPtriplesgap_book_00001> <http://rdfs.org/ns/void#subset> _:bnode504328448.
+<http://gap.alexandriaarchive.org/bookdata/GAPtriplesgap_book_00002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://rdfs.org/ns/void#Dataset>.
+<http://gap.alexandriaarchive.org/bookdata/GAPtriplesgap_book_00002> <http://purl.org/dc/terms/title> "The Works of Cornelius Tacitus: The History: Cornelius Tacitus. 1805.".
+<http://gap.alexandriaarchive.org/bookdata/GAPtriplesgap_book_00002> <http://purl.org/dc/terms/description> "Google eBook".
+<http://gap.alexandriaarchive.org/bookdata/GAPtriplesgap_book_00002> <http://xmlns.com/foaf/0.1/homepage> <http://www.google.at/books?id=2X5KAAAAYAAJ>.
+_:bnode14391616 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://rdfs.org/ns/void#Dataset>.
+_:bnode14391616 <http://purl.org/dc/terms/title> "Tacitus, The History, Page 10".
+_:bnode14391616 <http://rdfs.org/ns/void#uriSpace> "http://gap.alexandriaarchive.org/bookdata/GAPtriples.n3#book/2/page10".
+<http://gap.alexandriaarchive.org/bookdata/GAPtriplesgap_book_00002> <http://rdfs.org/ns/void#subset> _:bnode14391616.
+_:bnode533111680 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://rdfs.org/ns/void#Dataset>.
+_:bnode533111680 <http://purl.org/dc/terms/title> "Tacitus, The History, Page 824".
+_:bnode533111680 <http://rdfs.org/ns/void#uriSpace> "http://gap.alexandriaarchive.org/bookdata/GAPtriples.n3#book/2/page824".
+<http://gap.alexandriaarchive.org/bookdata/GAPtriplesgap_book_00002> <http://rdfs.org/ns/void#subset> _:bnode533111680.
