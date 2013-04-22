@@ -5,7 +5,9 @@ Random thoughts and notes on annotation typing...
   _findspot_, _depicts_, _attestsTo_ etc.), types for __annotated items__ ("Map", "Coin"), __media types__
   ("Image", "Text", "Webpage", ...) - and what are the vocabs we can re-use?
 * How to deal with 'Gazetteer alignment' annotations, ie. annotations that relate places in Pleiades
-  with places (rather than related content!) in other datasets (AWMC, RFO, ...)
+  with places (rather than related content!) in other datasets (AWMC, RFO, ...). Omnes Viae also does this, 
+  but, e.g. relates places with mentions on the Tabula Peutingeriana. Interesting mixed case of
+  Pleiades->Image, Pleiades->custom Gazetteer mapping? Would be interesting to use this as an example?
 * Could we start with introducing dataset-level typing at first?
 
      [E-Mail snippet] E.g. in the "Rome" case, you'd have a list of "images", "articles",
