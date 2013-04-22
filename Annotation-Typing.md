@@ -1,0 +1,16 @@
+Random thoughts and notes on annotation typing...
+
+* Ancient History Encyclopedia uses (Image) and (Article) designations in (freetext) titles
+* How to deal with 'Gazetteer alignment' annotations, ie. annotations that relate places in Pleiades
+  with places (rather than related content!) in other datasets (AWMC, RFO, ...)
+* Could we start with introducing dataset-level typing at first?
+
+     [E-Mail snippet] E.g. in the "Rome" case, you'd have a list of "images", "articles",
+     "archeology" etc. at the top level. In the level below, though, you'd still have the 
+     same long list of annotations. Being able to type the annotations, though, would allow
+     for more fine-grained filtering at the lower levels as well. That said: of course nothing
+     speaks against allowing people to set type info for the  entire dataset, if it only 
+     contains annotations of the same type.
+
+
+    
