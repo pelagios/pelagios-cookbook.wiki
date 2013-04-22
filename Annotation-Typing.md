@@ -16,5 +16,5 @@ Random thoughts and notes on annotation typing...
 
 __TODO__ records occurences of "freetext type info" as a starting point for a vocab
 
-* Image, Article --> used by Ancient History Encyclopedia
+* Image, Article --> used by Ancient History Encyclopedia (see [Athens examples](http://pelagios.dme.ait.ac.at/api/datasets/f0a77f552ebf997b0260e989d510043e/annotations?forPlace=http://pleiades.stoa.org/places/579885))
     
