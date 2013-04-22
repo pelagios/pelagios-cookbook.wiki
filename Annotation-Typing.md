@@ -12,5 +12,9 @@ Random thoughts and notes on annotation typing...
      speaks against allowing people to set type info for the  entire dataset, if it only 
      contains annotations of the same type.
 
+* Question: what would be a good granularity? What would be useful "dimensions"? (Example: In Open Context, we're often dealing with images of coins. Apparently, the info that it's about "Coins" might be more interesting than "Images" (?) although both properties are, in a sense, orthogonal...)
 
+__TODO__ records occurences of "freetext type info" as a starting point for a vocab
+
+* Image, Article --> used by Ancient History Encyclopedia
     
