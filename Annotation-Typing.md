@@ -2,8 +2,8 @@ Random thoughts and notes on annotation typing...
 
 * Ancient History Encyclopedia uses (Image) and (Article) designations in (freetext) titles
 * How to deal with types for __annotations__ ("What's the type of relation the annotation expresses - 
-  _findspot_, _depicts_, _attestsTo_ etc.), types for annotated item ("Map", "Coin"), media type ("Image",
-  "Text", "Webpage", ...) - and what are the vocabs we can re-use?
+  _findspot_, _depicts_, _attestsTo_ etc.), types for __annotated items__ ("Map", "Coin"), __media types__
+  ("Image", "Text", "Webpage", ...) - and what are the vocabs we can re-use?
 * How to deal with 'Gazetteer alignment' annotations, ie. annotations that relate places in Pleiades
   with places (rather than related content!) in other datasets (AWMC, RFO, ...)
 * Could we start with introducing dataset-level typing at first?
