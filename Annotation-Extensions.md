@@ -21,6 +21,11 @@ IMO we should stick with VoID for the basics (dataset title, dump file locations
 
 IMO there are two conflicting issues here:
 
-* Some form of sub-partitioning is __crucial__ in order to make sense of our data at all. 
+* On the one hand, some form of sub-partitioning is __crucial__ in order to make sense of our data at all. 
   ([Claros](http://pelagios.dme.ait.ac.at/api/datasets/c4c2ed780a8f4f2b698a5c2505ac34ca) is a single
   dataset with 200.000+ annotations. To put it bluntly, that's useless data.)
+
+* On the other hand, the definition of subsets is difficult (what's the criteria by which one should 
+  partition? What if there are multiple criteria that seem equally suited? Things are rarely as simple as 
+  in a book, where there is a natural partitioning by pages/chapters/volumes/...); encoding this into VoID 
+  is something that's not straightforward from an RDF perspective.
