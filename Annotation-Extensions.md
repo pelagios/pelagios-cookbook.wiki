@@ -7,10 +7,6 @@ __Is there a vocabulary we can re-use?__ Likely, we can simply go for actual dat
 
 __A note on fitting this into OA:__ Likely a property of the annotation target (=annotated item), so not directly affecting OA?
 
-## Exact Geolocation
-
-IMO we should allow lat/lon info in addition to the Pleiades reference. This would allow us to show detail maps for specific places; enable the user to drill down in more fine-grained ways.
-
 ## Topology (if that's a suitable name?)
 
 Proposal: we start simple, by allowing each annotation to provide a list of nearest neighbours. E.g. something like ``hasNext``/``hasPrevious`` could be used to denote the sequence of place references in text. In the case of maps (or any image?) we could use something like ``hasNeighbour`` (as an "undirected superclass" of hasNext/Prev) to establish a "topology network" of how place references/toponyms are arranged on the map/image.
@@ -35,3 +31,15 @@ IMO there are two conflicting issues here:
   is something that's not straightforward from an RDF perspective.
 
 IMO we should get rid of the notion of a-prioi, partner-defined subsets. Instead, my idea would be to put more detail into the annotations (time, topology, type info) and then use this info to mine for "emerging" clusters. __This still seems a bit too little though to get us around the [39.000 entries for Roma](http://pelagios.dme.ait.ac.at/api/places/http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F423025) problem. Ideas?__
+
+## Exact Geolocation
+
+IMO we should allow lat/lon info in addition to the Pleiades reference. This would allow us to show detail maps for specific places; enable the user to drill down in more fine-grained ways.
+
+## Tags/Keywords/Topics
+
+Might be another quick win & help users to (a) filter large result lists by relevance, (b) give a "feel" for what this place is about. __Depends on whether we can get partners to spend the effort...__
+
+## User Contributed Data
+
+Should we allow users to tag stuff? (Independently of annotations?) __Mind that this means a lot of implementation effort & is beyond P3 scope.__
