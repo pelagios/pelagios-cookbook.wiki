@@ -4,6 +4,11 @@ Random thoughts and notes on annotation typing...
 * How to deal with types for __annotations__ ("What's the type of relation the annotation expresses - 
   _findspot_, _depicts_, _attestsTo_ etc.), types for __annotated items__ ("Map", "Coin"), __media types__
   ("Image", "Text", "Webpage", ...) - and what are the vocabs we can re-use?
+* The annotation type affects our OA interop. AFAIK there is now a typing recommendation baked into
+  OA we can look at. But probably we'll want to put our use case forward on the OA mailing list in due
+  time, anyway.
+* The typing of the annotation target is probably less of an issue as far as OA is concerned. Can the
+  annotation target have multiple types? (I assume the answer is yes.) 
 * How to deal with 'Gazetteer alignment' annotations, ie. annotations that relate places in Pleiades
   with places (rather than related content!) in other datasets (AWMC, RFO, ...). Omnes Viae also does this, 
   but, e.g. relates places with mentions on the Tabula Peutingeriana. Interesting mixed case of
