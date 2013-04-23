@@ -7,6 +7,10 @@ __Is there a vocabulary we can re-use?__ Likely, we can simply go for actual dat
 
 __A note on fitting this into OA:__ Likely a property of the annotation target (=annotated item), so not directly affecting OA?
 
+## Exact Geolocation
+
+IMO we should allow lat/lon info in addition to the Pleiades reference. This would allow us to show detail maps for specific places; enable the user to drill down in more fine-grained ways.
+
 ## Topology (if that's a suitable name?)
 
 Proposal: we start simple, by allowing each annotation to provide a list of nearest neighbours. E.g. something like ``hasNext``/``hasPrevious`` could be used to denote the sequence of place references in text. In the case of maps (or any image?) we could use something like ``hasNeighbour`` (as an "undirected superclass" of hasNext/Prev) to establish a "topology network" of how place references/toponyms are arranged on the map/image.
