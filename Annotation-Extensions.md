@@ -5,10 +5,12 @@ Timestamps should reflect the time/era/epoch of the annotated item. I'd imagine 
 
 __Is there a vocabulary we can re-use?__ Likely, we can simply go for actual dates. [xsd:dateTime](http://books.xmlschemata.org/relaxng/ch19-77049.html)  data type would be the simplest way? [OWL Time ontology](http://www.w3.org/TR/owl-time/) looks a little heavyweight, but supports intervals. Is there a simpler way to support intervals with xsd:dateTime?
 
-__A note on fitting this into OA__: Likely a property of the annotation target (=annotated item), so not directly affecting OA?
+__A note on fitting this into OA:__ Likely a property of the annotation target (=annotated item), so not directly affecting OA?
 
 ## Topology (if that's a suitable name?)
 
 Proposal: we start simple, by allowing each annotation to provide a list of nearest neighbours. E.g. something like ``hasNext``/``hasPrevious`` could be used to denote the sequence of place references in text. In the case of maps (or any image?) we could use something like ``hasNeighbour`` (as an "undirected superclass" of hasNext/Prev) to establish a "topology network" of how place references/toponyms are arranged on the map/image.
 
 __Is there a vocabulary we can re-use?__
+
+__A note on fitting this into OA:__ this will affect OA, so maybe we should put this forward on the OA mailing list in due time.
