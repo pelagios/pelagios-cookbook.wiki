@@ -15,7 +15,7 @@ __Is there a vocabulary we can re-use?__
 
 __A note on fitting this into OA:__ this will affect OA, so maybe we should put this forward on the OA mailing list in due time.
 
-## VoID
+## Beyond VoID
 
 IMO we should stick with VoID for the basics (dataset title, dump file locations etc.) But for the definition of sub-sets, VoID is neither simple to use, nor very concise. In general, definition of sub-sets has not seen any adoption by our partners (although I'd attribute this to the complexity of definining subsets per se, rather than the complexity of encoding it into VoID).
 
@@ -29,3 +29,5 @@ IMO there are two conflicting issues here:
   partition? What if there are multiple criteria that seem equally suited? Things are rarely as simple as 
   in a book, where there is a natural partitioning by pages/chapters/volumes/...); encoding this into VoID 
   is something that's not straightforward from an RDF perspective.
+
+IMO we should get rid of the notion of a-prioi, partner-defined subsets. Instead, my idea would be to put more detail into the annotations (time, topology, type info) and then use this info to mine for "emerging" clusters. This still seems a bit too little though to get us around the [39.000 entries for Roma](http://pelagios.dme.ait.ac.at/api/places/http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F423025) problem. Ideas?
