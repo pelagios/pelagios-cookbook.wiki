@@ -14,3 +14,13 @@ Proposal: we start simple, by allowing each annotation to provide a list of near
 __Is there a vocabulary we can re-use?__
 
 __A note on fitting this into OA:__ this will affect OA, so maybe we should put this forward on the OA mailing list in due time.
+
+## VoID
+
+IMO we should stick with VoID for the basics (dataset title, dump file locations etc.) But for the definition of sub-sets, VoID is neither simple to use, nor very concise. In general, definition of sub-sets has not seen any adoption by our partners (although I'd attribute this to the complexity of definining subsets per se, rather than the complexity of encoding it into VoID).
+
+IMO there are two conflicting issues here:
+
+* Some form of sub-partitioning is __crucial__ in order to make sense of our data at all. 
+  ([Claros](http://pelagios.dme.ait.ac.at/api/datasets/c4c2ed780a8f4f2b698a5c2505ac34ca) is a single
+  dataset with 200.000+ annotations. To put it bluntly, that's useless data.)
