@@ -34,4 +34,4 @@ IMO there are two conflicting issues here:
   in a book, where there is a natural partitioning by pages/chapters/volumes/...); encoding this into VoID 
   is something that's not straightforward from an RDF perspective.
 
-IMO we should get rid of the notion of a-prioi, partner-defined subsets. Instead, my idea would be to put more detail into the annotations (time, topology, type info) and then use this info to mine for "emerging" clusters. This still seems a bit too little though to get us around the [39.000 entries for Roma](http://pelagios.dme.ait.ac.at/api/places/http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F423025) problem. Ideas?
+IMO we should get rid of the notion of a-prioi, partner-defined subsets. Instead, my idea would be to put more detail into the annotations (time, topology, type info) and then use this info to mine for "emerging" clusters. __This still seems a bit too little though to get us around the [39.000 entries for Roma](http://pelagios.dme.ait.ac.at/api/places/http%3A%2F%2Fpleiades.stoa.org%2Fplaces%2F423025) problem. Ideas?__
