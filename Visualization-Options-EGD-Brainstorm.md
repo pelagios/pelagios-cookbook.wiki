@@ -1,0 +1,1 @@
+from Leif: "[...] narrative flows through space, or differentiating areas which form the focus of their exposition, from those which are peripheral."
