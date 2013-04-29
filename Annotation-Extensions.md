@@ -40,6 +40,8 @@ IMO we should allow lat/lon info in addition to the Pleiades reference. This wou
 
 Might be another quick win & help users to (a) filter large result lists by relevance, (b) give a "feel" for what this place is about. __Depends on whether we can get partners to spend the effort...__
 
+Potential vocabularies: Ancient History Encyclopedia vocab?
+
 ## User Contributed Data
 
 Should we allow users to tag stuff? (Independently of annotations?) __Mind that this means a lot of implementation effort & is beyond P3 scope.__
