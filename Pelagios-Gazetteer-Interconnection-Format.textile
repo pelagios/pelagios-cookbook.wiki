@@ -8,10 +8,29 @@ Just like the Pelagios annotations (which _data_ on the Web to _places_ in a gaz
 
 h2. Properties
 
-h3. PlaceRecord Entity
+h3. PlaceRecord Resource
 
-|dcterms:title|internal naming convention (*not* a 'preferred' or 'primary' name for the place!)|1 .. N strings|optional ISO 639.2 codes|
-|pleiades:hasName|names, name variants, ancient or modern|0 .. N Names|
+Encapsulates minimum metadata about a "primary entity" in the gazetteer.
+
+|dcterms:title|internal naming convention (*not* a 'preferred' or 'primary' name!)|1..N|String|lang code optional|
+|pleiades:hasName|names, name variants, ancient or modern|0..N|Name||
+|pleiades:hasLocation|geographic location(s)|0..N|Location|| 
+
+h3. Name Resource
+
+Encapsulates information about a specific place name.
+
+|skos:label|primary variant of the name|1..N|String|lang code optional|
+|skos:altLabel|alternative variants|0..N|String|lang code optional|
+
+h3. Location Resource
+
+Encapsulates information about a location associated with the place. A location resource must encode the location geometry either as GeoJSON, WKT or through a lat/lon coordinate.
+
+|osgeo:asGeoJSON|geometry in GeoJSON format|String|
+|osgeo:asWKT|geometry in GeoJSON format|String|
+|geo:lat|Latitude||Decimal Number|
+|geo:lon|Latitude||Decimal Number|
 
 h2. RDF/Turtle Example
 
@@ -24,11 +43,10 @@ h2. RDF/Turtle Example
 <http://www.my-gazetteer.org/places/12345678> a pelagios:PlaceRecord ;
   dcterms:title "Athens"@eng ;
   dcterms:title "Αθήνα"@gre ;
-  pleiades:hasName [0 .. N] -- names, name variants, ancient or modern. The object is
-  an RDF resource (not just a string). The resource has the following minimum properties:
+  pleiades:hasName 
   - MANDATORY: 1x skos:label (optional: one per language)
   - [0 .. N] skos:altLabel
-- pleiades:hasLocation [0 .. N] - an RDF resource 
+  pleiades:hasLocation [0 .. N] - an RDF resource 
   - osgeo:asGeoJSON, osgeo:asWKT, and/or geo:lat + geo:lon
   - Optional: dcterms:description, rdfs:comment
 - Optional: rdfs:comment OR dcterms:description (optionally one per language)
