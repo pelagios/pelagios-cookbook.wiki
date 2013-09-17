@@ -6,7 +6,7 @@ In order to enable interoperation between gazetteers, Pelagios defines a common 
 
 Just like the Pelagios annotations (which _data_ on the Web to _places_ in a gazetteer), the gazetteer baseline model (which links _places_ in one gazetteer to _places_ in another) must be provided as RDF or CSV dump file(s).
 
-h2. Properties
+h2. Resource Types
 
 h3. PlaceRecord Resource
 
