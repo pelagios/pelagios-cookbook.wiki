@@ -31,16 +31,17 @@ h3. Location Resource
 
 Encapsulates information about a location associated with the place. A location resource must encode the location geometry either as GeoJSON, WKT or through a lat/lon coordinate.
 
-|osgeo:asGeoJSON|geometry in GeoJSON format|String|
-|osgeo:asWKT|geometry in GeoJSON format|String|
-|geo:lat|Latitude|Decimal Number|
-|geo:lon|Latitude|Decimal Number|
+|osgeo:asGeoJSON|geometry in GeoJSON format|0..1|String||
+|osgeo:asWKT|geometry in GeoJSON format|0..1|String||
+|geo:lat|Latitude|0..1|Decimal Number||
+|geo:lon|Latitude|0..1|Decimal Number||
+|rdfs:comment|freetext description or comment|0..N|String|lang code optional|
+|dcterms:description|may be used interchangably with rdfs:comment|0..N|String|lang code optional|
 
 h2. RDF/Turtle Example
 
 <pre>
-<code>
-@prefix pelagios: <http://pelagios.github.com/terms#> .
+<code>@prefix pelagios: <http://pelagios.github.com/terms#> .
 @prefix pleiades: <http://pleiades.stoa.org/vocabularies/time-periods> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 
@@ -62,6 +63,5 @@ h2. RDF/Turtle Example
 <http://www.my-gazetteer.org/places/12345678/locations/0001>
   geo:lat 37.97945 ;
   geo:lon 23.71622 ;
-  .
-</code>
+  .</code>
 </pre>
