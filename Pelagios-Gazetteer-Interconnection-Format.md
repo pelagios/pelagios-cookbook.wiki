@@ -1,17 +1,13 @@
 In order to enable interoperation between gazetteers, Pelagios defines a common "baseline model" - a conceptual and syntactical least common denominator that all our gazetteers map to. It is important to note that this model is independent from the gazetteer's internal data model, and follows our general strategy of
-_"connectivity through common references"_ which standardizes how to create __links__ between things, rather than standardizing how things should be __represented__.
+_"connectivity through common references"_ which standardizes how to create __links__ between things, rather than standardizing how things should be __represented__. The baseline model contains the absolute minimum information we to:
 
+1. identify and disambiguate places
+2. build a searchable index outside of the gazetteer, so we can relate search queries in a 3rd party
+   application (such as the Pelagios API) to the original entry in the source gazetteer
 
- That being said: things don't work 
-entirely without a data (or, rather, metadata) specification at all, unfortunately. What we do standardize in our case is a 
-syntax for &quot;descriptive records&quot;. Each gazetteer exposes such records about each of its primary entities, and
-they contain the absolute minimum information we need to know to</p>
+Just like the Pelagios annotations (which _data_ on the Web to _places_ in a gazetteer), the gazetteer baseline model (which links _places_ in one gazetteer to _places_ in another) must be provided as RDF or CSV dump file(s).
 
-
-
- - a "mental model" place, that is  reduced to the absolute minimum, so that every minimum baseline ne specification,:
-
-model A common 'view' that every gazetteer can expose on its 'primary records'.
+## RDF Example
 
 - rdf:type - a pleiades:Place, a skos:Concept (verify!)
 - URI in the namespace of the gazetteer
