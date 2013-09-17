@@ -48,6 +48,7 @@ h2. RDF/Turtle Example
   dcterms:title "Αθήνα"@gre ;
   dcterms:description "A major Greek city-state" ;
   dcterms:subject <http://pleiades.stoa.org/vocabularies/place-types/settlement> ;
+  skos:closeMatch <http://sws.geonames.org/264371/> ;
   pleiades:hasName 
   - MANDATORY: 1x skos:label (optional: one per language)
   - [0 .. N] skos:altLabel
@@ -55,7 +56,6 @@ h2. RDF/Turtle Example
   - osgeo:asGeoJSON, osgeo:asWKT, and/or geo:lat + geo:lon
   - Optional: dcterms:description, rdfs:comment
 
-- [0 .. N] dcterms:subject (URIs or strings)
 - [0 .. N] links to other gazetteers using skos:closeMatch, recommending a 
   mapping to Wikidata and/or GeoNames
 </code>
