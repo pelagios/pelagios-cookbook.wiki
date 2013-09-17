@@ -1,13 +1,17 @@
-In order to enable interoperation between gazetteers, Pelagios defines a common "baseline model" - a conceptual and syntactical least common denominator that all our gazetteers map to. It is important to note that this model is independent from the gazetteer's internal data model, and follows our general strategy of
-_"connectivity through common references"_ which standardizes how to create __links__ between things, rather than standardizing how things should be __represented__. The baseline model contains the absolute minimum information we to:
+In order to enable interoperation between gazetteers, Pelagios defines a common "baseline model" - a conceptual and syntactical least common denominator that all our gazetteers map to. It is important to note that this model is independent from the gazetteer's internal data model, and follows our general strategy of _"connectivity through common references"_ which standardizes how to create *links* between things, rather than standardizing how things should be *represented*. The baseline model contains the absolute minimum information we to:
 
-1. identify and disambiguate places
-2. build a searchable index outside of the gazetteer, so we can relate search queries in a 3rd party
+# identify and disambiguate places
+# build a searchable index outside of the gazetteer, so we can relate search queries in a 3rd party
    application (such as the Pelagios API) to the original entry in the source gazetteer
 
 Just like the Pelagios annotations (which _data_ on the Web to _places_ in a gazetteer), the gazetteer baseline model (which links _places_ in one gazetteer to _places_ in another) must be provided as RDF or CSV dump file(s).
 
-|dcterms:title|The internal naming convention for the place in the gazetteer. This should not be considered a 'preferred' or 'primary' name for the place. It's simply a catalogue label for the record.|
+h2. Properties
+
+h3. PlaceRecord Entity
+
+|dcterms:title|internal naming convention (*not* a 'preferred' or 'primary' name for the place!)|1 .. N strings|optional ISO 639.2 codes|
+|pleiades:hasName|names, name variants, ancient or modern|0 .. N Names|
 
 h2. RDF/Turtle Example
 
@@ -18,8 +22,9 @@ h2. RDF/Turtle Example
 @prefix dcterms: <http://purl.org/dc/terms/> .
 
 <http://www.my-gazetteer.org/places/12345678> a pelagios:PlaceRecord ;
-  dcterms:title (optionally one per language)
-- pleiades:hasName [0 .. N] -- names, name variants, ancient or modern. The object is
+  dcterms:title "Athens"@eng ;
+  dcterms:title "Αθήνα"@gre ;
+  pleiades:hasName [0 .. N] -- names, name variants, ancient or modern. The object is
   an RDF resource (not just a string). The resource has the following minimum properties:
   - MANDATORY: 1x skos:label (optional: one per language)
   - [0 .. N] skos:altLabel
