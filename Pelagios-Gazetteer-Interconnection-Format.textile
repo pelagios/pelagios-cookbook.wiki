@@ -1,3 +1,5 @@
+h1. ***DRAFT***
+
 In order to enable interoperation between gazetteers, Pelagios defines a common "baseline model" - a conceptual and syntactical least common denominator that all our gazetteers map to. It is important to note that this model is independent from the gazetteer's internal data model, and follows our general strategy of _"connectivity through common references"_ which standardizes how to create *links* between things, rather than standardizing how things should be *represented*. The baseline model contains the absolute minimum information we to:
 
 # identify and disambiguate places
