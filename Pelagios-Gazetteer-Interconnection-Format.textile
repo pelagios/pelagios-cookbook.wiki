@@ -17,6 +17,7 @@ Encapsulates minimum metadata about a "primary entity" in the gazetteer.
 |pleiades:hasLocation|geographic location(s)|0..N|Location||
 |rdfs:comment|freetext description or comment|0..N|String|lang code optional|
 |dcterms:description|may be used interchangably with rdfs:comment|0..N|String|lang code optional|
+|dcterms:subject|a freetext or URI-based suject "tag"|0..N|String or URI||
 
 h3. Name Resource
 
@@ -45,13 +46,15 @@ h2. RDF/Turtle Example
 <http://www.my-gazetteer.org/places/12345678> a pelagios:PlaceRecord ;
   dcterms:title "Athens"@eng ;
   dcterms:title "Αθήνα"@gre ;
+  dcterms:description "A major Greek city-state" ;
+  dcterms:subject <http://pleiades.stoa.org/vocabularies/place-types/settlement> ;
   pleiades:hasName 
   - MANDATORY: 1x skos:label (optional: one per language)
   - [0 .. N] skos:altLabel
   pleiades:hasLocation [0 .. N] - an RDF resource 
   - osgeo:asGeoJSON, osgeo:asWKT, and/or geo:lat + geo:lon
   - Optional: dcterms:description, rdfs:comment
-- Optional: rdfs:comment OR dcterms:description (optionally one per language)
+
 - [0 .. N] dcterms:subject (URIs or strings)
 - [0 .. N] links to other gazetteers using skos:closeMatch, recommending a 
   mapping to Wikidata and/or GeoNames
