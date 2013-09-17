@@ -50,13 +50,18 @@ h2. RDF/Turtle Example
   dcterms:description "A major Greek city-state" ;
   dcterms:subject <http://pleiades.stoa.org/vocabularies/place-types/settlement> ;
   skos:closeMatch <http://sws.geonames.org/264371/> ;
-  pleiades:hasName 
-  - MANDATORY: 1x skos:label (optional: one per language)
-  - [0 .. N] skos:altLabel
-  pleiades:hasLocation [0 .. N] - an RDF resource 
-  - osgeo:asGeoJSON, osgeo:asWKT, and/or geo:lat + geo:lon
-  - Optional: dcterms:description, rdfs:comment
+  pleiades:hasName <http://www.my-gazetteer.org/places/12345678/names/0001>,
+                   <http://www.my-gazetteer.org/places/12345678/names/0002>,
+  pleiades:hasLocation <http://www.my-gazetteer.org/places/12345678/locations/0001>
+  .
 
-- [0 .. N] 
+<http://www.my-gazetteer.org/places/12345678/names/0001> skos:label Athenae .
+
+<http://www.my-gazetteer.org/places/12345678/names/0002> skos:label Athina .
+
+<http://www.my-gazetteer.org/places/12345678/locations/0001>
+  geo:lat 37.97945 ;
+  geo:lon 23.71622 ;
+  .
 </code>
 </pre>
