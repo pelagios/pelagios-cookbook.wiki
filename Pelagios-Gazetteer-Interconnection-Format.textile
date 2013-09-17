@@ -29,8 +29,8 @@ Encapsulates information about a location associated with the place. A location 
 
 |osgeo:asGeoJSON|geometry in GeoJSON format|String|
 |osgeo:asWKT|geometry in GeoJSON format|String|
-|geo:lat|Latitude||Decimal Number|
-|geo:lon|Latitude||Decimal Number|
+|geo:lat|Latitude|Decimal Number|
+|geo:lon|Latitude|Decimal Number|
 
 h2. RDF/Turtle Example
 
