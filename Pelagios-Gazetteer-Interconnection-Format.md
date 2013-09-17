@@ -7,13 +7,19 @@ _"connectivity through common references"_ which standardizes how to create __li
 
 Just like the Pelagios annotations (which _data_ on the Web to _places_ in a gazetteer), the gazetteer baseline model (which links _places_ in one gazetteer to _places_ in another) must be provided as RDF or CSV dump file(s).
 
-## RDF Example
-
-- rdf:type - a pleiades:Place, a skos:Concept (verify!)
-- URI in the namespace of the gazetteer
-- dcterms:title (optionally one per language) -- the title represents the internal
+dcterms:title ... the title represents the internal
   naming convention used in the gazetteer, it should not be considered a 'primary name'
   or 'preferred name'.
+
+## RDF/Turtle Example
+
+```
+@prefix pelagios: <http://pelagios.github.com/terms#> .
+@prefix pleiades: <http://pleiades.stoa.org/vocabularies/time-periods> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+<http://www.my-gazetteer.org/places/12345678> a pelagios:PlaceRecord ;
+  dcterms:title (optionally one per language)
 - pleiades:hasName [0 .. N] -- names, name variants, ancient or modern. The object is
   an RDF resource (not just a string). The resource has the following minimum properties:
   - MANDATORY: 1x skos:label (optional: one per language)
