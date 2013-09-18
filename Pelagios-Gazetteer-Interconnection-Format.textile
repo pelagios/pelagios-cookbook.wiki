@@ -6,7 +6,7 @@ In order to enable interoperation between gazetteers, Pelagios defines a common 
 # build a searchable index outside of the gazetteer, so we can relate search queries in a 3rd party
    application (such as the Pelagios API) to the original entry in the source gazetteer
 
-Just like the Pelagios annotations (which _data_ on the Web to _places_ in a gazetteer), the gazetteer baseline model (which links _places_ in one gazetteer to _places_ in another) must be provided as RDF or CSV dump file(s).
+Just like the Pelagios annotations (which link _data_ on the Web to _places_ in a gazetteer), the gazetteer baseline model (which links _places_ in one gazetteer to _places_ in another) must be provided as RDF or CSV dump file(s).
 
 h2. Resource Types
 
