@@ -52,6 +52,7 @@ h2. RDF/Turtle Example
 @prefix osgeo: <http://data.ordnancesurvey.co.uk/ontology/geometry/> .
 @prefix pelagios: <http://pelagios.github.io/terms#> .
 @prefix pleiades: <http://pleiades.stoa.org/places/vocab#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
 
 <http://www.my-gazetteer.org/places/12345678> a pelagios:PlaceRecord ;
   dcterms:title "Athens"@eng ;
