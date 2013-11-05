@@ -62,8 +62,8 @@ h2. RDF/Turtle Example
   dcterms:subject <http://pleiades.stoa.org/vocabularies/place-types/settlement> ;
   skos:closeMatch <http://sws.geonames.org/264371/> ;
   pleiades:hasName <http://www.my-gazetteer.org/places/12345678/names/0001>,
-                   <http://www.my-gazetteer.org/places/12345678/names/0002>,
-  pleiades:hasLocation <http://www.my-gazetteer.org/places/12345678/locations/0001>
+                   <http://www.my-gazetteer.org/places/12345678/names/0002> ;
+  pleiades:hasLocation <http://www.my-gazetteer.org/places/12345678/locations/0001> ;
   .
 
 <http://www.my-gazetteer.org/places/12345678/names/0001> skos:label "Athenae" .
