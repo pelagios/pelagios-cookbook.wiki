@@ -76,7 +76,7 @@ h2. RDF/Turtle Example
   .</code>
 </pre>
 
-__Note to those new to RDF and/or Turtle:__ it is possible to "inline" name and location entities. Below is another RDF sample which is exactly identical to the above, but which may be easier to produce for some partners:
+*Note to those new to RDF and/or Turtle:* it is possible to "inline" name and location entities. Below is another RDF sample which is exactly identical to the above, but which may be easier to produce for some partners:
 
 <pre>
 <code>@prefix dcterms: <http://purl.org/dc/terms/> .
