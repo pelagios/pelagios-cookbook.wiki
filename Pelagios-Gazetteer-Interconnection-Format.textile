@@ -94,6 +94,6 @@ h2. RDF/Turtle Example
   skos:closeMatch <http://sws.geonames.org/264371/> ;
   pleiades:hasName [ skos:label "Athenae" ] ;
   pleiades:hasName [ skos:label "Athina" ] ;
-  pleiades:hasLocation [ geo:lat "37.97945"^^xsd:double ; geo:lon "23.71622""^^xsd:double ] ;
+  pleiades:hasLocation [ geo:lat "37.97945"^^xsd:double ; geo:lon "23.71622"^^xsd:double ] ;
   .</code>
 </pre>
