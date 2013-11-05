@@ -76,7 +76,7 @@ h2. RDF/Turtle Example
   .</code>
 </pre>
 
-*Note to those new to RDF and/or Turtle:* it is possible to "inline" name and location entities. Below is another RDF sample which is exactly identical to the above, but which may be easier to produce for some partners:
+*Note to those new to RDF and/or Turtle:* it is possible to "inline" name and location entities using "blank nodes":http://en.wikipedia.org/wiki/Blank_node. Below is another RDF sample which is exactly identical to the above, but which may be easier to produce for some as it eliminates the need to mint separate URIs for name and location resources.
 
 <pre>
 <code>@prefix dcterms: <http://purl.org/dc/terms/> .
@@ -89,7 +89,7 @@ h2. RDF/Turtle Example
 
 <http://www.my-gazetteer.org/places/12345678> a pelagios:PlaceRecord ;
   dcterms:title "Athens" ;
- dcterms:description "A major Greek city-state" ;
+  dcterms:description "A major Greek city-state" ;
   dcterms:subject <http://pleiades.stoa.org/vocabularies/place-types/settlement> ;
   skos:closeMatch <http://sws.geonames.org/264371/> ;
   pleiades:hasName [ skos:label "Athenae" ] ;
@@ -97,4 +97,3 @@ h2. RDF/Turtle Example
   pleiades:hasLocation [ geo:lat "37.97945"^^xsd:double ; geo:lon "23.71622""^^xsd:double ] ;
   .</code>
 </pre>
-
