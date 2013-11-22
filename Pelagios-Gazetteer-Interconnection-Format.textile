@@ -38,7 +38,7 @@ h3. Location Resource
 Encapsulates information about a location associated with the place. A location resource must encode the location geometry either as GeoJSON, WKT or through a lat/lon coordinate.
 
 |osgeo:asGeoJSON|geometry in GeoJSON format|0..1|String||
-|osgeo:asWKT|geometry in [Well-known Text](http://en.wikipedia.org/wiki/Well-known_text) format|0..1|String||
+|osgeo:asWKT|geometry in "Well-known Text":http://en.wikipedia.org/wiki/Well-known_text format|0..1|String||
 |geo:lat|Latitude|0..1|Decimal Number||
 |geo:long|Latitude|0..1|Decimal Number||
 |rdfs:comment|freetext description or comment|0..N|String|lang code optional|
