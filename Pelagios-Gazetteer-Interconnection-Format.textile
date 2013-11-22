@@ -22,7 +22,7 @@ Encapsulates minimum metadata about a "primary entity" in the gazetteer.
 |rdfs:comment|freetext description or comment|0..N|String|lang code optional|
 |dcterms:description|may be used interchangably with rdfs:comment|0..N|String|lang code optional|
 |dcterms:temporal|timestamp/range for the place|0..N|"DCMI Period":http://dublincore.org/documents/dcmi-period/||
-|dcterms:subject|a freetext or URI-based suject "tag"|0..N|String or URI||
+|dcterms:subject|a freetext or URI-based subject "tag"|0..N|String or URI||
 |skos:closeMatch|links to similar places in other gazetteers|0..N|URI||
 
 h3. Name Resource
