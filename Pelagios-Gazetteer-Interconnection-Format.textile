@@ -22,6 +22,7 @@ Encapsulates minimum metadata about a "primary entity" in the gazetteer.
 |dcterms:description|may be used interchangably with rdfs:comment|0..N|String|lang code optional|
 |dcterms:temporal|timestamp/range for the place|0..N|"DCMI Period":http://dublincore.org/documents/dcmi-period/||
 |dcterms:subject|a freetext or URI-based subject "tag"|0..N|String or URI||
+|gn:countryCode|a (modern-day) country code|0..1|String||
 |dcterms:creator|a person responsible for (or representing the source) the record|0..N|String or URI||
 |dcterms:bibliographicCitation|bibliographic citations|0..N|String||
 |skos:closeMatch|links to similar places in other gazetteers|0..N|URI||
@@ -54,6 +55,7 @@ h2. RDF/Turtle Example
 @prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix gn: <http://www.geonames.org/ontology#> . 
 
 <http://www.my-gazetteer.org/places/12345678> a pelagios:PlaceRecord ;
   dcterms:title "Athens" ;
