@@ -24,7 +24,7 @@ Encapsulates minimum metadata about a "primary entity" in the gazetteer.
 |dcterms:temporal|timestamp/range for the place|0..N|"DCMI Period":http://dublincore.org/documents/dcmi-period/||
 |dcterms:subject|a freetext or URI-based subject "tag"|0..N|String or URI||
 |dcterms:creator|a person responsible for (or representing the source) the record|0..N|String or URI||
-|dcterms:bibliographicCitation|biblographic citations|0..N|String||
+|dcterms:bibliographicCitation|bibliographic citations|0..N|String||
 |skos:closeMatch|links to similar places in other gazetteers|0..N|URI||
 
 h3. Name Resource
