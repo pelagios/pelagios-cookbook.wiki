@@ -25,6 +25,7 @@ Encapsulates minimum metadata about a "primary entity" in the gazetteer.
 |gn:countryCode|a (modern-day) country code|0..1|String||
 |dcterms:creator|a person responsible for (or representing the source) the record|0..N|String or URI||
 |dcterms:bibliographicCitation|bibliographic citations|0..N|String||
+|dcterms:license|a license for this specific record|0..1|URI||
 |skos:closeMatch|links to similar places in other gazetteers|0..N|URI||
 
 h3. Name Resource
