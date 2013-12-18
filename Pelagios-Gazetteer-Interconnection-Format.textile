@@ -30,7 +30,7 @@ h3. Name Resource
 
 Encapsulates information about a specific place name.
 
-|skos:prefLabel|primary variant of the name|1..N|String|lang code optional|
+|rdfs:label|the name|1..N|String|lang code optional|
 |dcterms:temporal|timestamp/range for the name|0..N|"DCMI Period":http://dublincore.org/documents/dcmi-period/||
 
 h3. Location Resource
