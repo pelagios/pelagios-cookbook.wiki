@@ -16,7 +16,7 @@ h3. PlaceRecord Resource
 
 Encapsulates minimum metadata about a "primary entity" in the gazetteer.
 
-|dcterms:title|internal title (*not* necessarily a 'primary' name!)|1..N|String|lang code optional|
+|dcterms:title|internal record title (*not* necessarily a 'primary' name!)|1..N|String|lang code optional|
 |pleiades:hasName|names, name variants, ancient or modern|0..N|Name||
 |pleiades:hasLocation|geographic location(s)|0..N|Location||
 |rdfs:comment|freetext description or comment|0..N|String|lang code optional|
