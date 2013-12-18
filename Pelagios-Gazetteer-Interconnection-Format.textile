@@ -30,8 +30,7 @@ h3. Name Resource
 
 Encapsulates information about a specific place name.
 
-|skos:label|primary variant of the name|1..N|String|lang code optional|
-|skos:altLabel|alternative variants|0..N|String|lang code optional|
+|skos:prefLabel|primary variant of the name|1..N|String|lang code optional|
 |dcterms:temporal|timestamp/range for the name|0..N|"DCMI Period":http://dublincore.org/documents/dcmi-period/||
 
 h3. Location Resource
@@ -42,7 +41,6 @@ Encapsulates information about a location associated with the place. A location 
 |osgeo:asWKT|geometry in "Well-known Text":http://en.wikipedia.org/wiki/Well-known_text format|0..1|String||
 |geo:lat|Latitude|0..1|Decimal Number||
 |geo:long|Latitude|0..1|Decimal Number||
-|rdfs:comment|freetext description or comment|0..N|String|lang code optional|
 |dcterms:description|may be used interchangably with rdfs:comment|0..N|String|lang code optional|
 |dcterms:temporal|timestamp/range for the location|0..N|"DCMI Period":http://dublincore.org/documents/dcmi-period/||
 
