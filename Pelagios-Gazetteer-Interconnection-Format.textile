@@ -28,6 +28,7 @@ Encapsulates minimum metadata about a "primary entity" in the gazetteer.
 |dcterms:license|a license for this specific record|0..1|URI||
 |skos:closeMatch|links to similar places in other gazetteers|0..N|URI||
 |spatial:P|"is part of" - is a subsite to another Place Record|0..1|URI||
+|foaf:primaryTopicOf|Links to online resources that contain further information about the place|0..N|URI||
 
 h3. Name Resource
 
