@@ -54,12 +54,12 @@ h2. RDF/Turtle Example
 <pre>
 <code>@prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix osgeo: <http://data.ordnancesurvey.co.uk/ontology/geometry/> .
-@prefix pelagios: <http://pelagios.github.io/terms#> .
 @prefix pleiades: <http://pleiades.stoa.org/places/vocab#> .
 @prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix gn: <http://www.geonames.org/ontology#> . 
+@prefix spatial: <http://geovocab.org/spatial#> .
 
 <http://www.my-gazetteer.org/places/12345678> a pelagios:PlaceRecord ;
   dcterms:title "Athens" ;
@@ -91,6 +91,7 @@ h2. RDF/Turtle Example
 @prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix spatial: <http://geovocab.org/spatial#> .
 
 <http://www.my-gazetteer.org/places/12345678> a pelagios:PlaceRecord ;
   dcterms:title "Athens" ;
