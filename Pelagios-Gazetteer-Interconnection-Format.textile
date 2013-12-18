@@ -27,7 +27,7 @@ Encapsulates minimum metadata about a "primary entity" in the gazetteer.
 |dcterms:bibliographicCitation|bibliographic citations|0..N|String||
 |dcterms:license|a license for this specific record|0..1|URI||
 |skos:closeMatch|links to similar places in other gazetteers|0..N|URI||
-|spatial:P|"is part of"/is a subsite|0..1|Place Record URI||
+|spatial:P|"is part of" - is a subsite to another Place Record|0..1|URI||
 
 h3. Name Resource
 
