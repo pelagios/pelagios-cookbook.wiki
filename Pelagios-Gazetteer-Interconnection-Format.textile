@@ -33,7 +33,9 @@ h3. Name Resource
 
 Encapsulates information about a specific place name.
 
-|rdfs:label|the name|1..N|String|lang code optional|
+|rdfs:label|the name|0..1|String|lang code optional|
+|pleiades:nameAttested|use instead of rdfs:label to indicate a specific attestation in a source document|0..1|lang code optional|
+|pleiades:nameRomanized|use instead of rdfs:label (and in conjunction with pleiades:nameAttested)|0..1|lang code optional|
 |dcterms:temporal|timestamp/range for the name|0..N|"DCMI Period":http://dublincore.org/documents/dcmi-period/||
 
 h3. Location Resource
