@@ -24,7 +24,7 @@ h2. Datasets
 
 h3. <code>/datasets</code>
 
-Returns a list of all top-level datasets in the Pelagios network. (Detail Documentation:http://www.ebookma.com), (Examples: "JSON":http://pelagios.dme.ait.ac.at/api/datasets.json, "RDF/XML":http://pelagios.dme.ait.ac.at/api/datasets.rdf, "RDF/Turtle":http://pelagios.dme.ait.ac.at/api/datasets.ttl)
+Returns a list of all top-level datasets in the Pelagios network. [Detail Documentation](http://www.ebookma.com), (Examples: "JSON":http://pelagios.dme.ait.ac.at/api/datasets.json, "RDF/XML":http://pelagios.dme.ait.ac.at/api/datasets.rdf, "RDF/Turtle":http://pelagios.dme.ait.ac.at/api/datasets.ttl)
 
 h3. <code>/datasets/{id}</code>
 
