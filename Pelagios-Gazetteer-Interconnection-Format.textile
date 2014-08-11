@@ -8,17 +8,7 @@ Therefore, Pelagios needs different gazetteers to **interoperate on their most b
 * find enough information about each gazetteer record in order to **indentify** and **disambiguate** places
 * **annotate** their data with stable URI references to the gazetteer most appropriate to their need
 
-To clarify once more: it is **not** our goal to define _The One_ unified data model to **represent** gazetteers. What we need is a uniform way to create **links** between gazetteer records, and **just enough additional metadata** along with those to support our three requirements above.
-
-Pelagios defines a common "baseline model" - a conceptual and syntactical least common denominator that all our gazetteers map to. It is important to note that this model is independent from the gazetteer's internal data model, and follows our general strategy of _"connectivity through common references"_ which standardizes how to create *links* between things, rather than standardizing how things should be *represented*. The baseline model contains the absolute minimum information we need to:
-
-# identify and disambiguate places
-# build a searchable index outside of the gazetteer, so we can relate search queries in a 3rd party
-   application (such as the Pelagios API) to the original entry in the source gazetteer
-
-Just like the Pelagios annotations (which link _data_ on the Web to _places_ in a gazetteer), the gazetteer baseline model (which links _places_ in one gazetteer to _places_ in another) must be provided as RDF or CSV dump file(s).
-
-A blog post which provides a bit of context & background to this work is "here":http://pelagios-project.blogspot.co.at/2013/10/a-web-of-gazetteers.html.
+To clarify once more: it is **not** our goal to define _The One_ unified data model to **represent** gazetteers. What we need is a uniform way to create **links** between gazetteer records, and **just enough additional metadata** along with those to support our three requirements above. To that end, we started to draft a common "baseline model" - a conceptual and syntactical least common denominator, independent of the gazetteers' internal data model, that all our gazetteers map to. 
 
 h2. Resource Types
 
