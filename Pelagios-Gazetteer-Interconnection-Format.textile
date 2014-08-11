@@ -20,7 +20,7 @@ h2. A Simple Example
 @prefix pleiades: <http://pleiades.stoa.org/places/vocab#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
-<http://www.mygazetteer.org/place/78> a geo:SpatialThing ;
+<http://www.mygazetteer.org/place/Athens> a geo:SpatialThing ;
 
   # Don't think of title and description in terms of a 'primary name'
   # or detailed abstract. Think of this in terms of UI: what do you
@@ -44,7 +44,10 @@ h2. A Simple Example
   # coordinate, WKT string, GeoJSON
   pleiades:hasLocation [ geo:lat 3.715000e+1 ;  geo:long 3.880000e+1 ] ;
 
-  foaf:primaryTopicOf http://www.mygazetteer.org/place/78.html> .
+  foaf:primaryTopicOf <http://www.mygazetteer.org/place/Athens.html> ;
+
+  dcterms:isPartOf <http://www.mygazetteer.org/place/Greece> ;
+  .
 ```
 
 h2. Resource Types
