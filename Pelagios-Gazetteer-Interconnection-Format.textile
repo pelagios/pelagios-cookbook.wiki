@@ -32,7 +32,7 @@ h2. A Simple Example
   # modern-day town now located there
   skos:closeMatch <http://sws.geonames.org/264371/> ;
 
-  # User exactMatch to express (geographical, temporal, cultural) identity
+  # Use exactMatch to express (geographical, temporal, cultural) identity
   skos:exactMatch <http://pleiades.stoa.org/places/579885> ;
 
   pleiades:hasName 
