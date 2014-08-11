@@ -28,6 +28,8 @@ h2. A Simple Example
   dcterms:title "Athens"@en ;
   dcterms:description "A major Greek city-state"@en ;
 
+  dcterms:temporal "start=-750; end=640" ;
+
   # Use closeMatch to express 'vague' matches, e.g. to link to a 
   # modern-day town now located there
   skos:closeMatch <http://sws.geonames.org/264371/> ;
