@@ -4,10 +4,9 @@ h1. ***DRAFT***
 
 Therefore, Pelagios needs different gazetteers to **interoperate on their most basic levels**, so that we can build the tools & infrastructure that allows our partners to 
 
-* search across the gazetteers participating in Pelagios
-* find enough information about each gazetteer record (and in a uniform format) in order to indentify
-  and disambiguate places
-* annotate their data with references to the most appropriate gazetteer record
+* **search** across different gazetteers
+* find enough information about each gazetteer record in order to **indentify** and **disambiguate** places
+* **annotate** their data with stable URI references to the gazetteer most appropriate to their need
 
 To stress again: it is **not** the goal of Pelagios to define _The One_ unified data model to **represent** gazetteers. What we need in order for our network to become a reality, is a standardized set of practices to create **links** between gazetteers that come with enough metadata to support our three requirements above.
 
