@@ -37,7 +37,7 @@ h2. A Simple Example
 
   pleiades:hasName 
     [ rdfs:label "Αθήνα"@el ],
-    [ rdfs:label "Athens"en ],
+    [ rdfs:label "Athens"@en ],
     [ rdfs:label "Athenae" ] ;
 
   # Zero or one locations - different formats are possible:
