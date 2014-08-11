@@ -22,17 +22,17 @@ h2. A Simple Example
 
 <http://www.mygazetteer.org/place/78> a geo:SpatialThing ;
 
-  # Don't think of title and description in terms of 
-  # a 'primary name' or detailed abstract. Think of 
-  # this in terms of UI: what do you want the user to
-  # see about your place in a list of search results? 
+  # Don't think of title and description in terms of a 'primary name'
+  # or detailed abstract. Think of this in terms of UI: what do you
+  # want users to see about your place in a list of search results? 
   dcterms:title "Athens"@en ;
   dcterms:description "A major Greek city-state"@en ;
 
-  # Use closeMatch to express 'vague' matches, e.g. to a modern-day town now at the location of your place
+  # Use closeMatch to express 'vague' matches, e.g. to link to a 
+  # modern-day town now located there
   skos:closeMatch <http://sws.geonames.org/264371/> ;
 
-  # User exactMatch to express identity
+  # User exactMatch to express (geographical, temporal, cultural) identity
   skos:exactMatch <http://pleiades.stoa.org/places/579885> ;
 
   pleiades:hasName 
