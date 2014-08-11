@@ -10,7 +10,7 @@ Therefore, Pelagios needs different gazetteers to **interoperate on their most b
 
 To clarify once more: it is **not** the goal of Pelagios to define _The One_ unified data model to **represent** gazetteers. What we need is a uniform way to create **links** between gazetteers hosted by different institutions, and **just enough additional metadata** along with those to support our three requirements above. To that end, we started to draft a common "baseline model" - a conceptual and syntactical least common denominator, independent of the gazetteers' internal data model, that all our gazetteers map to. 
 
-h2. An Example
+h2. A Simple Example
 
 ```
 @prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
