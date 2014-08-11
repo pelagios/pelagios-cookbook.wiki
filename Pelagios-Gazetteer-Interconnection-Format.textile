@@ -14,13 +14,14 @@ h2. A Simple Example
 
 ```
 @prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix geovocab: <http://geovocab.org/spatial#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix pleiades: <http://pleiades.stoa.org/places/vocab#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
-<http://www.mygazetteer.org/place/Athens> a geo:SpatialThing ;
+<http://www.mygazetteer.org/place/Athens> a geovocab:Feature ;
 
   # Don't think of title and description in terms of a 'primary name'
   # or detailed abstract. Think of this in terms of UI: what do you
