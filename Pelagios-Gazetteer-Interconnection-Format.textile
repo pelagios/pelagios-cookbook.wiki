@@ -21,8 +21,11 @@ h2. A Simple Example
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
 <http://www.mygazetteer.org/place/78> a geo:SpatialThing ;
+  # Don't think of title and description in terms of 'primary name' or detailed abstract.
+  # Think of this in terms of presentation - what do you want the user to see about your
+  # place in a list of search results? 
   dcterms:title "Athens"@en ;
-  dcterms:description "A major Greek city-state" ;
+  dcterms:description "A major Greek city-state"@en ;
 
   # Use closeMatch to express 'vague' matches, e.g. to a modern-day town now at the location of your place
   skos:closeMatch <http://sws.geonames.org/264371/> ;
