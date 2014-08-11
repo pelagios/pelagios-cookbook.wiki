@@ -53,6 +53,10 @@ h2. A Simple Example
   foaf:primaryTopicOf <http://www.mygazetteer.org/place/Athens.html> ;
 
   dcterms:isPartOf <http://www.mygazetteer.org/place/Greece> ;
+
+  # TODO license & biblographic references - should these be at this level?
+  # or in a document linked to the place (via rdfs:isDefinedBy)?
+  # Or in the doc linked to via foaf:primaryTopic of?
   .
 ```
 
