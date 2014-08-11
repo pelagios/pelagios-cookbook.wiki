@@ -29,6 +29,9 @@ h2. A Simple Example
   dcterms:title "Athens"@en ;
   dcterms:description "A major Greek city-state"@en ;
 
+  # Dont' think of this in terms of 'how long your place existed'.
+  # Use it to specify the period your gazetteer is concerned with it
+  # and/or provides attestations
   dcterms:temporal "start=-750; end=640" ;
 
   # Use closeMatch to express 'vague' matches, e.g. to link to a 
