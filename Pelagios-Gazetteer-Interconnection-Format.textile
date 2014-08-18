@@ -60,3 +60,12 @@ h2. A Simple Example
   .
 ```
 
+h2. Thoughts, Explanations & Points for Discussion
+
+* There has been quite a bit of discussion on how to properly type the gazetteer record. The example above
+  types it as a geovocab:Feature, defined as 'A geographical feature, capable of holding spatial relations'. 
+  This seems reasonable & sufficiently vague for us. (Keep in mind we don't necessarily mandate properties
+  such as a geometry, coordinate, etc.) Alternatives for this would be geo:SpatialThing, which however
+  doesn't seem to fit the bill just as perfectly ("Anything with spatial extent, i.e. size, shape, or 
+  position. E.g. people, places, bowling balls, as well as abstract areas like cubes."), or (simply)
+  skos:Concept.
