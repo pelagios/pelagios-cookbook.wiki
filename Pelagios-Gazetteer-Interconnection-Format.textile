@@ -72,5 +72,4 @@ h2. Thoughts, Explanations & Points for Discussion
 
 * With regard to **links between different gazetteers**, our current approach is to recommend "skos:closeMatch":http://www.w3.org/2009/08/skos-reference/skos.html#closeMatch as the default relationship, since this is more vague and generic than "skos:exactMatch":http://www.w3.org/2009/08/skos-reference/skos.html#exactMatch. The latter relation should be used especially when combing gazetteers that have similar temporal scope but overlapping geographic scope.
 
-* With regard to attestation information, I (RSi) propose to follow the SNAP:DRGN approach. This allows us
-  to add attestions to the _place_ as well as a specific _name_. (More to come...)
+* With regard to attestation information, I (RSi) propose to follow the SNAP:DRGN approach. This allows us to add attestions to the _place_ as well as a specific _name_. (More to come...)
