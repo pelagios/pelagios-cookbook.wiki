@@ -42,9 +42,9 @@ h2. A Simple Example
   skos:exactMatch <http://pleiades.stoa.org/places/579885> ;
 
   lawd:hasName 
-    [ rdfs:label "Αθήνα"@el ],
-    [ rdfs:label "Athens"@en ],
-    [ rdfs:label "Athenae" ] ;
+    [ cnt:chars "Αθήνα"@el ],
+    [ cnt:chars "Athens"@en ],
+    [ cnt:chars "Athenae" ] ;
 
   # Zero or one locations - different formats are possible:
   # coordinate, WKT string, GeoJSON
@@ -54,9 +54,13 @@ h2. A Simple Example
 
   dcterms:isPartOf <http://www.mygazetteer.org/place/Greece> ;
 
-  # TODO license & biblographic references - should these be at this level?
-  # or in a document linked to the place (via rdfs:isDefinedBy)?
-  # Or in the doc linked to via foaf:primaryTopic of?
+  # Attestation(s)
+  lawd:hasAttestation [
+    dcterms:publisher <http://www.mygazetteer.org/> ;
+    cito:citesAsEveidence <http://www.mygazetteer.org/map-images/01234> ;
+    cnt:chars "Αθήνα" 
+  ] ;  
+
   .
 ```
 
