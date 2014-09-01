@@ -13,12 +13,12 @@ To clarify once more: it is **not** the goal of Pelagios to define _The One_ uni
 h2. A Simple Example
 
 ```
-@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix cnt: <http://www.w3.org/2011/content#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
-@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
 @prefix lawd: <http://lawd.info/ontology/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
 <http://www.mygazetteer.org/place/Athens> a lawd:Place ;
 
