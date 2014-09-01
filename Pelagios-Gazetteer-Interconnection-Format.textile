@@ -14,14 +14,13 @@ h2. A Simple Example
 
 ```
 @prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
-@prefix geovocab: <http://geovocab.org/spatial#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
-@prefix pleiades: <http://pleiades.stoa.org/places/vocab#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix lawd: <http://lawd.info/ontology/> .
 
-<http://www.mygazetteer.org/place/Athens> a geovocab:Feature ;
+<http://www.mygazetteer.org/place/Athens> a lawd:Place ;
 
   # Don't think of title and description in terms of a 'primary name'
   # or detailed abstract. Think of this in terms of UI: what do you
@@ -31,8 +30,9 @@ h2. A Simple Example
 
   # Dont' think of this in terms of 'how long your place existed'.
   # Use it to specify the period your gazetteer is concerned with it
-  # and/or provides attestations
-  dcterms:temporal "start=-750; end=640" ;
+  # and/or provides attestations. In terms of format, use ISO 8601
+  # (YYYY[-MM-DD) or time interval (<start>/<end>).
+  dcterms:temporal "-750/640" ;
 
   # Use closeMatch to express 'vague' matches, e.g. to link to a 
   # modern-day town now located there
@@ -41,14 +41,14 @@ h2. A Simple Example
   # Use exactMatch to express (geographical, temporal, cultural) identity
   skos:exactMatch <http://pleiades.stoa.org/places/579885> ;
 
-  pleiades:hasName 
+  lawd:hasName 
     [ rdfs:label "Αθήνα"@el ],
     [ rdfs:label "Athens"@en ],
     [ rdfs:label "Athenae" ] ;
 
   # Zero or one locations - different formats are possible:
   # coordinate, WKT string, GeoJSON
-  pleiades:hasLocation [ geo:lat 3.715000e+1 ;  geo:long 3.880000e+1 ] ;
+  geo:location [ geo:lat 3.715000e+1 ;  geo:long 3.880000e+1 ] ;
 
   foaf:primaryTopicOf <http://www.mygazetteer.org/place/Athens.html> ;
 
