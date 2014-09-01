@@ -59,7 +59,7 @@ This example takes some inspiration from the RDF recommendations of the "SNAP:DR
   dcterms:isPartOf <http://www.mygazetteer.org/place/Greece> ;
   .
 
-<http://www.mygazetteer.org/place/Athens> a lawd:Attestation ;
+<http://www.mygazetteer.org/att/0001> a lawd:Attestation ;
   dcterms:publisher <http://www.mygazetteer.org/> ;
   cito:citesAsEveidence <http://www.mygazetteer.org/documents/01234> ;
   cnt:chars "Αθήνα" 
