@@ -43,7 +43,8 @@ This example takes some inspiration from the RDF recommendations of the "SNAP:DR
   # Use exactMatch to express (geographical, temporal, cultural) identity
   skos:exactMatch <http://pleiades.stoa.org/places/579885> ;
 
-  # Names can have individual attestations as well
+  # Attestions can apply to individual names (as in the example below). But
+  # They may also apply to the place as a whole.
   lawd:hasName 
     [ cnt:chars "Athens"@en ],
     [ cnt:chars "Athenae" ] ,
