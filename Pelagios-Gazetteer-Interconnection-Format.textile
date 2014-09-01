@@ -47,7 +47,8 @@ This example takes some inspiration from the RDF recommendations of the "SNAP:DR
   lawd:hasName 
     [ cnt:chars "Athens"@en ],
     [ cnt:chars "Athenae" ] ,
-    [ cnt:chars "Αθήνα"@el ; lawd:hasAttestation <http://www.mygazetteer.org/att/0001> ] ;
+    [ cnt:chars "Αθήνα"@el ; 
+      lawd:hasAttestation <http://www.mygazetteer.org/att/0001> ] ;
 
   # Zero or one locations - different formats are possible:
   # coordinate, WKT string, GeoJSON
