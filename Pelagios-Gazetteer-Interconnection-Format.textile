@@ -45,10 +45,11 @@ This example takes some inspiration from the RDF recommendations of the "SNAP:DR
 
   # Attestions can apply to individual names (as in the example below). But
   # They may also apply to the place as a whole.
+  # You can also provide variant names using lawd:variantForm
   lawd:hasName 
-    [ cnt:chars "Athens"@en ],
-    [ cnt:chars "Athenae" ] ,
-    [ cnt:chars "Αθήνα"@el ; 
+    [ lawd:primaryForm "Athens"@en ],
+    [ lawd:primaryForm "Athenae" ] ,
+    [ lawd:primaryForm "Αθήνα"@el ; 
       lawd:hasAttestation <http://www.mygazetteer.org/att/0001> ] ;
 
   # Zero or one locations - different formats are possible:
