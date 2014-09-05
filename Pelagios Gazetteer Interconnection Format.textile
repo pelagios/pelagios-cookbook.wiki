@@ -1,0 +1,83 @@
+h1. ***DRAFT***
+
+**Gazetteers** form the backbone of the Pelagios network. Through common gazetteer references, we create connections between otherwise disconnected and heterogenous datasets. There are many gazetteers out there, and there are good reasons for this diversity: geographical and temporal coverage, granularity, cultural focus, technical emphasis (names vs. geometry, etc.), scholarly qualitiy, community,... Depending on what's inside your data, one gazetteer may be more suitable for annotating your data than another.
+
+Therefore, Pelagios needs different gazetteers to **interoperate on their most basic level**, so that we can build the tools & infrastructure that allows our partners to 
+
+* **search** across different gazetteers
+* find enough information about each gazetteer record in order to **identify** and **disambiguate** places
+* **annotate** their data with stable URI references to the gazetteer most appropriate to their need
+
+To clarify once more: it is **not** the goal of Pelagios to define _The One_ unified data model to **represent** gazetteers. What we need is simply a uniform way to create **links** between gazetteers hosted by different institutions, and **just enough additional metadata** along with those to support our three requirements above. To that end, we started to draft a common "baseline model" - a conceptual and syntactical least common denominator, independent of the gazetteers' internal data model, that all our gazetteers map to. 
+
+h2. A Simple Example
+
+This example takes some inspiration from the RDF recommendations of the "SNAP:DRGN":http://snapdrgn.net project. Input welcome!
+
+```
+@prefix cnt: <http://www.w3.org/2011/content#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix lawd: <http://lawd.info/ontology/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://www.mygazetteer.org/place/Athens> a lawd:Place ;
+
+  # Don't think of title and description in terms of a 'primary name'
+  # or detailed abstract. Think of this in terms of UI: what do you
+  # want users to see about your place in a list of search results? 
+  dcterms:title "Athens"@en ;
+  dcterms:description "A major Greek city-state"@en ;
+
+  # Dont' think of this in terms of 'how long your place existed'.
+  # Use it to specify the period your gazetteer is concerned with it
+  # and/or provides attestations. In terms of format, use ISO 8601
+  # (YYYY[-MM-DD) or time interval (<start>/<end>).
+  dcterms:temporal "-750/640" ;
+
+  # Use closeMatch to express 'vague' matches, e.g. to link to a 
+  # modern-day town now located there
+  skos:closeMatch <http://sws.geonames.org/264371/> ;
+
+  # Use exactMatch to express (geographical, temporal, cultural) identity
+  skos:exactMatch <http://pleiades.stoa.org/places/579885> ;
+
+  # Attestions can apply to individual names (as in the example below). But
+  # They may also apply to the place as a whole.
+  # You can also provide variant names using lawd:variantForm
+  lawd:hasName 
+    [ lawd:primaryForm "Athens"@en ],
+    [ lawd:primaryForm "Athenae" ] ,
+    [ lawd:primaryForm "Αθήνα"@el ; 
+      lawd:hasAttestation <http://www.mygazetteer.org/att/0001> ] ;
+
+  # Zero or one locations - different formats are possible:
+  # coordinate, WKT string, GeoJSON
+  geo:location [ geo:lat 3.715000e+1 ;  geo:long 3.880000e+1 ] ;
+
+  foaf:primaryTopicOf <http://www.mygazetteer.org/place/Athens.html> ;
+
+  dcterms:isPartOf <http://www.mygazetteer.org/place/Greece> ;
+  .
+
+<http://www.mygazetteer.org/att/0001> a lawd:Attestation ;
+  dcterms:publisher <http://www.mygazetteer.org/> ;
+  cito:citesAsEvidence <http://www.mygazetteer.org/documents/01234> ;
+  cnt:chars "Αθήνα" 
+  .
+```
+
+h2. Thoughts, Explanations & Points for Discussion
+
+* There has been discussion on **how to properly type the gazetteer record**. Candidates have included _pleiades:Place_, _geovocab:Feature_ (defined as 'A geographical feature, capable of holding spatial relations') or (simply) _skos:Concept_. The example above uses _Place_ from the LAWD ontology, which seems suitable (and in line with the SNAP:DRGN project?)
+
+* A second major point of discussion concerns **names**; specifically the question whether the use of the 'custom' _pleiades:hasName_ (or _lawd:hasName_) property is necessary, or whether we can just use SKOS label properties. Obviously, names are typically core elements of any gazetteer datamodel. The main rationale behind **not** using SKOS labels is that we want to be able to support packing additional meta-information along with each name. Transcription vs. romanized transcription is one example, but also provenance, bibliographic citations, etc. The main point in favor of SKOS is, obviously, simplicity and more widespread use.
+
+* Open question: do we need (want) a simply distinction between a **modern name** vs. a **historical name**, as is e.g. present in the geonames ontology?
+ 
+* Concerning **parent/child relations** (site/subsite, place/subplace,...): while it is becoming clear that we need to accomodate hierachy (even in a deliberately minimal spec such as this!), there is no final decision on whether this is better achieved with _dcterms:isPartOf_ (_dcterms:hasPart_) or _geovocab:P_ (_geovocab:Pi_). My (RSi) take on this is that dcterms is (i) more generic, (ii) more widely used and (iii) does not imply geometrical containment (which may or may not be an issue for us) - so IMO dcterms seems slightly preferable here.
+
+* With regard to **links between different gazetteers**, our current approach is to recommend "skos:closeMatch":http://www.w3.org/2009/08/skos-reference/skos.html#closeMatch as the default relationship, since this is more vague and generic than "skos:exactMatch":http://www.w3.org/2009/08/skos-reference/skos.html#exactMatch. The latter relation should be used especially when combing gazetteers that have similar temporal scope and overlapping geographic scope.
+
+* With regard to attestation information, I (RSi) propose to follow the SNAP:DRGN approach. This allows us to add attestions to the _place_ as well as a specific _name_.
