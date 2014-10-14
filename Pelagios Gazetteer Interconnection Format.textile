@@ -15,6 +15,7 @@ h2. A Simple Example
 This example takes some inspiration from the RDF recommendations of the "SNAP:DRGN":http://snapdrgn.net project. Input welcome!
 
 ```
+@prefix cito: <http://purl.org/spar/cito> .
 @prefix cnt: <http://www.w3.org/2011/content#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
