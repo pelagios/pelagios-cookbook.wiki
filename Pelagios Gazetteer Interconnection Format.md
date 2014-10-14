@@ -10,7 +10,7 @@ This is why Pelagios needs different gazetteers to **interoperate with each othe
 
 Our goal is **not** to define _The One_ unified data model to **represent** gazetteers. What we aim for is instead a uniform way to create **links** between different gazetteers, along with **just enough additional metadata** to support the three requirements above. 
 
-# A Simple Example
+## A Simple Example
 
 This example takes some inspiration from the RDF recommendations of the "SNAP:DRGN":http://snapdrgn.net project. Input welcome!
 
@@ -76,7 +76,7 @@ This example takes some inspiration from the RDF recommendations of the "SNAP:DR
   .
 ```
 
-# Open Questions
+## Open Questions
 
 * Is the **time format** ("-500/-400") ideal?
 
