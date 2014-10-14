@@ -27,7 +27,7 @@ To publish a gazetteer to the Pelagios, you need to create a summary of it in [R
 
 <http://www.mygazetteer.org/place/Athens> a lawd:Place ;
 
-  # Don't think of title and description in terms of a 
+  # Don't think of label and description in terms of a 
   # 'primary name' or detailed abstract. Think of this in
   # terms of UI: what do you want users to see about your
   # place in a list of search results? 
