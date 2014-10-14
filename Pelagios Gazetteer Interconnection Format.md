@@ -2,11 +2,11 @@
 
 There are many gazetteers out there, and there are good reasons for this diversity: geographical and temporal coverage, granularity, cultural focus, technical emphasis (e.g. emphasis on names vs. geometry), scholarly quality, community,... Depending on what's inside your data, one gazetteer may be more suitable for you than another.
 
-This is why Pelagios needs different gazetteers to **interoperate with each other on their basic level**, so that we can build tools and infrastructure that allows us to:
+This is why Pelagios needs different gazetteers to **interoperate with each other on their basic level**, so that we can build tools and infrastructure that allows everyone to:
 
 * **search** across different gazetteers
 * find enough information in order to **identify** and **disambiguate** places
-* **annotate** their data with stable URIs to the gazetteer most appropriate to their need
+* **annotate** data with stable URIs to the most appropriate gazetteer
 
 Our goal is **not** to define _The One_ unified data model to **represent** gazetteers. What we aim for is instead a uniform way to create **links** between different gazetteers, along with **just enough additional metadata** to support the three requirements above. 
 
