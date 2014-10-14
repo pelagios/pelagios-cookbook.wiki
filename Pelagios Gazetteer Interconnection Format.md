@@ -81,6 +81,8 @@ To publish a gazetteer to the Pelagios, you need to create a summary of it in [R
 
 * [Vici.org](http://vici.org) publishes a Pelagios gazetteer dump of its places. The full dump file (~17 MB) is available at [http://vici.org/vici/all/rdf](http://vici.org/vici/all/rdf).
 
+* We maintain a Python script that converts the native dump format of the [iDAI gazetteer](https://gazetteer.dainst.org/) to Pelagios [here](https://github.com/pelagios/data2pelagios/blob/master/gazetteer/dai/dai2pelagiosGazetteer.py). The script will not be re-usable directly, but should provide a good starting point for other conversions. 
+
 ## Open Questions
 
 * Is the **time format** ("-500/-400") ideal?
