@@ -70,7 +70,8 @@ This example takes some inspiration from the RDF recommendations of the "SNAP:DR
 
 <http://www.mygazetteer.org/att/0001> a lawd:Attestation ;
   dcterms:publisher <http://www.mygazetteer.org/> ;
-  cito:citesAsEvidence <http://www.mygazetteer.org/documents/01234> ;
+  cito:citesAsEvidence
+    <http://www.mygazetteer.org/documents/01234> ;
   cnt:chars "Αθήνα" 
   .
 ```
