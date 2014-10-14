@@ -62,7 +62,8 @@ This example takes some inspiration from the RDF recommendations of the "SNAP:DR
   # coordinate, WKT string, GeoJSON
   geo:location [ geo:lat 3.715000e+1 ;  geo:long 3.880000e+1 ] ;
 
-  foaf:primaryTopicOf <http://www.mygazetteer.org/place/Athens.html> ;
+  foaf:primaryTopicOf
+    <http://www.mygazetteer.org/place/Athens.html> ;
 
   dcterms:isPartOf <http://www.mygazetteer.org/place/Greece> ;
   .
