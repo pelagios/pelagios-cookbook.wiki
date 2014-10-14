@@ -8,7 +8,7 @@ Therefore, Pelagios needs different gazetteers to **interoperate on their most b
 * find enough information about in order to **identify** and **disambiguate** places
 * **annotate** their data with stable URIs to the gazetteer most appropriate to their need
 
-Our goal is **not** to define _The One_ unified data model to **represent** gazetteers. What we need is simply a uniform way to create **links** between gazetteers hosted by different institutions, and **just enough additional metadata** along with those to support our three requirements above. To that end, we started to draft a common "baseline model" - a conceptual and syntactical least common denominator, independent of the gazetteers' internal data model, that all our gazetteers map to. 
+Our goal is **not** to define _The One_ unified data model to **represent** gazetteers. What we aim for is instead a uniform way to create **links** between different gazetteers, along with **just enough additional metadata** to support the three requirements above. 
 
 h2. A Simple Example
 
