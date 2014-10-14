@@ -1,6 +1,6 @@
 h1. ***DRAFT***
 
-**Gazetteers** form the backbone of the Pelagios network. Through common gazetteer references, we create connections between otherwise disconnected datasets.
+**Gazetteers** form the backbone of the Pelagios network. Through shared gazetteer references, we create connections between otherwise disconnected datasets.
 
 There are many gazetteers out there, and there are good reasons for this diversity: geographical and temporal coverage, granularity, cultural focus, technical emphasis (names vs. geometry, etc.), scholarly qualitiy, community,... Depending on what's inside your data, one gazetteer may be more suitable for annotating your data than another.
 
