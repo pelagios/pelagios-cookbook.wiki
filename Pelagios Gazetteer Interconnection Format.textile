@@ -20,6 +20,7 @@ This example takes some inspiration from the RDF recommendations of the "SNAP:DR
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
 @prefix lawd: <http://lawd.info/ontology/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
 <http://www.mygazetteer.org/place/Athens> a lawd:Place ;
@@ -27,7 +28,7 @@ This example takes some inspiration from the RDF recommendations of the "SNAP:DR
   # Don't think of title and description in terms of a 'primary name'
   # or detailed abstract. Think of this in terms of UI: what do you
   # want users to see about your place in a list of search results? 
-  dcterms:title "Athens"@en ;
+  rdfs:label "Athens"@en ;
   dcterms:description "A major Greek city-state"@en ;
 
   # Dont' think of this in terms of 'how long your place existed'.
