@@ -8,7 +8,7 @@ This is why Pelagios needs different gazetteers to **interoperate with each othe
 * find enough information in order to **identify** and **disambiguate** places
 * **annotate** data with stable URIs to the most appropriate gazetteer
 
-Our goal is **not** to define _The One_ unified data model to **represent** gazetteers. What we aim for is instead a uniform way to create **links** between different gazetteers, along with **just enough additional metadata** to support the three requirements above. 
+Our goal is **not** to define _The One_ unified data model to **represent** gazetteers. What we aim for is simply a uniform way to build **links** between different gazetteers, along with **just enough additional metadata** to support the three requirements above. 
 
 ## A Simple Example
 
