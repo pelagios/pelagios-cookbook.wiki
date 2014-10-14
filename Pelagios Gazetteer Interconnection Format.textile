@@ -1,12 +1,12 @@
 h1. ***DRAFT***
 
-**Gazetteers** form the backbone of the Pelagios network. Through common gazetteer references, we create connections between otherwise disconnected and heterogenous datasets. There are many gazetteers out there, and there are good reasons for this diversity: geographical and temporal coverage, granularity, cultural focus, technical emphasis (names vs. geometry, etc.), scholarly qualitiy, community,... Depending on what's inside your data, one gazetteer may be more suitable for annotating your data than another.
+**Gazetteers** form the backbone of the Pelagios network. Through common gazetteer references, we create connections between otherwise disconnected datasets. There are many gazetteers out there, and there are good reasons for this diversity: geographical and temporal coverage, granularity, cultural focus, technical emphasis (names vs. geometry, etc.), scholarly qualitiy, community,... Depending on what's inside your data, one gazetteer may be more suitable for annotating your data than another.
 
-Therefore, Pelagios needs different gazetteers to **interoperate on their most basic level**, so that we can build the tools & infrastructure that allows our partners to 
+Therefore, Pelagios needs different gazetteers to **interoperate on their most basic level**, so that we can build the tools & infrastructure that allows everyone to 
 
 * **search** across different gazetteers
-* find enough information about each gazetteer record in order to **identify** and **disambiguate** places
-* **annotate** their data with stable URI references to the gazetteer most appropriate to their need
+* find enough information about in order to **identify** and **disambiguate** places
+* **annotate** their data with stable URIs to the gazetteer most appropriate to their need
 
 To clarify once more: it is **not** the goal of Pelagios to define _The One_ unified data model to **represent** gazetteers. What we need is simply a uniform way to create **links** between gazetteers hosted by different institutions, and **just enough additional metadata** along with those to support our three requirements above. To that end, we started to draft a common "baseline model" - a conceptual and syntactical least common denominator, independent of the gazetteers' internal data model, that all our gazetteers map to. 
 
