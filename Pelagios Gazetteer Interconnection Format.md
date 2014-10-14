@@ -79,7 +79,7 @@ To publish a gazetteer to the Pelagios, you need to create a summary of it in [R
 
 ## Resources
 
-* [Vici.org](http://vici.org) publishes its places in Pelagios format. Full dump file: (http://vici.org/vici/all/rdf)[http://vici.org/vici/all/rdf] 
+* [Vici.org](http://vici.org) publishes its places in Pelagios format. Full dump available at: [http://vici.org/vici/all/rdf](http://vici.org/vici/all/rdf)
 
 ## Open Questions
 
