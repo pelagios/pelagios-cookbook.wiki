@@ -12,7 +12,8 @@ Our goal is **not** to define _The One_ unified data model to **represent** gaze
 
 ## A Simple Example
 
-To publish a gazetteer to the Pelagios, you need to create a summary of your places in [RDF](http://en.wikipedia.org/wiki/Resource_Description_Framework), and publish it online as a dump file. The example below shows a "dump file" with a single place.
+To publish a gazetteer to the Pelagios, you need to create a summary of your places in [RDF](http://en.wikipedia.org/wiki/Resource_Description_Framework), and publish it online as a dump file. The example below is a "dump file" with just a single place.
+
 
 ```
 @prefix cito: <http://purl.org/spar/cito> .
