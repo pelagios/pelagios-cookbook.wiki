@@ -89,6 +89,4 @@ To publish a gazetteer to the Pelagios, you need to create a summary of it in [R
 
 ## Open Questions
 
-* Is the **time format** ("-500/-400") ideal?
-
 * Do we need a simply distinction between a **modern name** vs. a **historical name**, as is e.g. present in the geonames ontology?
