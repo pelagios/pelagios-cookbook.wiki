@@ -10,6 +10,8 @@ This is why Pelagios needs different gazetteers to **interoperate with each othe
 
 Our goal is **not** to define _The One_ unified data model to **represent** gazetteers. What we aim for is simply a uniform way to build **links** between different gazetteers, along with **just enough additional metadata** to support the three requirements above. 
 
+A current reference implementation of cross-gazetteer search is part of the upcoming [Pelagios API 2.0](http://pelagios.org/api-v3).
+
 ## A Simple Example
 
 To publish a gazetteer to the Pelagios, you need to create a summary of it in [RDF](http://en.wikipedia.org/wiki/Resource_Description_Framework), and publish it online as a dump file. The example below is a "dump file" with just a single place.
@@ -76,10 +78,6 @@ To publish a gazetteer to the Pelagios, you need to create a summary of it in [R
   cnt:chars "Αθήνα" 
   .
 ```
-
-## Gazetteers in the Pelagios API
-
-...
 
 ## Resources
 
