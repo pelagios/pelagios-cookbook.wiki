@@ -77,6 +77,10 @@ To publish a gazetteer to the Pelagios, you need to create a summary of it in [R
   .
 ```
 
+## Gazetteers in the Pelagios API
+
+...
+
 ## Resources
 
 * [Vici.org](http://vici.org) publishes a Pelagios gazetteer dump of its places. The full dump file (~17 MB) is available at [http://vici.org/vici/all/rdf](http://vici.org/vici/all/rdf).
