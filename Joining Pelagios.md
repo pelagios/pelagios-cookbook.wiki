@@ -11,9 +11,9 @@ The key pre-requisite to join Pelagios is that your data needs to be __published
 
 The next step is to create a __Pelagios Dataset Summary__, which contains information about your objects' basic properties: title, description, date, provenance information, etc. Most importantly, the summary must hold information about which places your objects are related to, and how they are related. You then need to __publish this summary__ as one big text file (or several, if necesary) on the Web, alongside your data.
 
-# Creating the Dataset Summary
+# About the Dataset Summary
 
-The dataset summary needs to have a specific format, and be encoded as [RDF](http://en.wikipedia.org/wiki/Resource_Description_Framework), the "markup language of the Semantic Web". But no need to panic. Getting the summary syntax right is less complicated than it sounds, and there's a minimum RDF sample right below.
+The dataset summary needs to have a specific format, and be encoded as [RDF](http://en.wikipedia.org/wiki/Resource_Description_Framework), the "markup language of the Semantic Web". But no need to panic. Getting the syntax right is less complicated than it sounds, and there's a minimum RDF sample right below to give you a frist glimpse.
 
 What _may_ cost you some time, however, is that you need to __align your place references with a gazetteer__. Gazetteer alignment is at the heart of the Pelagios idea: by using the same vocabulary when referring to places across different datasets, we are implicitly connecting them on a global scale.
 
