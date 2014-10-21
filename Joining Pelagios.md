@@ -36,14 +36,14 @@ What _may_ cost you some time, however, is that you need to __align your place r
  dcterms:title "Honorific inscription of Ostia" ;     
 
  # Everything else optional (but highly encouraged)    
- dcterms:description "Honorific inscription, findspot Ostia antica" ;                  
+ dcterms:description "Honorific inscription, findspot Ostia" ;                  
  foaf:homepage <http://edh-www.adw.uni-heidelberg.de/edh/inschrift/HD019848> ;    
  dcterms:temporal "366/402" ;                                              
  dcterms:language "la" ;                                 
  dcterms:subject "inscription" ;              
  .
  
-# Then, we list all annotations on this item (in this example: only one)
+# Objects are 'annoted' with any number of gazetteer references 
 <http://example.org/pelagios/dump.ttl#items/00l/annotations/01> a oa:Annotation ;
  # MANDATORY
  oa:hasTarget <http://example.org/pelagios/dump.ttl#items/00l> ;
