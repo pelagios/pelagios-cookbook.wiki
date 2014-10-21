@@ -61,8 +61,8 @@ What _may_ cost you some time, however, is that you need to __align your place r
 
 ## Gazetteers
 
-TODO ...
+[...TODO...a paragraph on which gazetteers to link to and how to choose...]
 
 # The VoID File
 
-TODO ...
+[...TODO...what is it good for + minimum example...] 
