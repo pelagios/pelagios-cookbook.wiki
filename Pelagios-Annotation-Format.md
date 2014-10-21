@@ -3,7 +3,7 @@ resources documenting the past__, based on the __places they refer to__.
 
 # How Do I Join?
 
-In principle, any dataset that contains __references to places__ can join the Pelagios data network. Some examples for this include:
+In principle, any dataset that contains __references to places__ can join the Pelagios network. Some examples for this include:
 
 * Texts that include mentions of historic places
 * Images of places of historical relevance, photographs, drawings or maps
