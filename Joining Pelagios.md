@@ -33,28 +33,28 @@ What _may_ cost you some time, however, is that you need to __align your place r
    a pelagios:AnnotatedThing ;
 
  # Mandatory
- dcterms:title "Honorific inscription of Ostia" ;     
+ dcterms:title "Honorific inscription of Ostia" ;
 
- # Everything else optional (but highly encouraged)    
- dcterms:description "Honorific inscription, findspot Ostia" ;                  
- foaf:homepage <http://edh-www.adw.uni-heidelberg.de/.../HD019848> ;    
- dcterms:temporal "366/402" ;                                              
- dcterms:language "la" ;                                 
- dcterms:subject "inscription" ;              
+ # Everything else optional (but highly encouraged)
+ dcterms:description "Honorific inscription, findspot Ostia" ;
+ foaf:homepage <http://edh-www.adw.uni-heidelberg.de/.../HD019848> ;
+ dcterms:temporal "366/402" ;
+ dcterms:language "la" ;
+ dcterms:subject "inscription" ;
  .
  
-# Objects are 'annotated' with any number of gazetteer references 
+# Objects are 'annotated' with any number of gazetteer references
 <http://example.org/pelagios/dump.ttl#items/00l/annotations/01>
    a oa:Annotation ;
 
  # Mandatory
  oa:hasTarget <http://example.org/pelagios/dump.ttl#items/00l> ;
- oa:hasBody <http://pleiades.stoa.org/places/422995> ;  
+ oa:hasBody <http://pleiades.stoa.org/places/422995> ;
 
  # Optional: extra metadata about the nature of the place reference
- pelagios:relation relations:foundAt ;  
- oa:hasBody [ cnt:chars "POINT (41.755740099 12.290938199)"; 
+ pelagios:relation relations:foundAt ;
+ oa:hasBody [ cnt:chars "POINT (41.755740099 12.290938199)";
               dcterms:format "application/wkt" ] ;
- oa:annotatedAt "2014-11-05T10:18:00Z"^^xsd:date ;          
+ oa:annotatedAt "2014-11-05T10:18:00Z"^^xsd:date ;
  .
 ```
