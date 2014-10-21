@@ -15,5 +15,6 @@ The next step is to create a __Pelagios Dataset Summary__, which contains inform
 
 The dataset summary needs to have a specific format, and be encoded as [RDF](http://en.wikipedia.org/wiki/Resource_Description_Framework), the "markup language of the Semantic Web". But no need to panic. Getting the summary syntax right is less complicated than it sounds, and there's a minimum RDF sample right below.
 
-What _may_ cost you some time, however, is that you need to __align your place references with a gazetteer__. Gazetteers form Pelagios's common vocabulary when referring to places. Only if 
+What _may_ cost you some time, however, is that you need to __align your place references with a gazetteer__. Gazetteer alignment is at the heart of the Pelagios idea: by using the same vocabulary when referring to places across different datasets, we are implicitly connecting them on a global scale.
 
+This vocabulary needs to be free of ambiguity, of course (so we can explicitely distinguish between Athens, Greece and Athens, Georgia, for example). It needs to work in a historical context, too (so we can talking about Athens, the city-state in ancient Greece, as opposed to Athens, capital of modern-day Greece). Gazetteers are such a vocabulary. They provide us with unique identifiers for places, information to disambiguate between them, and useful extras such as coordinates and name variants.
