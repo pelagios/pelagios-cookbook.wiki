@@ -13,19 +13,7 @@ The next step is to create a __Pelagios Dataset Summary__, which contains inform
 
 # Creating the Dataset Summary
 
-The dataset summary needs to have a specific format, and be encoded as [RDF](http://en.wikipedia.org/wiki/Resource_Description_Framework), the "markup language of the Semantic Web". But no need to panic! Getting the summary syntax right is less complicated than it sounds. 
+The dataset summary needs to have a specific format, and be encoded as [RDF](http://en.wikipedia.org/wiki/Resource_Description_Framework), the "markup language of the Semantic Web". But no need to panic. Getting the summary syntax right is less complicated than it sounds.
 
+What _may_ cost you some time, however, is that you need to __align your place references with a gazetteer__ before it will work with Pelagios.
 
-In order to link up your data to the Pelagios network, you need to __annotate__ it in way that allows Pelagios  
-
- The 'mental model' behind
-our API is simple, and consists of only three types of entities:
-
-* __Items__, such as archaeological artefacts, literary texts or photographs.
-* __Places__ to which the items are related, e.g. places mentioned in texts or findspots of artefacts.
-* __Datasets__ which contain the items, e.g. a particular museum collection or data corpus published by an institution.
-
-Datasets as well as items can be __hierarchical__. E.g. the [Pelagios 3 dataset](http://pelagios.org/api-v3/pages/datasets/2a10228dff4c608b91a953efff8dafb3f5c433035b3f31e687eec0297d799824)
-is sub-divided into a corpus of [Greek](http://pelagios.org/api-v3/pages/datasets/48ea51486cb33aae9e08501825a67fa0ba5770c5732742039e13a91ee75d5620)
-and [Latin literary texts](http://pelagios.org/api-v3/pages/datasets/49d46d26fbde0f17cd09f16ff5561d930fd02775160c7ad1cba652ebbf3b2db8).
-Likewise, an item such as Herodotus' _The Histories_ can be subdivided into individual _Books_.
