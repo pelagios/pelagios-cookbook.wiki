@@ -7,9 +7,10 @@ resources documenting the past__, based on the places they refer to. In principl
 
 # How Do I Join?
 
-__Publish your data on the Web.__ The key pre-requisite is that your data needs to be __available online__. You need to have Web pages set up, under stable URLs, that provide information about the objects you want to link up with Pelagios.
+The key pre-requisite to join Pelagios is that your data needs to be __published online__. You need to have Web pages set up, under stable URLs, where users can find information about each object you want to link up with Pelagios.
 
-__Provide a "Pelagios Summary" of your dataset.__
+The next step is to provide a __Pelagios Summary__ or your complete dataset. 
+
 
 In order to link up your data to the Pelagios network, you need to __annotate__ it in way that allows Pelagios  
 
