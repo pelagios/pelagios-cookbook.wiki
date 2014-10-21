@@ -29,24 +29,18 @@ What _may_ cost you some time, however, is that you need to __align your place r
 @prefix xsd: <http://www.w3.org/2001/XMLSchema> .
  
 # An object we want to link up to Pelagios
-<http://example.org/pelagios/dump.ttl#items/00l> a pelagios:AnnotatedThing ;
+<http://example.org/pelagios/dump.ttl#items/00l>
+   a pelagios:AnnotatedThing ;
+
  # MANDATORY!
- dcterms:title "Map" ;     
+ dcterms:title "Honorific inscription of Ostia" ;     
 
  # Everything else optional (but highly encouraged)    
- dcterms:description "A map." ;                  
- dcterms:identifier <http://www.wikidata.org/wiki/Q1368633> ;                    # A unique identifier for the item   
-         
- foaf:homepage <http://example.org/maps/001/index.html> ;  
- dcterms:primaryTopicOf <http://en.wikipedia.org/wiki/Theatrum_Orbis_Terrarum> ; # External sites with info about the item
- dcterms:temporal "-300/100" ;                                              
- dcterms:creator [ foaf:name "Ortelius" ]  ;     # Creator of the item (not the metadata or annotations!)
- dcterms:language "lat" ;                        # Document language(s), using ISO 639-2 codes                
- foaf:thumbnail <http://example.org/maps/001/thumb01.jpg> ;
- foaf:thumbnail <http://example.org/maps/001/thumb02.jpg> ;
- foaf:depiction <http://example.org/maps/001/full-res.jpg> ;
- dcterms:bibliographicCitation "Koeman, Cornelis, ed. Atlantes Neerlandici, Theatrum orbis terrarum, 1971.";            
- dcterms:subject "maps", "sea monsters" ;        # Free-text tags or URIs              
+ dcterms:description "Honorific inscription of Ostia, findspot Ostia antica" ;                  
+ foaf:homepage <http://edh-www.adw.uni-heidelberg.de/edh/inschrift/HD019848> ;    
+ dcterms:temporal "366/402" ;                                              
+ dcterms:language "la" ;                                 
+ dcterms:subject "inscription" ;              
  .
  
 # Then, we list all annotations on this item (in this example: only one)
