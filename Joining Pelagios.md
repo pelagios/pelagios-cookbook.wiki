@@ -58,3 +58,11 @@ What _may_ cost you some time, however, is that you need to __align your place r
  oa:annotatedAt "2014-11-05T10:18:00Z"^^xsd:date ;
  .
 ```
+
+## Gazetteers
+
+TODO ...
+
+# The VoID File
+
+TODO ...
