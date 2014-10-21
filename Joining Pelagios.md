@@ -32,29 +32,29 @@ What _may_ cost you some time, however, is that you need to __align your place r
 <http://example.org/pelagios/dump.ttl#items/00l>
    a pelagios:AnnotatedThing ;
 
- # MANDATORY!
+ # Mandatory
  dcterms:title "Honorific inscription of Ostia" ;     
 
  # Everything else optional (but highly encouraged)    
  dcterms:description "Honorific inscription, findspot Ostia" ;                  
- foaf:homepage <http://edh-www.adw.uni-heidelberg.de/edh/inschrift/HD019848> ;    
+ foaf:homepage <http://edh-www.adw.uni-heidelberg.de/.../HD019848> ;    
  dcterms:temporal "366/402" ;                                              
  dcterms:language "la" ;                                 
  dcterms:subject "inscription" ;              
  .
  
-# Objects are 'annoted' with any number of gazetteer references 
-<http://example.org/pelagios/dump.ttl#items/00l/annotations/01> a oa:Annotation ;
- # MANDATORY
- oa:hasTarget <http://example.org/pelagios/dump.ttl#items/00l> ;
+# Objects are 'annotated' with any number of gazetteer references 
+<http://example.org/pelagios/dump.ttl#items/00l/annotations/01>
+   a oa:Annotation ;
 
- # Everything else is optional, however we require at least one body with a gazetteer URI *OR* a toponym transcription
- # IMPORTANT: annotation = reference to one place - if your item is related to several places, uses several annotations!
- oa:hasBody <http://pleiades.stoa.org/places/12345678> ; # Could be a Wikidata or GeoNames URI as well?
- oa:hasBody [ cnt:chars "Wien." ; a pelagios:Toponym ] ;
- oa:hasBody [ cnt:chars "POINT (48.2 16.37)" ; dcterms:format "application/wkt" ] ; # An attempt to tag with precise coords
- pelagios:relation relations:foundAt ;            # Ok, findspot doesn’t make sense for this example but you get the idea
- oa:annotatedBy <http://example.org/pelagios/dump.ttl#agents/me> ;
- oa:annotatedAt "2013-11-05T10:18:00Z"^^xsd:date ;          
+ # Mandatory
+ oa:hasTarget <http://example.org/pelagios/dump.ttl#items/00l> ;
+ oa:hasBody <http://pleiades.stoa.org/places/422995> ;  
+
+ # Optional: extra metadata about the nature of the place reference
+ pelagios:relation relations:foundAt ;  
+ oa:hasBody [ cnt:chars "POINT (41.755740099 12.290938199)"; 
+              dcterms:format "application/wkt" ] ;
+ oa:annotatedAt "2014-11-05T10:18:00Z"^^xsd:date ;          
  .
 ```
