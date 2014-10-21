@@ -37,7 +37,7 @@ What _may_ cost you some time, however, is that you need to __align your place r
 
  # Everything else optional (but highly encouraged)
  dcterms:description "Honorific inscription, findspot Ostia" ;
- foaf:homepage <http://edh-www.adw.uni-heidelberg.de/.../HD019848> ;
+ foaf:homepage <http://edh-www.adw.uni-heidelberg.de/...> ;
  dcterms:temporal "366/402" ;
  dcterms:language "la" ;
  dcterms:subject "inscription" ;
