@@ -1,13 +1,13 @@
-Pelagios is a __community network__ with the goal to facilitate __better linking between online
-resources documenting the past__, based on the __places they refer to__.
-
-# How Do I Join?
-
-In principle, any dataset that contains __references to places__ can join the Pelagios network. Some examples for this include:
+Pelagios is a community network with the goal to facilitate __better linking between online
+resources documenting the past__, based on the places they refer to. In principle, any dataset that contains __references to places__ can join the Pelagios network. Some examples for this include:
 
 * Texts that include mentions of historic places
 * Images of places of historical relevance, photographs, drawings or maps
 * Database records of objects located at, found at, or relevant to a historic place, e.g. archaeological finds or works of art
+
+# How Do I Join?
+
+
 
 
 The 
