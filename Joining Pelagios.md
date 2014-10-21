@@ -43,7 +43,7 @@ What _may_ cost you some time, however, is that you need to __align your place r
  dcterms:subject "inscription" ;
  .
  
-# Objects are 'annotated' with any number of gazetteer references
+# Objects are annotated with any number of gazetteer references
 <http://example.org/pelagios/dump.ttl#items/00l/annotations/01>
    a oa:Annotation ;
 
