@@ -17,4 +17,50 @@ The dataset summary needs to have a specific format, and be encoded as [RDF](htt
 
 What _may_ cost you some time, however, is that you need to __align your place references with a gazetteer__. Gazetteer alignment is at the heart of the Pelagios network: by using the same vocabulary when referring to places, we are implicitly connecting our datasets on a global scale. Gazetteers _are_ such a vocabulary, and in order to link your data to Pelagios, you need to link your place references to one of Pelagios supported gazetteers.
 
-# Example
+## Minimum Example
+
+```
+@prefix cnt: <http://www.w3.org/2011/content#> . 
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix pelagios: <http://pelagios.github.io/vocab/terms#> .
+@prefix relations: <http://pelagios.github.io/vocab/relations#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema> .
+ 
+# An object we want to link up to Pelagios
+<http://example.org/pelagios/dump.ttl#items/00l> a pelagios:AnnotatedThing ;
+ # MANDATORY!
+ dcterms:title "Map" ;     
+
+ # Everything else optional (but highly encouraged)    
+ dcterms:description "A map." ;                  
+ dcterms:identifier <http://www.wikidata.org/wiki/Q1368633> ;                    # A unique identifier for the item   
+         
+ foaf:homepage <http://example.org/maps/001/index.html> ;  
+ dcterms:primaryTopicOf <http://en.wikipedia.org/wiki/Theatrum_Orbis_Terrarum> ; # External sites with info about the item
+ dcterms:temporal "-300/100" ;                                              
+ dcterms:creator [ foaf:name "Ortelius" ]  ;     # Creator of the item (not the metadata or annotations!)
+ dcterms:language "lat" ;                        # Document language(s), using ISO 639-2 codes                
+ foaf:thumbnail <http://example.org/maps/001/thumb01.jpg> ;
+ foaf:thumbnail <http://example.org/maps/001/thumb02.jpg> ;
+ foaf:depiction <http://example.org/maps/001/full-res.jpg> ;
+ dcterms:bibliographicCitation "Koeman, Cornelis, ed. Atlantes Neerlandici, Theatrum orbis terrarum, 1971.";            
+ dcterms:subject "maps", "sea monsters" ;        # Free-text tags or URIs              
+ .
+ 
+# Then, we list all annotations on this item (in this example: only one)
+<http://example.org/pelagios/dump.ttl#items/00l/annotations/01> a oa:Annotation ;
+ # MANDATORY
+ oa:hasTarget <http://example.org/pelagios/dump.ttl#items/00l> ;
+
+ # Everything else is optional, however we require at least one body with a gazetteer URI *OR* a toponym transcription
+ # IMPORTANT: annotation = reference to one place - if your item is related to several places, uses several annotations!
+ oa:hasBody <http://pleiades.stoa.org/places/12345678> ; # Could be a Wikidata or GeoNames URI as well?
+ oa:hasBody [ cnt:chars "Wien." ; a pelagios:Toponym ] ;
+ oa:hasBody [ cnt:chars "POINT (48.2 16.37)" ; dcterms:format "application/wkt" ] ; # An attempt to tag with precise coords
+ pelagios:relation relations:foundAt ;            # Ok, findspot doesn’t make sense for this example but you get the idea
+ oa:annotatedBy <http://example.org/pelagios/dump.ttl#agents/me> ;
+ oa:annotatedAt "2013-11-05T10:18:00Z"^^xsd:date ;          
+ .
+```
