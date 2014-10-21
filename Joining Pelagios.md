@@ -9,7 +9,7 @@ resources documenting the past__, based on the places they refer to. In principl
 
 The key pre-requisite to join Pelagios is that your data needs to be __published online__. You need to have Web pages set up, under stable URLs, where users can find information about each object you want to link up with Pelagios.
 
-The next step is to provide a __Pelagios Summary__ or your complete dataset. 
+The next step is to provide a __Pelagios Summary__ or your complete dataset or Website. In a nutshell, this summary is one big text file (or several files, if necessary) containing information about your objects' basic properties: title, description, date and provenance information, etc. Most importantly, the summary contains information about the places they are related to (and how they are related).
 
 
 In order to link up your data to the Pelagios network, you need to __annotate__ it in way that allows Pelagios  
