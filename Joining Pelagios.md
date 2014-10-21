@@ -11,7 +11,7 @@ The key pre-requisite to join Pelagios is that your data needs to be __published
 
 The next step is to create a __Pelagios Dataset Summary__, which contains information about your objects' basic properties: title, description, date and provenance information, etc. Most importantly, the summary holds information about which places your objects are related to, and how they are related. You then need to __publish the summary__ as one big text file (or several, if necesary) on the Web, alongside your data.
 
-# Dataset Summary Format
+# Creating the Dataset Summary
 
 
 
