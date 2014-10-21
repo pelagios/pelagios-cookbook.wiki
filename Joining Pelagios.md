@@ -2,7 +2,7 @@ Pelagios is a community network with the goal to facilitate __better linking bet
 resources documenting the past__, based on the places they refer to. In principle, any resource that is __published online__, and which contains __references to places__ can be linked to the Pelagios network. Some examples for this include:
 
 * Literary texts that include mentions of places
-* Images and photographs of places of historical relevance, drawings or maps
+* Images of places of historical relevance, such as photographs, drawings or maps
 * Database records of objects located at, found at, or relevant to the history of a place, such as archaeological finds or works of art
 
 # How Do I Join?
