@@ -3,7 +3,8 @@ Pelagios (Greek for 'of the Sea') is a community network that facilitates __link
 In principle, any resource that is published online, and which contains references to places can be linked to the Pelagios network. Some examples for this include:
 
 * Literary texts that include mentions of places
-* Images of places of historical relevance, such as photographs, drawings or maps
+* Maps
+* Images (photographs, drawings) of places of historical relevance
 * Database records of objects located at, found at, or relevant to the history of a place, such as archaeological finds or works of art
 
 # How Do I Join?
