@@ -15,7 +15,7 @@ The next step is to create a __Pelagios Dataset Summary__, which contains inform
 
 # The Dataset Summary
 
-The dataset summary needs to have a specific format, and be encoded as [RDF](http://en.wikipedia.org/wiki/Resource_Description_Framework), the "markup language of the Semantic Web". But no need to panic. Getting the syntax right is less complicated than it sounds, and there's a minimum RDF sample right below to give you a frist glimpse.
+The dataset summary needs to have a specific format, and be encoded as [RDF](http://en.wikipedia.org/wiki/Resource_Description_Framework), the "markup language of the Semantic Web". But no need to panic. Getting the syntax right is less complicated than it sounds, and we have some examples to guide you.
 
 What _may_ cost you some time, however, is that you need to __align your place references with a gazetteer__. Gazetteer alignment is at the heart of the Pelagios network: by using the same vocabulary when referring to places, we are implicitly connecting our datasets on a global scale. Gazetteers _are_ such a vocabulary, and in order to link your data to Pelagios, you need to link your place references to one of Pelagios supported gazetteers.
 
