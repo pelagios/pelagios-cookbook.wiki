@@ -12,7 +12,7 @@ This is why Pelagios needs different gazetteers to **interoperate with each othe
 
 Our goal is **not** to define _The One_ unified data model to **represent** gazetteers. What we aim for is simply a uniform way to build **links** between different gazetteers, along with **just enough additional metadata** to support the three requirements above. 
 
-![Pelagios API 2.0](files/api-screenshot.png)
+![Pelagios API 2.0](files/carnuntum-pastplace.png)
 
 A current reference implementation of cross-gazetteer search is part of the upcoming [Pelagios API 2.0](http://pelagios.org/api-v3). (See screenshot above, which shows the overview page for [Carnuntum](http://pelagios.org/api-v3/pages/places/http:%2F%2Fpleiades.stoa.org%2Fplaces%2F128384), as covered by the different gazetteers linked to Pelagios.)
 
