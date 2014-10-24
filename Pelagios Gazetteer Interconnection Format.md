@@ -18,7 +18,7 @@ A current reference implementation of cross-gazetteer search is part of the upco
 
 ## A Simple Example
 
-To publish a gazetteer to the Pelagios, you need to create a summary of it in [RDF](http://en.wikipedia.org/wiki/Resource_Description_Framework), and publish it online as a dump file. The example below is a "dump file" with just a single place.
+To publish a gazetteer to Pelagios, you need to create a summary of it in [RDF](http://en.wikipedia.org/wiki/Resource_Description_Framework), and publish it online as a dump file. The example below is a "dump file" with just a single place.
 
 
 ```
