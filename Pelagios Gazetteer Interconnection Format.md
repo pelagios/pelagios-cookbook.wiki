@@ -14,7 +14,7 @@ Our goal is **not** to define _The One_ unified data model to **represent** gaze
 
 ![Pelagios API 2.0](files/api-screenshot.png)
 
-A current reference implementation of cross-gazetteer search is part of the upcoming [Pelagios API 2.0](http://pelagios.org/api-v3). (See screenshot above, which shows the overview page for [Lentia](http://pelagios.org/api-v3/pages/places/http:%2F%2Fpleiades.stoa.org%2Fplaces%2F118803), as covered by the different gazetteers linked to Pelagios.)
+A current reference implementation of cross-gazetteer search is part of the upcoming [Pelagios API 2.0](http://pelagios.org/api-v3). (See screenshot above, which shows the overview page for [Carnuntum](http://pelagios.org/api-v3/pages/places/http:%2F%2Fpleiades.stoa.org%2Fplaces%2F128384), as covered by the different gazetteers linked to Pelagios.)
 
 ## A Simple Example
 
