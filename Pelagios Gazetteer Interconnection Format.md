@@ -59,7 +59,7 @@ To publish a gazetteer to Pelagios, you need to create a summary of it in [RDF](
   # Attestions can apply to individual names (as in the example 
   # below). But They may also apply to the place as a whole.
   # You can also provide variant names using lawd:variantForm.
-  # For language encoding, use RFC 4646 format.
+  # For language encoding, use RFC 5646 format.
   lawd:hasName 
     [ lawd:primaryForm "Athens"@en ],
     [ lawd:primaryForm "Athenae" ] ,
