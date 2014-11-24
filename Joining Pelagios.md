@@ -40,7 +40,11 @@ What _may_ cost you some time, however, is that you need to __align your place r
  # Everything else optional (but highly encouraged)
  dcterms:description "Honorific inscription, findspot Ostia" ;
  foaf:homepage <http://edh-www.adw.uni-heidelberg.de/...> ;
+
+ # Use ISO 8601 (YYYY[-MM-DD) or time interval (<start>/<end>).
  dcterms:temporal "366/402" ;
+
+ # Use RFC 5646 format for language encoding
  dcterms:language "la" ;
  dcterms:subject "inscription" ;
  .
