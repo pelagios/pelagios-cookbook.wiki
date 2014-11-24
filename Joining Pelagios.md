@@ -54,7 +54,10 @@ What _may_ cost you some time, however, is that you need to __align your place r
    a oa:Annotation ;
 
  # Mandatory
+
+ # The 'target' of the annotation is the URI of the annotated thing above
  oa:hasTarget <http://example.org/pelagios/dump.ttl#items/00l> ;
+ # The 'body' of the annotation is a gazetteer place URI
  oa:hasBody <http://pleiades.stoa.org/places/422995> ;
 
  # Optional: extra metadata about the nature of the place reference
