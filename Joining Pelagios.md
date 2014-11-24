@@ -81,7 +81,7 @@ Depending on the nature of your data, different gazetteers may be suitable as a 
 
 Once you have all your data set up, mapped your place references to gazetteers, and posted your dataset summary file online, there is one last tiny thing you need: a separate, small RDF file which acts as __entry point to your data__ and contains __global descriptive information__: what's inside the dataset is, who's publishing it, and under what the data license, etc. This file also needs to hold the links to all your datafiles, so that they can be harvested easily.
 
-We are using the RDF [Vocabulary of Interlinked Datasets (VoID)](http://www.w3.org/TR/void/) to encode this information. A minium, Pelagios-specific example is below.
+We use the RDF [Vocabulary of Interlinked Datasets (VoID)](http://www.w3.org/TR/void/) to encode this information. A minium, Pelagios-specific example is below.
 
 ```
 @prefix : <http://my-domain.org/my-data/> .
