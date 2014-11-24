@@ -92,6 +92,6 @@ One final thing: once you have all your data set up, mapped your place reference
   dcterms:publisher "My Institution or Project";
   foaf:homepage <https://my-domain.org/>;
   dcterms:description "A dataset of archaeological items.";
-  dcterms:license <https://creativecommons.org/licenses/by/3.0/at/deed.de>;
+  dcterms:license <http://opendatacommons.org/licenses/by/>;
   .
 ```
