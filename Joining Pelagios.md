@@ -100,3 +100,11 @@ We use the RDF [Vocabulary of Interlinked Datasets (VoID)](http://www.w3.org/TR/
   void:dataDump <http://my-domain.org/downloads/pelagios.ttl> ;
   .
 ```
+
+# Next Steps
+
+There are more things you can encode in RDF than the simple examples above show:
+
+* you can subdvide your data in to subsets
+* you can have hierarchical objects (such as literary works, subdivided into books, chapters, sections, etc.)
+* you can assign category tags to your dataset, or individual objects
