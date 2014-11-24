@@ -70,7 +70,12 @@ What _may_ cost you some time, however, is that you need to __align your place r
 
 ## Gazetteers
 
-[...TODO...a paragraph on which gazetteers to link to and how to choose...]
+Depending on the nature of your data, different gazetteers may be suitable as a basis for your annotations. Pelagios supports multiple gazetteers, and hopes to grow this gazetteer network even more in the future. Presently, URIs from the following gazetteers and projects are 'officially supported' in our implementation:
+
+* [Pleiades Gazetteer of the Ancient World](http://pleiades.stoa.org/)
+* [Digital Atlas of the Roman Empire](http://imperium.ahlfeldt.se/)
+* [Vici.org](http://vici.org/)
+* [iDAI - Gazetteer of the German Archaeological Insitute](https://gazetteer.dainst.org/)
 
 # The VoID File
 
