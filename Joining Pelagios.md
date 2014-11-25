@@ -32,6 +32,8 @@ Depending on the nature of your data, different gazetteers may be suitable as a 
 * [Vici.org](http://vici.org/)
 * [iDAI - Gazetteer of the German Archaeological Insitute](https://gazetteer.dainst.org/)
 
+__Note:__ in case you maintain your own dataset gazetteer (or "dataset of places", rather than "dataset of objects"), you can also link it up to Pelagios. You need to set up a similar summary file with a slightly different format, however. Read more about it [here|Pelagios Gazetteer Interconnection Format]. 
+
 ## Minimum Example
 
 The RDF snippet below shows a minimum dataset summary example. It lists a single item that is related
