@@ -125,7 +125,7 @@ There are a lot more things you can encode in your dataset summary. For example,
 * publish hierarchical objects (e.g. literary works subdivided into books, chapters, sections, etc.)
 * add links to images and thumbnails
 * add bibliographic citations
-* assign global identifiers (such as a [Wikidata](http://www.wikidata.org/) or [CTS](http://wiki.digitalclassicist.org/Canonical_Text_Services) URI) which will create further connections to other people's data 
+* assign global identifiers (such as a [Wikidata](http://www.wikidata.org/) or [CTS](http://wiki.digitalclassicist.org/Canonical_Text_Services) URIs) which will create further connections to other people's data 
 * add context to the place annotation, e.g. through a text or image snippet in case of a written place reference in a document
 
 We are working on documentation (and the tech to support it), so bear with us. And of course we are happy to [hear your input](http://twitter.com/pelagiosproject)!
