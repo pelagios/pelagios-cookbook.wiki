@@ -1,22 +1,12 @@
-# Pelagios Cookbook Wiki
+# About Pelagios
 
-## About Pelagios
-### The Information Superhighway for the Ancient World
+Pelagios (Greek for 'of the Sea') is a community network that facilitates __linking of online resources that document the past__, based on the __places they refer to__. From the [large numismatic database](http://pelagios.org/api-v3/pages/datasets/167d94d26e683d01a9fb3d7450b387ed908f9c70e7b17cf62aae27079184b092) to the [personal Flickr photostream](http://pelagios.org/api-v3/pages/datasets/952eb415d77623bff61eccca6c88c7b8ddd9a6967f660775ea72a2ae81f23f56), each of our partner datasets represents one piece of the puzzle. Pelagios combines these pieces into a coherent whole that enables connection, exchange and discovery - just as the Mediterranean Sea did for the Ancient World.
 
-On-line resources that reference places are multiplying rapidly, bringing enormous potential to the researcher; but users currently have no easy way of finding them, navigating between them or comparing their contents. Pelagios, a growing international cooperative of online ancient world projects, addresses the issue of discovery and reuse with the aim of enabling digital humanists to make their data more discoverable and empowering real-world users (scholars, students, the general public) to find out about places and visualize the information in meaningful ways. The Pelagios family purposefully includes partners maintaining a wide range of different document types including texts, maps and databases in building towards a Geospatial Semantic Web for the Humanities.
-
-Pelagios [Phase 1](http://pelagios-project.blogspot.co.uk/2011/02/pelagios-project-plan-part-1-aims.html) developed a common way of referring to ancient places in online material by establishing a lightweight framework of principles, based on the concept of place (a [Pleiades](http://pleiades.stoa.org/) URI) and a standard ontology ([Open Annotation Collaboration](http://www.openannotation.org/)). The results were aggregated in the Pelagios Graph Explorer, which supports a number of common types of query (“which places are referenced in these datasets?”, “what is the geographical footprint of these datasets?”, “which datasets reference a particular place”) that help users find out about either the places or the documents that refer to them. [Phase 2](http://pelagios-project.blogspot.co.uk/2011/12/welcome-to-pelagios-phase-2.html) distils the principles into this “digital cookbook”, which can be used by anyone producing material about the ancient world so that their data will be more discoverable and usable—in short, you won’t need to be a Pelagios partner to be able to join-in in making your data discoverable and usable. It is also developing an [[API|Using the Pelagios API]] and [[web widgets|Tools for Using Pelagios Data]] that can be embedded in partner websites, which can allow users to link to all different kinds of data related to a particular ancient place or document.
-
-
-## Using Pelagios
-- [[Linking Your Data to Pelagios|How-Can-I-Join?]]
-- [Get Data](http://pelagios.dme.ait.ac.at/api/datasets)
-- [[Using the Pelagios API]]
-- [[Tools for Using Pelagios Data]]
-- [[Pleiades+|Pleiades--"Plus"]]
+- [[Joining Pelagios]]
+- [Using the Pelagios API](https://github.com/pelagios/pelagios-api-v3/blob/master/README.md)
 - [Pelagios Blog](http://pelagios-project.blogspot.co.uk/)
 - [Pelagios Partners] (http://pelagios-project.blogspot.co.uk/p/about-pelagios.html)
-
+- [[Pleiades+|Pleiades--"Plus"]]
 
 ## Contact
 Pelagios is co-ordinated by: Elton Barker (The Open University), Leif Isaksen (The University of Southampton), Rainer Simon (The Austrian Institute of Technology). For more information, please:
