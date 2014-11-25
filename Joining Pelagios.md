@@ -15,6 +15,10 @@ The next step is to create a __Pelagios Dataset Summary__ of your site. This sum
 
 The summary is separate from you data (also in terms of licensing!), and you should publish it as one big text file (or several, if necessary), under an open license such as [CC0](http://creativecommons.org/publicdomain/zero/1.0/) or [ODC-BY](http://opendatacommons.org/licenses/by/).
 
+# How Do I Use Pelagios Data
+
+We are hard at work setting up an API to the Pelagios network. Find out more about it [here](https://github.com/pelagios/pelagios-api-v3).
+
 # The Dataset Summary
 
 The dataset summary needs to be formatted according to a specific syntax, and be encoded as [RDF](http://en.wikipedia.org/wiki/Resource_Description_Framework), the "markup language of the Semantic Web". But no need to panic. Getting the syntax right is less complicated than it sounds, and we have some examples to guide you.
@@ -103,10 +107,6 @@ We use the RDF [Vocabulary of Interlinked Datasets (VoID)](http://www.w3.org/TR/
   void:dataDump <http://my-domain.org/downloads/pelagios.ttl> ;
   .
 ```
-
-# Using Pelagios Data
-
-We are hard at work setting up an API to the Pelagios network. Find out more about it [here](https://github.com/pelagios/pelagios-api-v3).
 
 # Next Steps
 
