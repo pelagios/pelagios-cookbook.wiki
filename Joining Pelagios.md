@@ -113,13 +113,13 @@ We use the RDF [Vocabulary of Interlinked Datasets (VoID)](http://www.w3.org/TR/
 
 # Advanced Topics
 
-There are more things you can encode in RDF than the simple snippets above show. For example, you can:
+There are a lot more things you can encode in dataset summary than the simple snippets above show. For example, you can:
 
 * subdvide your data in to subsets
-* publish hierarchical objects, e.g. literary works subdivided into books, chapters, sections, etc.
+* publish hierarchical objects (e.g. literary works subdivided into books, chapters, sections, etc.)
 * add links to images and thumbnails
-* add bibliographic citations to objects
-* assign global identifiers to objects (such as a [Wikidata](http://www.wikidata.org/) or [CTS](http://wiki.digitalclassicist.org/Canonical_Text_Services) URI) which create further connections to other people's data 
-* add further context to the place annotation, such as a text or image snippet in case of a written place reference in a document
+* add bibliographic citations
+* assign global identifiers (such as a [Wikidata](http://www.wikidata.org/) or [CTS](http://wiki.digitalclassicist.org/Canonical_Text_Services) URI) which will create further connections to other people's data 
+* add context to the place annotation, e.g. through a text or image snippet in case of a written place reference in a document
 
-We are working on further options and are happy to hear your input!
+We are working on documentation (and the tech to support it), so bear with us. And of course we are happy to [hear your input](http://twitter.com/pelagiosproject)!
