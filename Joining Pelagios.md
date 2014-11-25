@@ -17,9 +17,9 @@ The summary is separate from you data (also in terms of licensing!), and you sho
 
 # The Dataset Summary
 
-The dataset summary needs to have a specific format, and be encoded as [RDF](http://en.wikipedia.org/wiki/Resource_Description_Framework), the "markup language of the Semantic Web". But no need to panic. Getting the syntax right is less complicated than it sounds, and we have some examples to guide you.
+The dataset summary needs to be formatted according to a specific syntax, and be encoded as [RDF](http://en.wikipedia.org/wiki/Resource_Description_Framework), the "markup language of the Semantic Web". But no need to panic. Getting the syntax right is less complicated than it sounds, and we have some examples to guide you.
 
-What _may_ cost you some time, however, is that you need to __align your place references with a gazetteer__. Gazetteer alignment is at the heart of the Pelagios network: by using the same vocabulary when referring to places, we are implicitly connecting our datasets on a global scale.
+What _may_ cost you some time, however, is that you must __align your place references with a gazetteer__. Gazetteer alignment is at the heart of the Pelagios network. By using the same "vocabulary" when referring to places, we are implicitly connecting our datasets on a global scale.
 
 ## Minimum Example
 
