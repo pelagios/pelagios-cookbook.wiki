@@ -2,11 +2,12 @@
 
 Pelagios (Greek for 'of the Sea') is a community network that facilitates __linking of online resources that document the past__, based on the __places they refer to__. From the [large numismatic database](http://pelagios.org/api-v3/pages/datasets/167d94d26e683d01a9fb3d7450b387ed908f9c70e7b17cf62aae27079184b092) to the [personal Flickr photostream](http://pelagios.org/api-v3/pages/datasets/952eb415d77623bff61eccca6c88c7b8ddd9a6967f660775ea72a2ae81f23f56), each of our partner datasets represents one piece of the puzzle. Pelagios combines these pieces into a coherent whole that enables connection, exchange and discovery - just as the Mediterranean Sea did for the Ancient World.
 
-- [[Joining Pelagios]]
-- [Using the Pelagios API](https://github.com/pelagios/pelagios-api-v3/blob/master/README.md)
-- [Pelagios Blog](http://pelagios-project.blogspot.co.uk/)
-- [Pelagios Partners](http://pelagios-project.blogspot.co.uk/p/partners.html)
-- [[Pleiades+|Pleiades--"Plus"]]
+* [[Joining Pelagios]]
+* [[Pelagios Gazetteer Interconnection Format]]
+* [Using the Pelagios API](https://github.com/pelagios/pelagios-api-v3/blob/master/README.md)
+* [Pelagios Blog](http://pelagios-project.blogspot.co.uk/)
+* [Pelagios Partners](http://pelagios-project.blogspot.co.uk/p/partners.html)
+* [[Pleiades+|Pleiades--"Plus"]]
 
 ## Contact
 Pelagios is co-ordinated by: Elton Barker (The Open University), Leif Isaksen (The University of Southampton), Rainer Simon (The Austrian Institute of Technology). For more information, please:
