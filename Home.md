@@ -11,8 +11,8 @@ Pelagios (Greek for 'of the Sea') is a community network that facilitates __link
 
 ## Contact
 Pelagios is co-ordinated by: Elton Barker (The Open University), Leif Isaksen (The University of Southampton), Rainer Simon (The Austrian Institute of Technology). For more information, please:
-- Go to our blog: http://pelagios-project.blogspot.co.uk/
-- Follow us on twitter: @Pelagiosproject
-- Send us an email: e.t.e.barker@open.ac.uk
+* Go to our blog: http://pelagios-project.blogspot.co.uk/
+* Follow us on twitter: @Pelagiosproject
+* Send us an email: e.t.e.barker@open.ac.uk
 
-Pelagios has been funded by JISC (the Joint Information Systems Committee) as part of the Geospatial and Community Outreach programme (15/10) and the Resource and Discovery programme (13/11)
+Pelagios has been funded by JISC (the Joint Information Systems Committee) and the [Andrew W. Mellon Foundation](http://www.mellon.org).
