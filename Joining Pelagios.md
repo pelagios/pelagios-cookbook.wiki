@@ -15,9 +15,9 @@ The next step is to create a __Pelagios Dataset Summary__ of your site. This sum
 
 The summary is separate from you data (also in terms of licensing!), and you should publish it as one big text file (or several, if necessary), under an open license such as [CC0](http://creativecommons.org/publicdomain/zero/1.0/) or [ODC-BY](http://opendatacommons.org/licenses/by/).
 
-# How Do I Use Pelagios Data
+# How Do I Use Pelagios Data?
 
-We are hard at work setting up an API to the Pelagios network. Find out more about it [here](https://github.com/pelagios/pelagios-api-v3).
+Since all our members publish their dataset summaries under open licenses (and in a uniform format) you can immediately grab the data and use it for your own purposes. To make discovery and re-use easier, we are also hard at work __setting up an API__ to the Pelagios network. Find out more about how to use it [here](https://github.com/pelagios/pelagios-api-v3).
 
 # The Dataset Summary
 
