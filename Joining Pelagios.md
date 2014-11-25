@@ -17,7 +17,7 @@ The summary is separate from you data (also in terms of licensing!), and you sho
 
 # How Do I Use Pelagios Data?
 
-Since all our members publish their dataset summaries under open licenses - and in a uniform format - you can immediately grab the data and use it for your own purposes. To make discovery and re-use easier, we are also hard at work __setting up an API__ to the Pelagios network. Find out more about how to use it [here](https://github.com/pelagios/pelagios-api-v3).
+Since all our members publish their dataset summaries under open licenses - and in a uniform format - you can immediately grab the data and mix, match & use it for your own purposes. To make discovery and re-use easier, we are also hard at work __setting up an API__ to the Pelagios network. Find out more about how to use it [here](https://github.com/pelagios/pelagios-api-v3).
 
 # The Dataset Summary
 
