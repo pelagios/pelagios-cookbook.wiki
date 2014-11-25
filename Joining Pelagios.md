@@ -11,7 +11,7 @@ In principle, any resource that is published online, and which contains referenc
 
 The key pre-requisite to join Pelagios is that your data is __available online__. Or in other words: that you have a Web site set up where users can find - under stable URLs - information about each object you want to link up with Pelagios.
 
-The next step is to create a __Pelagios Dataset Summary__ of your site. This summary lists all your objects, along with some basic metadata about them (e.g. title, description, date, provenance information, etc.). Most importantly, the summary also lists the __'homepage URL' for each object__, i.e. the URL where you host information about it, and information about __which places each object is related to__ (and how it is related to them).
+The next step is to create a __Pelagios Dataset Summary__ of your site. This summary lists all your objects, along with some basic metadata about them (e.g. title, description, date, provenance information, etc.). Most importantly, the summary also lists the __URL for each object__, i.e. where you host information about it, and information about __which places each object is related to__ (and how it is related to them).
 
 The summary is separate from you data (also in terms of licensing!), and you should publish it as one big text file (or several, if necessary) on your Website, alongside your data, under an open license, such as [CC0](http://creativecommons.org/publicdomain/zero/1.0/) or [ODC-BY](http://opendatacommons.org/licenses/by/).
 
