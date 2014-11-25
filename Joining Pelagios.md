@@ -111,13 +111,15 @@ We use the RDF [Vocabulary of Interlinked Datasets (VoID)](http://www.w3.org/TR/
   .
 ```
 
-# Next Steps
+# Advanced Topics
 
-There are more things you can encode in RDF than the simple examples above show:
+There are more things you can encode in RDF than the simple snippets above show. For example, you can:
 
-* you can subdvide your data in to subsets
-* you can have hierarchical objects (such as literary works, subdivided into books, chapters, sections, etc.)
-* you can assign category tags to your dataset, or individual objects
-* ...
+* subdvide your data in to subsets
+* publish hierarchical objects, e.g. literary works subdivided into books, chapters, sections, etc.
+* add links to images and thumbnails
+* add bibliographic citations to objects
+* assign global identifiers to objects (such as a [Wikidata](http://www.wikidata.org/) or [CTS](http://wiki.digitalclassicist.org/Canonical_Text_Services) URI) which create further connections to other people's data 
+* add further context to the place annotation, such as a text or image snippet in case of a written place reference in a document
 
 We are working on further options and are happy to hear your input!
