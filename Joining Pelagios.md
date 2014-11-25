@@ -89,6 +89,8 @@ to a single place (its findspot). The example is written in [Turtle notation](ht
  .
 ```
 
+We are maintaining a list with real-world examples from our partners [[here|List of Dataset Summary Examples]].
+
 # The VoID File
 
 Once you have all your data set up, mapped your place references to gazetteers, and posted your dataset summary file online, there is one last tiny thing you need: a separate, small RDF file which acts as __entry point to your data__ and contains __global descriptive information__: what's inside the dataset is, who's publishing it, under what license, etc. This file must also contain the links to all your dataset summary files, so that they can be harvested easily.
@@ -112,6 +114,8 @@ We use the RDF [Vocabulary of Interlinked Datasets (VoID)](http://www.w3.org/TR/
   void:dataDump <http://my-domain.org/downloads/pelagios.ttl> ;
   .
 ```
+
+We are maintaining a list with real-world examples from our partners [[here|List of VoID Examples]].
 
 # Advanced Topics
 
