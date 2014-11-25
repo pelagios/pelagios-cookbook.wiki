@@ -1,0 +1,5 @@
+* [The Fralin | UVa Art Museum Numismatic Collection](http://coins.lib.virginia.edu/pelagios.void.rdf)
+* [Online Coins of the Roman Empire](http://numismatics.org/ocre/pelagios.void.rdf)
+* [Coin Hoards of the Roman Republic](http://numismatics.org/chrr/pelagios.void.rdf)
+* [Epigraphic Database Heidelberg](http://edh-www.adw.uni-heidelberg.de/download/edh.void.n3)
+* [American Numismatic Society](http://numismatics.org/search/pelagios.void.rdf)
