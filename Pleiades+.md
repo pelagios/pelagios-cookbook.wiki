@@ -1,5 +1,3 @@
-# Pleiades+
-
 Pleiades+ ("Pleiades Plus") is a toponym extension to [Pleiades](http://pleiades.stoa.org) based on [GeoNames](http://www.geonames.org/) that is a spinoff output of [Google Ancient Places](http://googleancientplaces.wordpress.com/) (GAP) and [Pelagios](http://pelagios-project.blogspot.co.uk/). Its initial development was spearheaded by [Leif Isaksen](https://github.com/leifuss).
 
 ## Get the Data
