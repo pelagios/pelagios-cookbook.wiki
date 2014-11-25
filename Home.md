@@ -7,7 +7,7 @@ Pelagios (Greek for 'of the Sea') is a community network that facilitates __link
 * [Using the Pelagios API](https://github.com/pelagios/pelagios-api-v3/blob/master/README.md)
 * [Pelagios Blog](http://pelagios-project.blogspot.co.uk/)
 * [Pelagios Partners](http://pelagios-project.blogspot.co.uk/p/partners.html)
-* [[Pleiades+|Pleiades--"Plus"]]
+* [[Pleiades+]]
 
 ## Contact
 Pelagios is co-ordinated by: Elton Barker (The Open University), Leif Isaksen (The University of Southampton), Rainer Simon (The Austrian Institute of Technology). For more information, please:
