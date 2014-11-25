@@ -34,6 +34,9 @@ Depending on the nature of your data, different gazetteers may be suitable as a 
 
 ## Minimum Example
 
+The RDF snippet below represents a minimum dataset summary. It contains only a single item, related
+to a single place, and is written in [RDF Turtle serialization](http://en.wikipedia.org/wiki/Turtle_%28syntax%29), one of the (in our opinion, most human-readable) ways RDF can be published in.
+
 ```
 @prefix cnt: <http://www.w3.org/2011/content#> . 
 @prefix dcterms: <http://purl.org/dc/terms/> .
