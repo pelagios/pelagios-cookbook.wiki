@@ -21,7 +21,7 @@ The dataset summary needs to be formatted according to a specific syntax, and be
 
 What _may_ cost you some time, however, is that you must __align your place references with a gazetteer__. Gazetteer alignment is at the heart of the Pelagios network. By using the same "vocabulary" when referring to places, you are implicitly connecting your data with other datasets on the Web, on a global scale.
 
-Depending on the nature of your data, different gazetteers may be suitable as a basis for alignment. Presently, we support the following gazetteers in our implementation:
+Depending on the nature of your data, different gazetteers may be suitable as a basis for alignment. At the moment, we support the following gazetteers:
 
 * [Pleiades Gazetteer of the Ancient World](http://pleiades.stoa.org/)
 * [Digital Atlas of the Roman Empire](http://imperium.ahlfeldt.se/)
