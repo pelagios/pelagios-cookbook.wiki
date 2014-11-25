@@ -39,37 +39,40 @@ Depending on the nature of your data, different gazetteers may be suitable as a 
 @prefix relations: <http://pelagios.github.io/vocab/relations#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema> .
  
-# An object we want to link up to Pelagios
+# An object you want to link to Pelagios
 <http://example.org/pelagios/dump.ttl#items/00l>
    a pelagios:AnnotatedThing ;
 
- # Mandatory
+ # Title and homepage URL are MANDATORY
  dcterms:title "Honorific inscription of Ostia" ;
-
- # Everything else optional (but highly encouraged)
- dcterms:description "Honorific inscription, findspot Ostia" ;
  foaf:homepage <http://edh-www.adw.uni-heidelberg.de/...> ;
 
- # Use ISO 8601 (YYYY[-MM-DD) or time interval (<start>/<end>).
+ # Everything else OPTIONAL (but highly encouraged
+ dcterms:description "Honorific inscription, findspot Ostia" ;
+
+ # Use ISO 8601 (YYYY[-MM-DD) or time interval (<start>/<end>)
+ # to express date information
  dcterms:temporal "366/402" ;
 
- # Use RFC 5646 format for language encoding
+ # To express an object's language (e.g. in case of literature, 
+ # inscriptions, etc.), use RFC 5646 format
  dcterms:language "la" ;
+
+ # Feel free to assign 'tags' to your data
  dcterms:subject "inscription" ;
  .
  
-# Objects are annotated with any number of gazetteer references
+
+# Objects are 'annotated' with any number of gazetteer references
 <http://example.org/pelagios/dump.ttl#items/00l/annotations/01>
    a oa:Annotation ;
 
- # Mandatory
-
- # The 'target' of the annotation is the URI of the annotated thing above
+ # MANDATORY: the 'annotation target' is the URI of your object;
+ # the 'annotation body' is the gazetteer reference
  oa:hasTarget <http://example.org/pelagios/dump.ttl#items/00l> ;
- # The 'body' of the annotation is a gazetteer place URI
  oa:hasBody <http://pleiades.stoa.org/places/422995> ;
 
- # Optional: extra metadata about the nature of the place reference
+ # OPTIONAL: extra metadata about the nature of the place reference
  pelagios:relation relations:foundAt ;
  oa:hasBody [ cnt:chars "POINT (41.755740099 12.290938199)";
               dcterms:format "application/wkt" ] ;
