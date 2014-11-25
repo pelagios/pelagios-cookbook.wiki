@@ -5,7 +5,7 @@ Pelagios (Greek for 'of the Sea') is a community network that facilitates __link
 - [[Joining Pelagios]]
 - [Using the Pelagios API](https://github.com/pelagios/pelagios-api-v3/blob/master/README.md)
 - [Pelagios Blog](http://pelagios-project.blogspot.co.uk/)
-- [Pelagios Partners] (http://pelagios-project.blogspot.co.uk/p/about-pelagios.html)
+- [Pelagios Partners](http://pelagios-project.blogspot.co.uk/p/partners.html)
 - [[Pleiades+|Pleiades--"Plus"]]
 
 ## Contact
