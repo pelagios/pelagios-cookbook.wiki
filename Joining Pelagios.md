@@ -21,6 +21,13 @@ The dataset summary needs to be formatted according to a specific syntax, and be
 
 What _may_ cost you some time, however, is that you must __align your place references with a gazetteer__. Gazetteer alignment is at the heart of the Pelagios network. By using the same "vocabulary" when referring to places, you are implicitly connecting your datasets with others on a global scale.
 
+Depending on the nature of your data, different gazetteers may be suitable as a basis for alignment. Presently, we support the following gazetteers in our implementation:
+
+* [Pleiades Gazetteer of the Ancient World](http://pleiades.stoa.org/)
+* [Digital Atlas of the Roman Empire](http://imperium.ahlfeldt.se/)
+* [Vici.org](http://vici.org/)
+* [iDAI - Gazetteer of the German Archaeological Insitute](https://gazetteer.dainst.org/)
+
 ## Minimum Example
 
 ```
@@ -69,15 +76,6 @@ What _may_ cost you some time, however, is that you must __align your place refe
  oa:annotatedAt "2014-11-05T10:18:00Z"^^xsd:date ;
  .
 ```
-
-## Gazetteers
-
-Depending on the nature of your data, different gazetteers may be suitable as a basis for your annotations. Pelagios supports multiple gazetteers, and hopes to grow this gazetteer network even more in the future. Presently, URIs from the following gazetteers and projects are 'officially supported' in our implementation:
-
-* [Pleiades Gazetteer of the Ancient World](http://pleiades.stoa.org/)
-* [Digital Atlas of the Roman Empire](http://imperium.ahlfeldt.se/)
-* [Vici.org](http://vici.org/)
-* [iDAI - Gazetteer of the German Archaeological Insitute](https://gazetteer.dainst.org/)
 
 # The VoID File
 
