@@ -27,6 +27,7 @@ To publish a gazetteer to Pelagios, you need to create a summary of it in [RDF](
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix gn: <http://www.geonames.org/ontology#> .
 @prefix lawd: <http://lawd.info/ontology/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -40,6 +41,9 @@ To publish a gazetteer to Pelagios, you need to create a summary of it in [RDF](
   rdfs:label "Athens"@en ;
 
   dcterms:description "A major Greek city-state"@en ;
+
+  # Optional: a present-day (ISO-3166 alpha2) country code
+  gn:countryCode "GR" ;
 
   # Dont' think of this in terms of 'how long your place
   # existed'. Use it to specify the period your gazetteer
