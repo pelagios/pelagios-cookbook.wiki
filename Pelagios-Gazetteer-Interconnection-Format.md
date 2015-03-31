@@ -88,6 +88,8 @@ To publish a gazetteer to Pelagios, you need to create a summary of it in [RDF](
 
 * [Vici.org](http://vici.org) publishes a Pelagios gazetteer dump of its places. The full dump file (~17 MB) is available at [http://vici.org/vici/all/rdf](http://vici.org/vici/all/rdf).
 
+* The [Digital Atlas of the Roman Empire](http://dare.ht.lu.se/) publishes its gazetteer in Pelagios format. The dump file (zipped RDF/Turtle, 1.5MB, ~27.000 places) is available at [http://dare.ht.lu.se/export_pelagios3.zip](http://dare.ht.lu.se/export_pelagios3.zip)
+
 * We maintain a Python script that converts the native dump format of the [iDAI gazetteer](https://gazetteer.dainst.org/) to Pelagios [here](https://github.com/pelagios/data2pelagios/blob/master/gazetteer/dai/dai2pelagiosGazetteer.py). The script will not be re-usable directly, but should provide a good starting point for other conversions. 
 
 ## Open Questions
