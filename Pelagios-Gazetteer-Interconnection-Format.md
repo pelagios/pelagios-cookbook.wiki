@@ -97,13 +97,16 @@ To publish a gazetteer to Pelagios, you need to create a summary of it in [RDF](
 
 ## Open Questions
 
-* __Modern vs. Historical Names.__ There has been discussion whether we need to distinguish between (a) modern name(s) vs. historical names. Most historical gazetteers will usually focus on historical names only; the a modern name would rather act as a 'finding aid' to users. One suggestion, therefore, has been to use [dcterms:spatial](http://dublincore.org/documents/dcmi-terms/#terms-spatial) for modern names:
+### Modern vs. Historical Names
+There has been discussion whether we need to distinguish between (a) modern name(s) vs. historical names. Most historical gazetteers will usually focus on historical names only; the a modern name would rather act as a 'finding aid' to users. One suggestion, therefore, has been to use [dcterms:spatial](http://dublincore.org/documents/dcmi-terms/#terms-spatial) for modern names:
 
 ```
 dcterms:spatial "Athens"@en ;
+```
 
 or
 
+```
 dcterms:spatial [ rdfs:label "Athens"@en ] ;
 ```
 
