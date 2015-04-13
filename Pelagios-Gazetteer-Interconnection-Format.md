@@ -97,4 +97,16 @@ To publish a gazetteer to Pelagios, you need to create a summary of it in [RDF](
 
 ## Open Questions
 
-* Do we need a simply distinction between a **modern name** vs. a **historical name**, as is e.g. present in the geonames ontology?
+* __Modern vs. Historical Names.__ There has been discussion whether we need to distinguish between (a) modern name(s) vs. historical names. Most historical gazetteers will usually focus on historical names only; the a modern name would rather act as a 'finding aid' to users. One suggestion, therefore, has been to use [dcterms:spatial](http://dublincore.org/documents/dcmi-terms/#terms-spatial) for modern names:
+
+```
+dcterms:spatial "Athens"@en ;
+
+or
+
+dcterms:spatial [ rdfs:label "Athens"@en ] ;
+```
+
+Note that `dcterms:spatial`, by definition, mandates an object of type `dcterms:Location`. I.e. the former example may not be valid RDF (?). But it seems literal objects are widely used in the wild. (See e.g. use in [Europeana](https://github.com/europeana/corelib/wiki/EDMObjectTemplatesProviders).)
+
+**, as is e.g. present in the geonames ontology?
