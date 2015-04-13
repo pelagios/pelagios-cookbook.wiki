@@ -116,5 +116,8 @@ Note that `dcterms:spatial`, by definition, mandates an object of type `dcterms:
 
 Our hierarchy model is deliberately kept as simple as possible (using _dcterms:isPartOf_ or _dcterms:hasPart_). However, there is a clear use case for constraining the relation by time. ("Place A has been part of Place B between year X and Y" - e.g. in terms administrative units.) It's an open question on how to model this as simple & straightforward as possible.
 
+I.e essentially what's needed is something like this ("RDF pseudo-code") that carries both the parent resource
+and the constraint as a payload.
+
     dcterms:isPartOf "<http://chgis.hmdc.harvard.edu/placename/hvd_113652> part of Xihan 西汉 from -154 to -118 " ;
 .
