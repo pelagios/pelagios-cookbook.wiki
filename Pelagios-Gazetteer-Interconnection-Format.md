@@ -112,6 +112,6 @@ dcterms:spatial [ rdfs:label "Athens"@en ] ;
 
 Note that `dcterms:spatial`, by definition, mandates an object of type `dcterms:Location`. I.e. the former example may not be valid RDF (?). But it seems literal objects are widely used in the wild. (See e.g. use in [Europeana](https://github.com/europeana/corelib/wiki/EDMObjectTemplatesProviders).)
 
-### Constraining isPartOf Relation by Time
+### Constraining _isPartOf_ Relation by Time
 
-Our hierarchy model is deliberately kept as simple as possible (using `dcterms:isPartOf` or `dcterms:hasPart`). However, there is a clear use case for a time-constrained relation. ("Place A has been part of Place B between year X and Y".) It's an open question on how to model this as simple & straightforward as possible.
+Our hierarchy model is deliberately kept as simple as possible (using _dcterms:isPartOf_ or _dcterms:hasPart_). However, there is a clear use case for constraining the relation by time. ("Place A has been part of Place B between year X and Y" - e.g. in terms administrative units.) It's an open question on how to model this as simple & straightforward as possible.
