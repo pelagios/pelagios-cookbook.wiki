@@ -121,3 +121,5 @@ and the constraint as a payload.
 
     dcterms:isPartOf "<http://chgis.hmdc.harvard.edu/placename/hvd_113652> part of Xihan 西汉 from -154 to -118 " ;
 .
+
+__Note (RSi):__ compare [qualified relations](http://patterns.dataincubator.org/book/qualified-relation.html).
