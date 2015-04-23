@@ -21,7 +21,7 @@ You can add URLs to one or more images depicting your place using the `foaf:depi
   .
 ```
 
-Additional useful properties you may want to add to the image description sections are:
+Other useful properties you may want to add to the image description sections are:
 
 * [dcterms:creator](http://dublincore.org/documents/dcmi-terms/#terms-creator) to credit the creator of the image by name
 * [dcterms:created](http://dublincore.org/documents/dcmi-terms/#terms-created) to include the time the image was created
