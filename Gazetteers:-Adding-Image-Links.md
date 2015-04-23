@@ -1,4 +1,4 @@
-You can add URLs of one or more images depicting your place using the `foaf:depiction` property. Optionally, you can provide metadata about the images in an extra section (one per image).
+You can add URLs to one or more images depicting your place using the `foaf:depiction` property. Optionally, you can provide metadata about the images in an extra section (one per image).
 
 ```
 <http://www.mygazetteer.org/place/0001> a lawd:Place ; 
