@@ -91,7 +91,7 @@ To publish a gazetteer to Pelagios, you need to create a summary of it in [RDF](
 
 The example above shows just some of the very basics. If you want, you can pack in a lot more data about your places!
 
-* [Example: adding links to images](Gazetteers:-Adding-Image-Links)
+* [Example: adding links to images](/Gazetteers:-Adding-Image-Links)
 * [Example: publishing bibliographic references](Gazetteers: Publishing Bibliography)
 
 ## Resources
