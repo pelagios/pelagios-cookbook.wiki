@@ -1,7 +1,10 @@
 You can add links to images - optionally with attribution metadata - using the `foaf:depiction` property. Below is an example borrowed from [Vici.org](http://www.vici.org).
 
 ```
-@prefix
+  <foaf:image rdf:about="http://static.vici.org/cache/800x0-3/uploads/9545892087_1795a87aad_h.jpg">
+    <dc:title>Reconstruction drawing of Aurelium Cananefatium/Forum Hadriani</dc:title>
+    <cc:license rdf:resource="http://creativecommons.org/licenses/by-sa/3.0/" />
+  </foaf:image>
 ```
 
 [[Back to Interconnection Format Docs|Pelagios-Gazetteer-Interconnection-Format]]
