@@ -87,6 +87,13 @@ To publish a gazetteer to Pelagios, you need to create a summary of it in [RDF](
   .
 ```
 
+## Advanced Techniques
+
+The example above shows just some of the very basics. If you want, you can pack in much more data about your places.
+
+* Example: adding links to images
+* Example: publishing bibliographic references
+
 ## Resources
 
 * [Vici.org](http://vici.org) publishes a Pelagios gazetteer dump of its places. The full dump file (~17 MB) is available at [http://vici.org/vici/all/rdf](http://vici.org/vici/all/rdf).
