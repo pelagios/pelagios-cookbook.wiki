@@ -45,7 +45,6 @@ to a single place (its findspot). The example is written in [Turtle notation](ht
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix oa: <http://www.w3.org/ns/oa#> .
 @prefix pelagios: <http://pelagios.github.io/vocab/terms#> .
-@prefix periodo <http://n2t.net/ark:/99152/> .
 @prefix relations: <http://pelagios.github.io/vocab/relations#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema> .
  
@@ -66,7 +65,7 @@ to a single place (its findspot). The example is written in [Turtle notation](ht
 
  # Additionally, we encourage the use of (one or multiple)
  # PeriodO identifiers to denote time periods 
- dcterms:temporal periodo:p03wskd389m ; # Classical Greco-Roman
+ dcterms:temporal <http://n2t.net/ark:/99152/p03wskd389m> ; # Classical Greco-Roman
 
  # To express an object's language (e.g. in case of literature, 
  # inscriptions, etc.), use RFC 5646 format
