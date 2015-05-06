@@ -45,6 +45,7 @@ to a single place (its findspot). The example is written in [Turtle notation](ht
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix oa: <http://www.w3.org/ns/oa#> .
 @prefix pelagios: <http://pelagios.github.io/vocab/terms#> .
+@prefix periodo <http://n2t.net/ark:/99152/> .
 @prefix relations: <http://pelagios.github.io/vocab/relations#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema> .
  
