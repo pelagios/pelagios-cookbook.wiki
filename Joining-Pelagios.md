@@ -63,6 +63,10 @@ to a single place (its findspot). The example is written in [Turtle notation](ht
  # to express date information
  dcterms:temporal "366/402" ;
 
+ # Additionally, we encourage the use of (one or multiple)
+ # PeriodO identifiers to denote time periods 
+ dcterms:temporal periodo:p03wskd389m ; # Classical Greco-Roman
+
  # To express an object's language (e.g. in case of literature, 
  # inscriptions, etc.), use RFC 5646 format
  dcterms:language "la" ;
