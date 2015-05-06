@@ -53,8 +53,8 @@ To publish a gazetteer to Pelagios, you need to create a summary of it in [RDF](
   # interval (<start>/<end>).
   dcterms:temporal "-750/640" ;
 
-  # Additionally, we encourage the use of PeriodO identifiers
-  # to denote time periods 
+  # Additionally, we encourage the use of (one or multiple)
+  # PeriodO identifiers to denote time periods 
   dcterms:temporal periodo:p03wskd389m ; # Classical Greco-Roman
 
   # Use closeMatch to express 'vague' matches, e.g. to link 
