@@ -29,7 +29,6 @@ To publish a gazetteer to Pelagios, you need to create a summary of it in [RDF](
 @prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
 @prefix gn: <http://www.geonames.org/ontology#> .
 @prefix lawd: <http://lawd.info/ontology/> .
-@prefix periodo <http://n2t.net/ark:/99152/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
@@ -55,7 +54,7 @@ To publish a gazetteer to Pelagios, you need to create a summary of it in [RDF](
 
   # Additionally, we encourage the use of (one or multiple)
   # PeriodO identifiers to denote time periods 
-  dcterms:temporal periodo:p03wskd389m ; # Classical Greco-Roman
+  dcterms:temporal <http://n2t.net/ark:/99152/p03wskd389m> ; # Classical Greco-Roman
 
   # Use closeMatch to express 'vague' matches, e.g. to link 
   # to a modern-day town now located there
