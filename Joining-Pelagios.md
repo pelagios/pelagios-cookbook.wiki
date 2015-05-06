@@ -65,7 +65,7 @@ to a single place (its findspot). The example is written in [Turtle notation](ht
 
  # Additionally, we encourage the use of (one or multiple)
  # PeriodO identifiers to denote time periods 
- dcterms:temporal <http://n2t.net/ark:/99152/p03wskd389m> ; # Classical Greco-Roman
+ dcterms:temporal <http://n2t.net/ark:/99152/p03wskd389m> ; # Greco-Roman
 
  # To express an object's language (e.g. in case of literature, 
  # inscriptions, etc.), use RFC 5646 format
