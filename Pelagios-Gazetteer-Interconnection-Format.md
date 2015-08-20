@@ -1,4 +1,4 @@
-_Version: 1.0_
+_Version: 1.0.1_
 
 **Gazetteers** form the backbone of the [Pelagios initiative](http://pelagios-project.blogspot.co.uk). Through shared gazetteer references, we create connections between otherwise disconnected datasets.
 
@@ -73,7 +73,7 @@ To publish a gazetteer to Pelagios, you need to create a summary of it in [RDF](
   lawd:hasName [ lawd:primaryForm "Αθήνα"@el ; 
     lawd:hasAttestation <http://www.mygazetteer.org/att/0001> ] ;
 
-  # Zero or one locations - different formats are possible:
+  # Zero or N locations - different formats are possible:
   # coordinate, WKT string, GeoJSON
   geo:location [ geo:lat 3.715000e+1 ;  geo:long 3.880000e+1 ] ;
 
@@ -97,6 +97,8 @@ The example above shows just some of the very basics. If you want, you can pack 
 
 * [[Example: adding image links|Gazetteers:-Adding-Image-Links]]
 * [[Example: publishing bibliographic references|Gazetteers:-Publishing-Bibliography]]
+* Adding timestamps to names or geometries
+* Adding source information to names or geometries
 
 ## Resources
 
