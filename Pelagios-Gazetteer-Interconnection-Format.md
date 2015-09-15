@@ -71,8 +71,10 @@ To publish a gazetteer to Pelagios, you need to create a summary of it in [RDF](
   # For language encoding, use RFC 5646 format.
   lawd:hasName [ lawd:primaryForm "Athens"@en ];
   lawd:hasName [ lawd:primaryForm "Athenae" ] ;
-  lawd:hasName [ lawd:primaryForm "Αθήνα"@el ; 
-    lawd:hasAttestation <http://www.mygazetteer.org/att/0001> ] ;
+  lawd:hasName [ 
+    lawd:primaryForm "Αθήνα"@el ; 
+    lawd:hasAttestation <http://www.mygazetteer.org/att/0001>
+  ] ;
 
   # Optional: a representative point coordinate
   geo:location [ geo:lat 3.715000e+1 ;  geo:long 3.880000e+1 ] ;
