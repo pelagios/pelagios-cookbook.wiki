@@ -77,11 +77,11 @@ To publish a gazetteer to Pelagios, you need to create a summary of it in [RDF](
   ] ;
 
   # Optional: a representative point coordinate
-  geo:location [ geo:lat 3.715000e+1 ;  geo:long 3.880000e+1 ] ;
+  geo:location [ geo:lat 5.16 ;  geo:long 52.05 ] ;
 
   # Optional: detail geometry as WKT string
   geosparql:hasGeometry [
-    geosparql:asWKT "LINESTRING (5.162 52.057, 5.1637 52.0575, 5.1614 52.0566)" ;
+    geosparql:asWKT "LINESTRING (5.16 52.05, 5.17 52.05, 5.16 52.06)" ;
   ] ;
 
   foaf:primaryTopicOf
