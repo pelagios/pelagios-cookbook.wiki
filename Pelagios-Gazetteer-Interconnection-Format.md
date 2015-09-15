@@ -27,6 +27,7 @@ To publish a gazetteer to Pelagios, you need to create a summary of it in [RDF](
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix geosparql: <http://www.opengis.net/ont/geosparql#> .
 @prefix gn: <http://www.geonames.org/ontology#> .
 @prefix lawd: <http://lawd.info/ontology/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -73,9 +74,13 @@ To publish a gazetteer to Pelagios, you need to create a summary of it in [RDF](
   lawd:hasName [ lawd:primaryForm "Αθήνα"@el ; 
     lawd:hasAttestation <http://www.mygazetteer.org/att/0001> ] ;
 
-  # Zero or N locations - different formats are possible:
-  # coordinate, WKT string, GeoJSON
+  # Optional: a representative point coordinate
   geo:location [ geo:lat 3.715000e+1 ;  geo:long 3.880000e+1 ] ;
+
+  # Optional: detail geometry
+  geosparql:hasGeometry [
+    geosparql:asWKT "LINESTRING (5.16258929 52.0571011, 5.16371114 52.0575238, 5.16147596 52.0566914)" ;
+  ] ;
 
   foaf:primaryTopicOf
     <http://www.mygazetteer.org/place/Athens.html> ;
