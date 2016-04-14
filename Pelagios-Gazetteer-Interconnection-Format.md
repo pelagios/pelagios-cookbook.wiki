@@ -140,7 +140,7 @@ Our hierarchy model is deliberately kept as simple as possible (using _dcterms:i
 I.e essentially what's needed is something like this ("RDF pseudo-code") that carries both the parent resource
 and the constraint as a payload.
 
-    dcterms:isPartOf "<http://chgis.hmdc.harvard.edu/placename/hvd_113652> part of Xihan 西汉 from -154 to -118 " ;
+    dcterms:isPartOf "<http://maps.cga.harvard.edu/tgaz/placename/hvd_113652> part of Xihan 西汉 from -154 to -118 " ;
 .
 
 __Note (RSi):__ compare [qualified relations](http://patterns.dataincubator.org/book/qualified-relation.html).
