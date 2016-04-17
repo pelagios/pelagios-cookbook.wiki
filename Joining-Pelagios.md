@@ -30,7 +30,7 @@ Depending on the nature of your data, different gazetteers may be suitable as a 
 * [Pleiades Gazetteer of the Ancient World](http://pleiades.stoa.org/)
 * [Digital Atlas of the Roman Empire](http://imperium.ahlfeldt.se/)
 * [Vici.org](http://vici.org/)
-* [iDAI - Gazetteer of the German Archaeological Insitute](https://gazetteer.dainst.org/)
+* [iDAI - Gazetteer of the German Archaeological Insitute](http://gazetteer.dainst.org/)
 
 _Note: in case you maintain your own historical gazetteer (or "dataset of places", rather than "dataset of objects"), please consider linking it up to Pelagios. You need to set up a similar summary file, although with a slightly different format. Read more about it [[here|Pelagios Gazetteer Interconnection Format]]._
 
