@@ -10,9 +10,9 @@ Pelagios (Greek for 'of the Sea') is a community network that facilitates __link
 * [[Pleiades+]]
 
 ## Contact
-Pelagios is co-ordinated by: Elton Barker (The Open University), Leif Isaksen (The University of Southampton), Rainer Simon (The Austrian Institute of Technology). For more information, please:
-* Go to our blog: http://pelagios-project.blogspot.co.uk/
+Pelagios is co-ordinated by: Elton Barker (The Open University), Leif Isaksen (The University of Lancaster), Rainer Simon (The Austrian Institute of Technology), Rebecca Kahn (Alexander von Humbold Institute for Internet and Society, Berlin) and Valeria Vitale (School of Advanced Study, London). For more information, please:
+* Go to our website: http://commons.pelagios.org/
 * Follow us on twitter: @Pelagiosproject
-* Send us an email: e.t.e.barker@open.ac.uk
+* Send us an email: commons@pelagios.org
 
 Pelagios has been funded by JISC (the Joint Information Systems Committee) and the [Andrew W. Mellon Foundation](http://www.mellon.org).
