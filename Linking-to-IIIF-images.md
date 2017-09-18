@@ -1,0 +1,22 @@
+In case you are serving [IIIF images](http://iiif.io/) of your collection items, we encourage you to link these into your RDF [dataset summary](https://github.com/pelagios/pelagios-cookbook/wiki/Joining-Pelagios#the-dataset-summary) (or [gazetteer dump file](https://github.com/pelagios/pelagios-cookbook/wiki/Pelagios-Gazetteer-Interconnection-Format#a-simple-example)).
+
+```
+@prefix edm <http://www.europeana.eu/schemas/edm/> .
+@prefix svcs <http://rdfs.org/sioc/services#> .
+@doap <http://usefulinc.com/ns/doap#> .
+
+<http://example.org/pelagios/dump.ttl#items/00l>
+   a pelagios:AnnotatedThing ;
+
+  ...
+
+  foaf:depiction <http://www.example.com/images/01.jpg> ;
+  .
+
+<http://www.example.com/images/01.jpg> a edm:WebResource;
+  dcterms:isReferencedBy <http://www.example.com/images/iiif/info.json> ;
+  svcs:has_service [
+    dcterms:conformsTo <http://iiif.io/api/image> ;
+    doap:implements <http://iiif.io/api/image/2/level1.json> ;
+  ];
+```
