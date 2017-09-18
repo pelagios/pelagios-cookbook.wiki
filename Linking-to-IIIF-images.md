@@ -1,6 +1,4 @@
-In case you are serving [IIIF images](http://iiif.io/) of your collection items, we encourage you to link these into your RDF [dataset summary](https://github.com/pelagios/pelagios-cookbook/wiki/Joining-Pelagios#the-dataset-summary) (or [gazetteer dump file](https://github.com/pelagios/pelagios-cookbook/wiki/Pelagios-Gazetteer-Interconnection-Format#a-simple-example)).
-
-The RDF model for this was established by [Europeana](https://pro.europeana.eu/files/Europeana_Professional/Share_your_data/Technical_requirements/EDM_profiles/IIIFtoEDM_profile_042016.pdf).
+In case you are serving [IIIF images](http://iiif.io/) of your collection items, we encourage you to link these into your RDF [dataset summary](https://github.com/pelagios/pelagios-cookbook/wiki/Joining-Pelagios#the-dataset-summary) (or [gazetteer dump file](https://github.com/pelagios/pelagios-cookbook/wiki/Pelagios-Gazetteer-Interconnection-Format#a-simple-example)). The base pattern for this was established by [Europeana](https://pro.europeana.eu/files/Europeana_Professional/Share_your_data/Technical_requirements/EDM_profiles/IIIFtoEDM_profile_042016.pdf).
 
 ```
 @prefix edm <http://www.europeana.eu/schemas/edm/> .
@@ -12,13 +10,16 @@ The RDF model for this was established by [Europeana](https://pro.europeana.eu/f
 
   ...
 
-  foaf:depiction <http://www.example.com/images/01.jpg> ;
+  foaf:depiction <http://www.example.com/iiif/123456/full/512,/0/default.jpg> ;
   .
 
-<http://www.example.com/images/01.jpg> a edm:WebResource;
+<http://www.example.com/iiif/123456/full/512,/0/default.jpg> a edm:WebResource;
   dcterms:isReferencedBy <http://www.example.com/images/iiif/info.json> ;
-  svcs:has_service [
-    dcterms:conformsTo <http://iiif.io/api/image> ;
-    doap:implements <http://iiif.io/api/image/2/level1.json> ;
-  ];
+  svcs:has_service <http://www.example.com/iiif/123456> ;
+  .
+
+<http://www.example.com/iiif/123456> a svcs:Service ;
+  dcterms:conformsTo <http://iiif.io/api/image> ;
+  doap:implements <http://iiif.io/api/image/2/level1.json> ;
+  .
 ```
