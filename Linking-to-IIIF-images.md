@@ -7,9 +7,7 @@ In case you are serving [IIIF images](http://iiif.io/) of your collection items,
 
 <http://example.org/pelagios/dump.ttl#items/00l>
    a pelagios:AnnotatedThing ;
-
-  ...
-
+  dcterms:title "An example record with a single image"
   foaf:depiction <http://www.example.com/iiif/123456/full/512,/0/default.jpg> ;
   .
 
