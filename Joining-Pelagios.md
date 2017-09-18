@@ -128,6 +128,7 @@ There are a lot more things you can encode in your dataset summary. For example,
 * subdvide your data in to subsets
 * publish hierarchical objects (e.g. literary works subdivided into books, chapters, sections, etc.)
 * add links to images and thumbnails
+* [link to your IIIF image endpoint](https://github.com/pelagios/pelagios-cookbook/wiki/Linking-to-IIIF-images)
 * add bibliographic citations
 * assign global identifiers (such as a [Wikidata](http://www.wikidata.org/) or [CTS](http://wiki.digitalclassicist.org/Canonical_Text_Services) URIs) which will create further connections to other people's data 
 * add context to the place annotation, e.g. through a text or image snippet in case of a written place reference in a document
