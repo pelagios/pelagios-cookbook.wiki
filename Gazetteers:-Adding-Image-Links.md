@@ -20,6 +20,7 @@ You can add URLs to one or more images depicting your place using the `foaf:depi
   dcterms:license <http://creativecommons.org/licenses/by-sa/3.0/> ;
   .
 ```
+If you are serving [IIIF images](http://iiif.io/), please consider linking to your IIIF service using [this pattern](https://github.com/pelagios/pelagios-cookbook/wiki/Linking-to-IIIF-images).
 
 Other useful properties you may want to add to the image description sections are:
 
