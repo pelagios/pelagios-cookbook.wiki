@@ -72,7 +72,7 @@ To publish a gazetteer to Pelagios, you need to create a summary of it in [RDF](
   lawd:hasName [ lawd:primaryForm "Athens"@en ];
   lawd:hasName [ lawd:primaryForm "Athenae" ] ;
   lawd:hasName [ 
-    lawd:primaryForm "Αθήνα"@el ; 
+    lawd:primaryForm "Αθήνα"@el ; 
     lawd:hasAttestation <http://www.mygazetteer.org/att/0001>
   ] ;
 
@@ -95,7 +95,7 @@ To publish a gazetteer to Pelagios, you need to create a summary of it in [RDF](
   dcterms:publisher <http://www.mygazetteer.org/> ;
   cito:citesAsEvidence
     <http://www.mygazetteer.org/documents/01234> ;
-  cnt:chars "Αθήνα" 
+  cnt:chars "Αθήνα" 
   .
 ```
 
@@ -114,7 +114,7 @@ The example above shows just some of the very basics. If you want, you can pack 
 
 * The [Digital Atlas of the Roman Empire](http://dare.ht.lu.se/) publishes its gazetteer in Pelagios format. The dump file (gzipped RDF/Turtle, 1.5MB, ~27.000 places) is available at [http://dare.ht.lu.se/export_pelagios3.ttl.gz](http://dare.ht.lu.se/export_pelagios3.ttl.gz)
 
-* We maintain a Python script that converts the native dump format of the [iDAI gazetteer](https://gazetteer.dainst.org/) to Pelagios [here](https://github.com/pelagios/data2pelagios/blob/master/gazetteer/dai/dai2pelagiosGazetteer.py). The script will not be re-usable directly, but should provide a good starting point for other conversions. 
+* We maintain a Python script that converts the native dump format of the [iDAI gazetteer](https://gazetteer.dainst.org/) to Pelagios [here](https://github.com/rsimon/data2pelagios/blob/master/gazetteer/dai/dai2pelagios.py). The script will not be re-usable directly, but should provide a good starting point for other conversions. 
 
 ## Open Questions
 
