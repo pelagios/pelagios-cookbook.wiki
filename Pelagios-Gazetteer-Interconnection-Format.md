@@ -116,6 +116,8 @@ The example above shows just some of the very basics. If you want, you can pack 
 
 * We maintain a Python script that converts the native dump format of the [iDAI gazetteer](https://gazetteer.dainst.org/) to Pelagios [here](https://github.com/rsimon/data2pelagios/blob/master/gazetteer/dai/dai2pelagios.py). The script will not be re-usable directly, but should provide a good starting point for other conversions. 
 
+* An [on-line service](http://peripleo.pelagios.org/validator/gazetteer) that validates your .ttl file, so you know whether you've done it right.
+
 ## Open Questions
 
 ### Modern vs. Historical Names
