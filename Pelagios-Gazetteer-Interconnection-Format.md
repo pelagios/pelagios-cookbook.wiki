@@ -39,6 +39,7 @@ To publish a gazetteer to Pelagios, you need to create a summary of it in [RDF](
   # 'primary name' or detailed abstract. Think of this in
   # terms of UI: what do you want users to see about your
   # place in a list of search results? 
+
   rdfs:label "Athens"@en ;
 
   dcterms:description "A major Greek city-state"@en ;
