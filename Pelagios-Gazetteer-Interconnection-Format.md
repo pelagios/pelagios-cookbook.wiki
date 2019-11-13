@@ -1,4 +1,4 @@
-_Version: 1.0.1_
+__deprecated__
 
 **Gazetteers** form the backbone of the [Pelagios initiative](http://pelagios-project.blogspot.co.uk). Through shared gazetteer references, we create connections between otherwise disconnected datasets.
 
