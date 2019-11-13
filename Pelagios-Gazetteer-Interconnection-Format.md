@@ -1,4 +1,8 @@
-__deprecated__
+# __This Specification is Deprecated__
+
+__We no longer actively support this format. From now on, please refer to the [Linked Places Format](https://github.com/LinkedPasts/linked-places), which fully supersedes the Pelagios Gazetteer 
+Interconnection Format, and is also the preferred and recommended format for all Pelagios Network 
+members and tools.__
 
 **Gazetteers** form the backbone of the [Pelagios initiative](http://pelagios-project.blogspot.co.uk). Through shared gazetteer references, we create connections between otherwise disconnected datasets.
 
