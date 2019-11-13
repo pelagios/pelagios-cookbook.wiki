@@ -4,6 +4,8 @@ __We no longer actively support this format. From now on, please refer to the [L
 Interconnection Format, and is also the preferred and recommended format for all Pelagios Network 
 members and tools.__
 
+<br /> <br />
+
 **Gazetteers** form the backbone of the [Pelagios initiative](http://pelagios-project.blogspot.co.uk). Through shared gazetteer references, we create connections between otherwise disconnected datasets.
 
 There are many gazetteers out there, and there are good reasons for this diversity: geographical and temporal coverage, granularity, cultural focus, technical emphasis (e.g. emphasis on names vs. geometry), scholarly quality, community,...
